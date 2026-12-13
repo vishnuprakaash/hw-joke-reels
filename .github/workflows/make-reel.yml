@@ -43,7 +43,7 @@ jobs:
         if: inputs.voices != 'uploaded'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 make_voices.py --engine "${{ inputs.voices }}"
+        run: python3 make_voices.py --engine "${{ inputs.voices }}" --fallback-edge
 
       - name: Check uploaded voices
         if: inputs.voices == 'uploaded'

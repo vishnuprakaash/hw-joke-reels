@@ -1,0 +1,17 @@
+# Daily reel recipe (used by the 4 PM scheduled run)
+
+1. Pick the first idea in `ideas.md` not marked `[done]`.
+2. Copy the newest reel folder to `reels/NN-short-name` (NN = next number). Keep the look exactly:
+   B10 warm living room, faceless white figures, wife in saree with hair bun, husband on the sofa,
+   speaker-coloured captions (wife pink, husband gold). Do not restyle.
+3. Write `script.md` (4 to 8 short lines, 15 to 30 seconds, punchline last, a silent beat before it).
+4. Write `voices.json` (lines, speakers, acting notes for Gemini, edge rate/pitch).
+5. Write `timeline.json`: one entry per line in the same order, caption cards with the key word highlighted,
+   plus an `ending` card. Times can be rough; retime.py refits them to the real voices.
+6. Update `animation/scene.py` acting: the cue names must match the new line ids. Reuse poses and props;
+   add a small prop only if the joke needs it.
+7. Check locally: fake voices with sine bursts, run `retime.py`, then
+   `python3 animation/render.py --contact 0.5,3,6,9,12,15,18,21 --output /tmp/contact.jpg` and look at it.
+8. Mark the idea `[done]` in `ideas.md`, commit, push to main.
+9. Run the Actions workflow `make-reel.yml` with reel=NN-short-name, voices=gemini, preview_only=false.
+   It falls back to free edge-tts voices automatically if the Gemini free quota is used up.

@@ -7,11 +7,28 @@ usage: make_voices.py [--engine gemini|edge]
 The lines, voices and acting notes live in voices.json next to this file. Each line
 is made separately so the joke timing is fully controlled afterwards by retime.py.
 """
-import argparse, base64, json, os, subprocess, sys, urllib.error, urllib.request
+import argparse, base64, json, os, re, subprocess, sys, time, urllib.error, urllib.request
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 MODELS = ['gemini-3.8-flash-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-preview-tts']
 CFG = json.loads((ROOT/'voices.json').read_text())
+
+
+class RateLimited(RuntimeError):
+    pass
+
+
+def gemini_retry(model, voice, text, tries=8):
+    """The free tier allows only a few TTS requests a minute: wait and retry on HTTP 429."""
+    for n in range(tries):
+        try:
+            return gemini(model, voice, text)
+        except RateLimited as e:
+            m = re.search(r'retry in ([0-9.]+)s|"retryDelay": "([0-9.]+)s"', str(e))
+            wait = float(next(g for g in m.groups() if g)) + 2 if m else 25
+            if 'PerDay' in str(e) or n == tries-1:
+                raise
+            print(f'rate limited, waiting {wait:.0f}s', file=sys.stderr); time.sleep(wait)
 
 
 def gemini(model, voice, text):
@@ -26,7 +43,8 @@ def gemini(model, voice, text):
         with urllib.request.urlopen(req, timeout=120) as r:
             part = json.load(r)['candidates'][0]['content']['parts'][0]['inlineData']
     except urllib.error.HTTPError as e:  # show Google's reason (never the key)
-        raise RuntimeError(f'HTTP {e.code}: {e.read()[:300].decode(errors="replace")}') from None
+        msg = e.read().decode(errors='replace')
+        raise (RateLimited if e.code == 429 else RuntimeError)(f'HTTP {e.code}: {msg[:1500]}') from None
     return base64.b64decode(part['data'])
 
 
@@ -40,7 +58,18 @@ def edge(line, raw):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--engine', choices=['gemini', 'edge'], default='gemini')
+    ap.add_argument('--fallback-edge', action='store_true', help='if Gemini fails (quota), use edge-tts instead')
     a = ap.parse_args()
+    if a.engine == 'gemini' and a.fallback_edge:
+        try:
+            return make(argparse.Namespace(engine='gemini'))
+        except (SystemExit, Exception) as e:
+            print('Gemini voices failed, falling back to edge-tts:', e, file=sys.stderr)
+            a.engine = 'edge'
+    make(a)
+
+
+def make(a):
     if a.engine == 'gemini' and not os.environ.get('GEMINI_API_KEY'):
         raise SystemExit('GEMINI_API_KEY is not set (add it as a repository secret), or use --engine edge')
     out = ROOT/'audio'/'voice_lines'; out.mkdir(parents=True, exist_ok=True)
@@ -54,7 +83,7 @@ def main():
         else:
             for m in ([model] if model else MODELS):
                 try:
-                    data = gemini(m, CFG['gemini_voices'][who], f"{line['style']}: {line['text']}"); model = m; break
+                    data = gemini_retry(m, CFG['gemini_voices'][who], f"{line['style']}: {line['text']}"); model = m; break
                 except Exception as e:  # try the next model name
                     print('model', m, 'failed:', e, file=sys.stderr)
             else:
