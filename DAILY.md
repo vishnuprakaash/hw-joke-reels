@@ -20,4 +20,5 @@
    Then put the run link in the done-log row and push again.
    It falls back to free edge-tts voices automatically if the Gemini free quota is used up.
 10. Page handle: @yes.dear.toons. In the final summary, include a ready-to-paste post caption
-    (one funny line, a question that invites comments, 5 to 8 hashtags). Do not add a watermark to the video unless Vishnu asks.
+    (one funny line, a question that invites comments, 5 to 8 hashtags). Every reel carries the small @yes.dear.toons
+    watermark top-left: keep build_video.py from the newest reel folder unchanged.
