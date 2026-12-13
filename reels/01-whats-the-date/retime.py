@@ -64,8 +64,10 @@ def main():
     groups = group(phrases(x), len(lines))
     film = np.zeros(round(90*SR)); t = LEAD
     for i, (line, g) in enumerate(zip(lines, groups)):
-        a, b = g[0][0]-.04, g[-1][1]+.06
+        a, b = max(0., g[0][0]-.04), g[-1][1]+.06  # clamp: a negative start made an empty first clip
         clip = x[round(a*SR):round(b*SR)]
+        if len(clip) < SR*.2:
+            raise SystemExit(f"line {line['id']} came out empty or too short; check dialogue_raw.wav")
         start = t; s0 = round(start*SR)
         film[s0:s0+len(clip)] += clip
         cards = line['cards']
