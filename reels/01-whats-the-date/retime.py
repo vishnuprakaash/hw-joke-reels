@@ -64,6 +64,7 @@ def main():
     spans_file = Path(sys.argv[1]).with_suffix('.lines.json')
     if spans_file.exists():  # exact line positions written by make_voices.py
         spans = json.loads(spans_file.read_text())
+        ending_span = spans.pop() if len(spans) == len(lines)+1 else None  # voiced end card
         if len(spans) != len(lines):
             raise SystemExit(f'{spans_file.name} has {len(spans)} lines, timeline.json has {len(lines)}')
         segs = phrases(x)
@@ -73,7 +74,8 @@ def main():
             g = [[max(p[0], a), min(p[1], b)] for p in segs if p[1] > a and p[0] < b] or [[a, b]]
             g[0][0], g[-1][1] = a, b
             groups.append(g)
-    else:  # an uploaded WAV: find the lines by their pauses
+    else:  # an uploaded WAV: find the lines by their pauses (end card stays silent)
+        ending_span = None
         groups = group(phrases(x), len(lines))
     film = np.zeros(round(90*SR)); t = LEAD
     for i, (line, g) in enumerate(zip(lines, groups)):
@@ -102,6 +104,12 @@ def main():
             t = start+(b-a)+gap
     plan['ending']['at'] = round(lines[-1]['end']+.45, 3)
     plan['duration_seconds'] = round(plan['ending']['at']+TAIL, 2)
+    if ending_span:  # voice the end card just after it appears
+        a, b = max(0., ending_span[0]-.04), ending_span[1]+.06
+        clip = x[round(a*SR):round(b*SR)]
+        s0 = round((plan['ending']['at']+.1)*SR); film[s0:s0+len(clip)] += clip
+        plan['ending']['voiced'] = True
+        plan['duration_seconds'] = round(max(plan['duration_seconds'], plan['ending']['at']+.1+(b-a)+1.5), 2)
     plan['timing_source'] = f'retimed from {Path(sys.argv[1]).name}'
     (ROOT/'timeline.json').write_text(json.dumps(plan, indent=2, ensure_ascii=False)+'\n')
     n = round(plan['duration_seconds']*SR)

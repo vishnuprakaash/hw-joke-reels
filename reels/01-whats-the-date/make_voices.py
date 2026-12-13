@@ -10,7 +10,8 @@ is made separately so the joke timing is fully controlled afterwards by retime.p
 import argparse, base64, json, os, re, subprocess, sys, time, urllib.error, urllib.request
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent
-MODELS = ['gemini-3.8-flash-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-preview-tts']
+# 3.1 first: gemini-3.8-flash-tts reads the 'Say ...:' acting note aloud
+MODELS = ['gemini-3.1-flash-tts-preview', 'gemini-3.8-flash-tts', 'gemini-2.5-flash-preview-tts']
 CFG = json.loads((ROOT/'voices.json').read_text())
 
 
@@ -75,7 +76,8 @@ def make(a):
     out = ROOT/'audio'/'voice_lines'; out.mkdir(parents=True, exist_ok=True)
     model = None
     files = []
-    for i, line in enumerate(CFG['lines']):
+    # the end card can be voiced too (voices.json "ending"); it is made last and placed by retime.py
+    for i, line in enumerate(CFG['lines']+([CFG['ending']] if CFG.get('ending') else [])):
         who = line['speaker']
         raw = out/f'{i+1}_{who}.bin'
         if a.engine == 'edge':
