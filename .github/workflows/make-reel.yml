@@ -86,4 +86,5 @@ jobs:
           path: |
             reels/${{ inputs.reel }}/${{ inputs.reel }}.mp4
             reels/${{ inputs.reel }}/dialogue_raw.wav
+            reels/${{ inputs.reel }}/audio/voice_lines/*.wav
             reels/${{ inputs.reel }}/timeline.json

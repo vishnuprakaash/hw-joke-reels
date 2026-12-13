@@ -94,8 +94,9 @@ def make(a):
         raw_pcm = a.engine == 'gemini' and data[:4] != b'RIFF'
         inp = ['-f', 's16le', '-ar', '24000', '-ac', '1', '-i', str(raw)] if raw_pcm else ['-i', str(raw)]
         subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', *inp, '-ar', '48000', '-ac', '1',
-                        '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,'
-                               'silenceremove=start_periods=1:start_threshold=-45dB,areverse', str(wav)], check=True)
+                        '-af', 'silenceremove=start_periods=1:start_threshold=-50dB,areverse,'
+                               'silenceremove=start_periods=1:start_threshold=-50dB,areverse,'
+                               'loudnorm=I=-18:TP=-2:LRA=11,aresample=48000', str(wav)], check=True)
         files.append(wav); print('line', i+1, who, 'ok via', model)
     # join with 1.2 s gaps so retime.py can find the lines
     gap = ROOT/'audio'/'gap.wav'
@@ -106,6 +107,12 @@ def make(a):
     lst = ROOT/'audio'/'join.txt'; lst.write_text(''.join(f"file '{f}'\n" for f in seq))
     subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(lst),
                     str(ROOT/'dialogue_raw.wav')], check=True)
+    spans, t = [], 0.
+    for f in files:
+        d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(f)],
+                                 capture_output=True, text=True, check=True).stdout)
+        spans.append([round(t, 4), round(t+d, 4)]); t += d+1.2
+    (ROOT/'dialogue_raw.lines.json').write_text(json.dumps(spans)+'\n')
     print('dialogue_raw.wav ready via', model)
 
 

@@ -61,7 +61,20 @@ def main():
     plan = json.loads((ROOT/'timeline.json').read_text())
     x = load(sys.argv[1])
     lines = plan['lines']
-    groups = group(phrases(x), len(lines))
+    spans_file = Path(sys.argv[1]).with_suffix('.lines.json')
+    if spans_file.exists():  # exact line positions written by make_voices.py
+        spans = json.loads(spans_file.read_text())
+        if len(spans) != len(lines):
+            raise SystemExit(f'{spans_file.name} has {len(spans)} lines, timeline.json has {len(lines)}')
+        segs = phrases(x)
+        # each span is already trimmed to the speech, so it is the whole line; inner phrases only time the caption cards
+        groups = []
+        for a, b in spans:
+            g = [[max(p[0], a), min(p[1], b)] for p in segs if p[1] > a and p[0] < b] or [[a, b]]
+            g[0][0], g[-1][1] = a, b
+            groups.append(g)
+    else:  # an uploaded WAV: find the lines by their pauses
+        groups = group(phrases(x), len(lines))
     film = np.zeros(round(90*SR)); t = LEAD
     for i, (line, g) in enumerate(zip(lines, groups)):
         a, b = max(0., g[0][0]-.04), g[-1][1]+.06  # clamp: a negative start made an empty first clip
