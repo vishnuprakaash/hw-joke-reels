@@ -1,6 +1,9 @@
 # Daily reel recipe (used by the 4 PM scheduled run)
 
-1. Pick the first idea in `ideas.md` not marked `[done]`.
+1. Explore: add at least 5 fresh ideas to `ideas.md` (status `new`). Use the idea sources in `SCORING.md`,
+   check that none repeat anything in `done-log.md` or `ideas.md`, and score each one with the rubric.
+   Re-sort the table by score.
+   Pick: a `!` idea first, otherwise the highest score with status `new` whose angle differs from yesterday's reel in `done-log.md`.
 2. Copy the newest reel folder to `reels/NN-short-name` (NN = next number). Keep the look exactly:
    B10 warm living room, faceless white figures, wife in saree with hair bun, husband on the sofa,
    speaker-coloured captions (wife pink, husband gold). Do not restyle.
@@ -12,6 +15,7 @@
    add a small prop only if the joke needs it.
 7. Check locally: fake voices with sine bursts, run `retime.py`, then
    `python3 animation/render.py --contact 0.5,3,6,9,12,15,18,21 --output /tmp/contact.jpg` and look at it.
-8. Mark the idea `[done]` in `ideas.md`, commit, push to main.
+8. Set the idea's status to `done` in `ideas.md`, add a row to `done-log.md`, commit and push to main.
 9. Run the Actions workflow `make-reel.yml` with reel=NN-short-name, voices=gemini, preview_only=false.
+   Then put the run link in the done-log row and push again.
    It falls back to free edge-tts voices automatically if the Gemini free quota is used up.

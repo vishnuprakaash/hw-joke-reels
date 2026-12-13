@@ -1,60 +1,57 @@
-# Joke ideas: husband and wife
+# Idea bank: husband and wife
 
-The daily run takes the first idea not marked `[done]`, writes it as a reel, then marks it `[done]`.
-Add your own ideas anywhere. Keep every reel family-friendly enough for YouTube Shorts and Instagram.
+The daily run picks the highest-scoring idea with status `new`, then moves it to `done-log.md`.
+Every day it also adds at least 5 fresh ideas and scores them. Add your own ideas with status `new`; a `!` in front of the score forces it next.
 
-## 1. Logical husband vs emotional wife
-1. "I'm fine." He believes her, goes back to cricket. The temperature in the room drops 10 degrees.
-2. "I'm cold." He explains the AC is at 24 degrees, which is scientifically comfortable. She wanted a hug, he hands her a thermostat chart.
-3. "What are you thinking?" "Nothing." He is genuinely thinking about nothing. She refuses to believe a brain can do that.
-4. "Do I look fat in this?" He takes 0.5 seconds too long. Freeze frame: "0.5 seconds."
-5. "Do whatever you want." He does what he wants. Wrong answer.
-6. "You never listen to me." "Sorry, what?"
-7. "You've changed." He checks his shirt: "Yes, this morning."
-8. She tells a sad story about her friend. He gives a 3-step solution. She wanted "Oh no!" not a business plan.
-9. "Guess what happened today?" He guesses correctly on the first try and ruins the whole story.
-10. "Which one, the red saree or the maroon one?" They are the same colour. He says so. Silence.
-11. "Remember what day it is?" He checks his phone calendar under the table. (Pilot cousin: different twist.)
-12. "Should I cut my hair?" He says "Sure." She: "So you think my hair is bad?"
+Score = Hook + Relatable + Share/tag + Twist + Comment bait + Rewatch + Easy to animate (each 1 to 5, max 35). Rubric: `SCORING.md`.
 
-## 2. Perennial home fights
-13. AC remote war: she wants 26, he wants 18. The remote ends up hidden in the rice tin.
-14. Blanket stealing at night: time-lapse of the blanket slowly migrating to her side.
-15. "Ready in 5 minutes." Clock shows 5:00, the sun sets, the dosa batter ferments.
-16. Maggi "2 minutes" vs her "2 minutes".
-17. Asking for directions: he trusts his instinct over Google Maps. They reach Pondicherry.
-18. He fixes the leaking tap himself instead of calling the plumber. Now it's a fountain.
-19. Pressure cooker whistles: "I said 3 whistles!" "I counted 3!" The cooker counts 7.
-20. Grocery list: she sends 5 items, he comes back with 2 of them and a power bank.
-21. "I'm not hungry" at the restaurant. She eats half his biryani.
-22. "I have nothing to wear" in front of an almirah that won't close.
-23. Shopping: "just looking" turns into 6 bags; he carries all of them.
-24. Mother-in-law's sambar vs her sambar. He tries to answer diplomatically and fails.
-25. Last seen online at 11:42 but didn't reply to her "Hmm".
-26. Blue ticks, no reply. He was "busy". She saw his reel likes.
-27. New Year resolution: gym from Monday. Monday never comes.
-28. Selfie angles: she takes 47 selfies; he appears in none with his eyes open.
-
-## 3. Wordplay and mix-ups (double meanings, kept clean)
-29. "I need some space." He reorganises the almirah and gives her two whole shelves.
-30. "Give me a ring sometime." He calls her. She meant a diamond.
-31. "Let's take a break." He makes chai and biscuits. She meant from the relationship talk.
-32. "I want something sparkly for our anniversary." He brings Eno.
-33. "Take out the trash." He looks at her brother, who is lying on the sofa.
-34. "Let's do it tonight... I'm so excited!" Cut to: both filing income tax returns at midnight.
-35. "It's too small, I can't fit in." Reveal: the new 1BHK flat in Mumbai.
-36. "Be gentle, it's my first time." Reveal: she is driving his new car.
-37. "Harder! Push harder!" Reveal: he is opening a pickle jar.
-38. "I want it bigger." Reveal: she means the TV. He means his biryani portion.
-39. "Did you finish?" "Almost..." Reveal: the last episode of her serial.
-40. "You're so hot right now." He is standing next to the gas stove sweating.
-41. "Let's go somewhere nice." He picks the restaurant with the fastest service.
-42. "I'm all yours tonight." Reveal: she means all the dishes are his tonight.
-
-## 4. Married-life truths
-43. Before marriage he wrote poems; after marriage he forwards Good Morning images.
-44. Wedding album night: "Who is that thin man?" "You."
-45. She hints for a gift for 30 days. He finally understands on day 31.
-46. EMI day: both pretend to be asleep when the bank SMS arrives.
-47. Relatives ask "Good news when?" He answers "Sensex is up." 
-48. He says "Your mom is calling." She takes the phone to the balcony. 90 minutes later: still there.
+| # | Score | H | R | S | T | C | L | A | Angle | Idea | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 37 | 33 | 5 | 4 | 5 | 5 | 4 | 5 | 5 | Double meaning (clean reveal) | "Harder! Push harder!" Reveal: he is opening a pickle jar. | new |
+| 24 | 32 | 5 | 5 | 5 | 4 | 5 | 3 | 5 | Home fights | Mother-in-law's sambar vs hers. He tries diplomacy and fails. | new |
+| 32 | 32 | 5 | 4 | 5 | 5 | 4 | 4 | 5 | Double meaning (clean reveal) | "I want something sparkly for our anniversary." He brings Eno. | new |
+| 39 | 32 | 5 | 4 | 5 | 5 | 4 | 4 | 5 | Double meaning (clean reveal) | "Did you finish?" "Almost..." Reveal: the last episode of her serial. | new |
+| 42 | 32 | 5 | 4 | 5 | 5 | 4 | 4 | 5 | Double meaning (clean reveal) | "I'm all yours tonight." Reveal: all the dishes are his tonight. | new |
+| 47 | 32 | 4 | 5 | 5 | 4 | 5 | 4 | 5 | Married-life truths | Relatives: "Good news when?" He: "Sensex is up." | new |
+| 4 | 31 | 5 | 5 | 4 | 4 | 4 | 4 | 5 | Logical husband vs emotional wife | "Do I look fat in this?" He takes 0.5 seconds too long. Freeze frame: "0.5 seconds." | new |
+| 33 | 31 | 4 | 4 | 5 | 5 | 5 | 4 | 4 | Double meaning (clean reveal) | "Take out the trash." He looks at her brother on the sofa. | new |
+| 1 | 30 | 4 | 5 | 5 | 3 | 5 | 3 | 5 | Logical husband vs emotional wife | "I'm fine." He believes her, goes back to cricket. The room temperature drops 10 degrees. | new |
+| 10 | 30 | 4 | 5 | 5 | 3 | 5 | 3 | 5 | Logical husband vs emotional wife | "Red saree or maroon?" Same colour. He says so. Silence. | new |
+| 13 | 30 | 4 | 5 | 5 | 4 | 5 | 3 | 4 | Home fights | AC remote war: 26 vs 18. The remote ends up hidden in the rice tin. | new |
+| 26 | 30 | 4 | 5 | 5 | 4 | 4 | 3 | 5 | Home fights | Blue ticks, no reply, he was "busy". She saw his reel likes. | new |
+| 29 | 30 | 5 | 4 | 5 | 4 | 4 | 4 | 4 | Double meaning (clean reveal) | "I need some space." He gives her two whole almirah shelves. | new |
+| 34 | 30 | 5 | 3 | 5 | 5 | 4 | 4 | 4 | Double meaning (clean reveal) | "Let's do it tonight, I'm so excited!" Reveal: filing income tax at midnight. | new |
+| 35 | 30 | 5 | 4 | 5 | 5 | 4 | 4 | 3 | Double meaning (clean reveal) | "It's too small, I can't fit in." Reveal: the new 1BHK in Mumbai. | new |
+| 36 | 30 | 5 | 4 | 5 | 5 | 4 | 4 | 3 | Double meaning (clean reveal) | "Be gentle, it's my first time." Reveal: she is driving his new car. | new |
+| 44 | 30 | 4 | 5 | 5 | 4 | 4 | 4 | 4 | Married-life truths | Wedding album: "Who is that thin man?" "You." | new |
+| 2 | 29 | 4 | 5 | 5 | 3 | 4 | 3 | 5 | Logical husband vs emotional wife | "I'm cold." He says the AC at 24°C is scientifically comfortable and shows a chart. She wanted a hug. | new |
+| 3 | 29 | 4 | 5 | 5 | 3 | 5 | 3 | 4 | Logical husband vs emotional wife | "What are you thinking?" "Nothing." He genuinely is. She refuses to believe a brain can do that. | new |
+| 5 | 29 | 4 | 5 | 5 | 3 | 4 | 3 | 5 | Logical husband vs emotional wife | "Do whatever you want." He does what he wants. Wrong answer. | new |
+| 6 | 29 | 4 | 5 | 4 | 4 | 3 | 4 | 5 | Logical husband vs emotional wife | "You never listen to me." "Sorry, what?" | new |
+| 12 | 29 | 4 | 5 | 5 | 3 | 4 | 3 | 5 | Logical husband vs emotional wife | "Should I cut my hair?" "Sure." "So you think my hair is bad?" | new |
+| 15 | 29 | 4 | 5 | 5 | 4 | 4 | 3 | 4 | Home fights | "Ready in 5 minutes." The sun sets, the dosa batter ferments. | new |
+| 20 | 29 | 4 | 5 | 5 | 4 | 4 | 3 | 4 | Home fights | She sends 5 grocery items; he brings 2 of them and a power bank. | new |
+| 21 | 29 | 4 | 5 | 5 | 3 | 5 | 3 | 4 | Home fights | "I'm not hungry" at the restaurant. She eats half his biryani. | new |
+| 25 | 29 | 4 | 5 | 5 | 3 | 4 | 3 | 5 | Home fights | Last seen 11:42 but didn't reply to her "Hmm". | new |
+| 30 | 29 | 4 | 4 | 5 | 4 | 3 | 4 | 5 | Double meaning (clean reveal) | "Give me a ring sometime." He calls her. She meant a diamond. | new |
+| 7 | 28 | 4 | 4 | 4 | 4 | 3 | 4 | 5 | Logical husband vs emotional wife | "You've changed." He checks his shirt: "Yes, this morning." | new |
+| 8 | 28 | 3 | 5 | 5 | 3 | 5 | 2 | 5 | Logical husband vs emotional wife | Sad story about her friend; he gives a 3-step solution. She wanted "Oh no!", not a business plan. | new |
+| 14 | 28 | 4 | 5 | 5 | 3 | 4 | 4 | 3 | Home fights | Blanket stealing: time-lapse of the blanket migrating to her side. | new |
+| 19 | 28 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | Home fights | "I said 3 whistles!" "I counted 3!" The cooker counts 7. | new |
+| 40 | 28 | 5 | 4 | 4 | 4 | 3 | 4 | 4 | Double meaning (clean reveal) | "You're so hot right now." He's next to the gas stove, sweating. | new |
+| 43 | 28 | 4 | 5 | 5 | 3 | 4 | 3 | 4 | Married-life truths | Before marriage he wrote poems; now he forwards Good Morning images. | new |
+| 48 | 28 | 4 | 5 | 5 | 3 | 4 | 3 | 4 | Married-life truths | "Your mom is calling." She goes to the balcony. 90 minutes later: still there. | new |
+| 9 | 27 | 4 | 4 | 4 | 4 | 3 | 3 | 5 | Logical husband vs emotional wife | "Guess what happened today?" He guesses right first try and ruins the whole story. | new |
+| 11 | 27 | 4 | 5 | 4 | 3 | 3 | 3 | 5 | Logical husband vs emotional wife | "Remember what day it is?" He checks his phone calendar under the table. | new |
+| 18 | 27 | 4 | 4 | 4 | 4 | 3 | 4 | 4 | Home fights | He fixes the tap himself instead of the plumber. Now it's a fountain. | new |
+| 22 | 27 | 4 | 5 | 4 | 3 | 4 | 3 | 4 | Home fights | "I have nothing to wear" in front of an almirah that won't close. | new |
+| 28 | 27 | 4 | 4 | 4 | 4 | 3 | 4 | 4 | Home fights | She takes 47 selfies; he has his eyes closed in all of them. | new |
+| 31 | 27 | 4 | 4 | 4 | 4 | 3 | 3 | 5 | Double meaning (clean reveal) | "Let's take a break." He makes chai and biscuits. | new |
+| 38 | 27 | 5 | 3 | 4 | 4 | 3 | 4 | 4 | Double meaning (clean reveal) | "I want it bigger." She means the TV. He means his biryani portion. | new |
+| 45 | 27 | 3 | 5 | 5 | 3 | 4 | 3 | 4 | Married-life truths | She hints for a gift for 30 days. He gets it on day 31. | new |
+| 46 | 27 | 4 | 5 | 4 | 3 | 3 | 3 | 5 | Married-life truths | EMI SMS arrives; both pretend to be asleep. | new |
+| 17 | 26 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | Home fights | He trusts instinct over Google Maps. They reach Pondicherry. | new |
+| 16 | 24 | 3 | 4 | 4 | 3 | 3 | 3 | 4 | Home fights | Maggi "2 minutes" vs her "2 minutes". | new |
+| 23 | 24 | 3 | 4 | 4 | 3 | 3 | 3 | 4 | Home fights | "Just looking" turns into 6 bags; he carries all of them. | new |
+| 41 | 24 | 3 | 4 | 4 | 3 | 3 | 3 | 4 | Double meaning (clean reveal) | "Let's go somewhere nice." He picks the restaurant with the fastest service. | new |
+| 27 | 22 | 3 | 4 | 3 | 3 | 2 | 3 | 4 | Home fights | Gym from Monday. Monday never comes. | new |

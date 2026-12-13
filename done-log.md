@@ -1,0 +1,8 @@
+# Done log
+
+Every reel that was made. The daily run adds a row; check this before picking an idea so nothing repeats.
+Fill in Views (after 7 days) yourself, or ask Claude to, so the scoring can learn what works.
+
+| Date | Reel folder | Idea # | Angle | Title | Score | Actions run | Views (7 days) |
+|---|---|---|---|---|---|---|---|
+| 2026-12-13 | 01-whats-the-date | pilot | Logical husband vs emotional wife | What's the date today? | pilot | made outside GitHub | |
