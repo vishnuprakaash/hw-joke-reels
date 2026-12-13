@@ -1,0 +1,18 @@
+{
+  "gemini_voices": {"wife": "Kore", "husband": "Puck"},
+  "edge_voices": {"wife": "en-IN-NeerjaNeural", "husband": "en-IN-PrabhatNeural"},
+  "lines": [
+    {"speaker": "wife", "style": "Say casually, distracted while filling in a form, calm Indian English accent",
+     "text": "Hey... what's the date today?"},
+    {"speaker": "husband", "style": "Say in a rising panic, fast, Indian English accent, each question more desperate",
+     "text": "The date? Wait. Is it our anniversary? Your birthday? Your mom's birthday?!", "edge_rate": "+15%"},
+    {"speaker": "wife", "style": "Say flatly and calmly, a little amused, Indian English accent",
+     "text": "Relax. I'm just filling a form."},
+    {"speaker": "husband", "style": "Say with a huge relieved exhale, then smug and relaxed, Indian English accent",
+     "text": "Phew... it's the thirteenth.", "edge_rate": "-5%"},
+    {"speaker": "wife", "style": "Say slowly, sweetly but dangerously, stressing MY, Indian English accent",
+     "text": "Okay. And what's MY birthday?", "edge_rate": "-10%"},
+    {"speaker": "husband", "style": "Say in a tiny, guilty, hopeful voice, Indian English accent",
+     "text": "...Also the thirteenth?", "edge_rate": "-10%", "edge_pitch": "+5Hz"}
+  ]
+}

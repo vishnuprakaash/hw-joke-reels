@@ -1,0 +1,29 @@
+{
+  "title": "What's the date today?",
+  "fps": 30,
+  "duration_seconds": 23.5,
+  "timing_source": "placeholder (no voice yet); retime from real dialogue audio",
+  "lines": [
+    {"id": "w1", "speaker": "wife", "start": 0.40, "end": 2.30,
+     "cards": [{"at": 0.40, "lines": [["Hey... what's the ", "date", " today?"]]}]},
+    {"id": "h1", "speaker": "husband", "start": 2.90, "end": 7.80,
+     "cards": [
+       {"at": 2.90, "lines": [["The ", "date?", ""], ["", "Wait.", ""]]},
+       {"at": 4.00, "lines": [["Is it our ", "anniversary?", ""]]},
+       {"at": 5.50, "lines": [["Your ", "birthday?", ""]]},
+       {"at": 6.40, "lines": [["Your ", "MOM'S", ""], ["", "birthday?!", ""]]}
+     ]},
+    {"id": "w2", "speaker": "wife", "start": 8.50, "end": 10.40,
+     "cards": [{"at": 8.50, "lines": [["", "Relax.", ""], ["I'm just filling a ", "form.", ""]]}]},
+    {"id": "h2", "speaker": "husband", "start": 11.00, "end": 13.20,
+     "cards": [
+       {"at": 11.00, "lines": [["", "Phew...", ""]]},
+       {"at": 11.90, "lines": [["It's the ", "13th.", ""]]}
+     ]},
+    {"id": "w3", "speaker": "wife", "start": 13.90, "end": 16.20,
+     "cards": [{"at": 13.90, "lines": [["Okay.", "", ""], ["And what's ", "MY", " birthday?"]]}]},
+    {"id": "h3", "speaker": "husband", "start": 18.40, "end": 20.00,
+     "cards": [{"at": 18.40, "small": true, "lines": [["...Also the ", "13th?", ""]]}]}
+  ],
+  "ending": {"at": 20.50, "lines": [["", "Wrong", " answer."]]}
+}

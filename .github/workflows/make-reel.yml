@@ -1,0 +1,75 @@
+name: Make reel
+
+on:
+  workflow_dispatch:
+    inputs:
+      reel:
+        description: "Reel folder inside reels/"
+        default: "01-whats-the-date"
+        required: true
+      voices:
+        description: "Voice engine: gemini (needs GEMINI_API_KEY secret), edge (free, no key), or uploaded (use dialogue_raw.wav already in the reel folder)"
+        type: choice
+        options: [gemini, edge, uploaded]
+        default: gemini
+      preview_only:
+        description: "Only render the first 8.5 seconds (faster check)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: reels/${{ inputs.reel }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q pillow numpy scipy edge-tts
+
+      - name: Make voices
+        if: inputs.voices != 'uploaded'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 make_voices.py --engine "${{ inputs.voices }}"
+
+      - name: Check uploaded voices
+        if: inputs.voices == 'uploaded'
+        run: test -f dialogue_raw.wav || { echo "No dialogue_raw.wav in reels/${{ inputs.reel }}"; exit 1; }
+
+      - name: Fit picture to voices
+        run: python3 retime.py dialogue_raw.wav
+
+      - name: Music, sound effects and mix
+        run: python3 make_audio.py
+
+      - name: Render video
+        run: |
+          if [ "${{ inputs.preview_only }}" = "true" ]; then
+            python3 render_parallel.py 0 8.5 picture.mp4
+          else
+            python3 render_parallel.py
+          fi
+          python3 build_video.py --output "${{ inputs.reel }}.mp4"
+
+      - name: Upload video
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.reel }}-${{ inputs.voices }}
+          retention-days: 30
+          path: |
+            reels/${{ inputs.reel }}/${{ inputs.reel }}.mp4
+            reels/${{ inputs.reel }}/dialogue_raw.wav
+            reels/${{ inputs.reel }}/timeline.json
