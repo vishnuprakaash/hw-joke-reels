@@ -1,4 +1,4 @@
-# HW Joke reels
+# HW Joke reels (@yes.dear.toons)
 
 Faceless husband-and-wife joke Shorts/Reels, drawn with code (warm living-room stick figures)
 and voiced for free. Every reel is a folder in `reels/`.
