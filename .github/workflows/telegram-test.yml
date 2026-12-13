@@ -1,0 +1,21 @@
+name: Telegram test
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send a test message
+        env:
+          TG_BOT_KEY: ${{ secrets.TG_BOT_KEY }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+        run: |
+          curl -sS --fail-with-body -o tg.json "https://api.telegram.org/bot${TG_BOT_KEY}/sendMessage" \
+            --form-string "chat_id=${TG_CHAT_ID}" \
+            --form-string "text=yes.dear.toons reel bot is connected. Daily reels will arrive here." \
+            || { echo "Telegram failed:"; cat tg.json; exit 1; }
+          echo ok
