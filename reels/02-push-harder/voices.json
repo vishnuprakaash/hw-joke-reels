@@ -1,0 +1,54 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "lines": [
+    {
+      "speaker": "wife",
+      "style": "Say urgently and encouragingly, like a coach cheering, a bit breathless, Indian English accent",
+      "text": "Come on... harder! Push harder!",
+      "edge_rate": "+5%"
+    },
+    {
+      "speaker": "husband",
+      "style": "Say through gritted teeth, straining hard, out of breath, Indian English accent",
+      "text": "I'm trying! I'm giving it everything I've got!",
+      "edge_rate": "+5%"
+    },
+    {
+      "speaker": "wife",
+      "style": "Say excitedly and urgently, cheering, Indian English accent",
+      "text": "Don't stop now! We're almost there!"
+    },
+    {
+      "speaker": "husband",
+      "style": "Say with a long strained groan, then give up, defeated, Indian English accent",
+      "text": "Aaagh... it's stuck!",
+      "edge_rate": "-5%"
+    },
+    {
+      "speaker": "wife",
+      "style": "Say flatly, bored and unimpressed, Indian English accent",
+      "text": "Ugh. Give it here.",
+      "edge_rate": "-5%"
+    },
+    {
+      "speaker": "husband",
+      "style": "Say in a tiny, embarrassed voice, trying to save his pride, Indian English accent",
+      "text": "...I loosened it for you.",
+      "edge_rate": "-10%",
+      "edge_pitch": "+5Hz"
+    }
+  ],
+  "ending": {
+    "speaker": "wife",
+    "style": "Say flatly, dryly and slowly, not believing him at all, Indian English accent",
+    "text": "Sure you did.",
+    "edge_rate": "-15%"
+  }
+}

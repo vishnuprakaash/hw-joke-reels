@@ -6,3 +6,4 @@ Fill in Views (after 7 days) yourself, or ask Claude to, so the scoring can lear
 | Date | Reel folder | Idea # | Angle | Title | Score | Actions run | Views (7 days) |
 |---|---|---|---|---|---|---|---|
 | 2026-12-13 | 01-whats-the-date | pilot | Logical husband vs emotional wife | What's the date today? | pilot | made outside GitHub | |
+| 2026-12-14 | 02-push-harder | 37 | Double meaning (clean reveal) | Push harder! (pickle jar) | 33 | not run yet | |

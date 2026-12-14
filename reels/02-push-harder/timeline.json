@@ -1,0 +1,33 @@
+{
+  "title": "Push harder!",
+  "fps": 30,
+  "duration_seconds": 22.0,
+  "timing_source": "placeholder (no voice yet); retime from real dialogue audio",
+  "lines": [
+    {"id": "w1", "speaker": "wife", "start": 0.40, "end": 2.60,
+     "cards": [
+       {"at": 0.40, "lines": [["Come on... ", "harder!", ""]]},
+       {"at": 1.50, "lines": [["Push ", "HARDER!", ""]]}
+     ]},
+    {"id": "h1", "speaker": "husband", "start": 3.20, "end": 5.80,
+     "cards": [
+       {"at": 3.20, "lines": [["I'm ", "trying!", ""]]},
+       {"at": 4.10, "lines": [["I'm giving it ", "everything", ""], ["I've got!", "", ""]]}
+     ]},
+    {"id": "w2", "speaker": "wife", "start": 6.40, "end": 8.40,
+     "cards": [
+       {"at": 6.40, "lines": [["Don't ", "stop", " now!"]]},
+       {"at": 7.40, "lines": [["We're ", "almost", " there!"]]}
+     ]},
+    {"id": "h2", "speaker": "husband", "start": 9.00, "end": 10.80,
+     "cards": [
+       {"at": 9.00, "lines": [["", "Aaagh...", ""]]},
+       {"at": 9.90, "lines": [["It's ", "stuck!", ""]]}
+     ]},
+    {"id": "w3", "speaker": "wife", "start": 11.60, "end": 13.00,
+     "cards": [{"at": 11.60, "lines": [["Ugh. ", "Give it", " here."]]}]},
+    {"id": "h3", "speaker": "husband", "start": 15.30, "end": 17.00,
+     "cards": [{"at": 15.30, "small": true, "lines": [["...I ", "loosened", " it for you."]]}]}
+  ],
+  "ending": {"at": 17.45, "lines": [["", "Sure", " you did."]]}
+}
