@@ -4,6 +4,9 @@
    check that none repeat anything in `done-log.md` or `ideas.md`, and score each one with the rubric.
    Re-sort the table by score.
    Pick: a `!` idea first, otherwise the highest score with status `new` whose angle differs from yesterday's reel in `done-log.md`.
+   Double meaning is rare (Vishnu, 2026-12-15): pick a "Double meaning" idea only if none of the last 7 reels in
+   `done-log.md` was one, and only if no other idea is within 3 points of it. Otherwise skip it and take the best non-double-meaning idea.
+   When exploring, at most 1 of the day's new ideas may be a double meaning; the rest use other angles.
 2. Copy the newest reel folder to `reels/NN-short-name` (NN = next number). Keep the look exactly:
    B10 warm living room, faceless white figures, wife in saree with hair bun, husband on the sofa,
    speaker-coloured captions (wife pink, husband gold). Do not restyle.

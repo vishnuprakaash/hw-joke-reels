@@ -12,7 +12,8 @@
 
 Rules for the daily run:
 - Score honestly: a weak idea's score goes down, even if it is ours.
-- Don't use the same angle two days in a row (see done-log.md). Rotate: Logical vs emotional, Home fights, Double meaning, Married-life truths, plus new angles you discover.
+- Don't use the same angle two days in a row (see done-log.md). Rotate mainly between: Logical vs emotional, Home fights, Married-life truths, Role swap, Then vs now, Phone/WhatsApp life, Misheard words, plus new angles you discover.
+- Double meaning is rare: at most one reel in any 7 days, and at most 1 new double-meaning idea per day (Vishnu's rule, 2026-12-15). See DAILY.md.
 - Tie-break: higher Hook first, then Share/tag.
 - Double meanings must resolve clean (safe for YouTube Shorts, Instagram and a family audience).
 - Once real view counts are added to done-log.md, change the weights to match what actually worked.
