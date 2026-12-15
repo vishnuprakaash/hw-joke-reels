@@ -11,7 +11,9 @@
    B10 warm living room, faceless white figures, wife in saree with hair bun, husband on the sofa,
    speaker-coloured captions (wife pink, husband gold). Do not restyle.
 3. Write `script.md` (4 to 8 short lines, 15 to 30 seconds, punchline last, a silent beat before it).
-4. Write `voices.json` (lines, speakers, acting notes for Gemini, edge rate/pitch) and an `ending` entry that voices
+4. Write `voices.json` (lines, speakers, acting notes for Gemini, edge rate/pitch). Every acting note must ask for
+   "a brisk natural pace, no long pauses" (notes like "slowly" or "with a pause" made reel 03 run 41 s), because the free
+   Gemini quota only covers one full run a day. Add an `ending` entry that voices
    the end card (usually the wife, flat and cold), the same way as reel 01.
 5. Write `timeline.json`: one entry per line in the same order, caption cards with the key word highlighted,
    plus an `ending` card. Times can be rough; retime.py refits them to the real voices.
