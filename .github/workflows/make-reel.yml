@@ -49,11 +49,17 @@ jobs:
         if: inputs.voices == 'uploaded'
         run: test -f dialogue_raw.wav || { echo "No dialogue_raw.wav in reels/${{ inputs.reel }}"; exit 1; }
 
+      - name: Check voices (audit before render)
+        run: if [ -f check_audio.py ]; then python3 check_audio.py; fi
+
       - name: Fit picture to voices
         run: python3 retime.py dialogue_raw.wav
 
       - name: Music, sound effects and mix
         run: python3 make_audio.py
+
+      - name: Check dialogue vs music in the mix
+        run: if [ -f check_audio.py ]; then python3 check_audio.py --mix; fi
 
       - name: Render video
         run: |
