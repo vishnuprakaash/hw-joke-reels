@@ -14,9 +14,9 @@ ROOT = Path(__file__).resolve().parent
 
 def load(p):
     sr, x = wavfile.read(p)
+    if x.dtype.kind == 'i':
+        x = x.astype(np.float64)/float(np.iinfo(x.dtype).max)
     x = x.astype(np.float64)
-    if x.dtype.kind == 'i' or np.abs(x).max() > 2:
-        x /= 32768.
     if x.ndim > 1:
         x = x.mean(axis=1)
     return sr, x
@@ -43,7 +43,12 @@ for i, line in enumerate(lines):
     peak = max(e)
     # first word = first 0.5 s of the line (where a lone "Hmm."/"Ugh." sits)
     head = max(e[:5]) if e else -99
+    # first sound burst: how long the opening word lasts before the first dip
+    above = [v > peak-15 for v in e]
+    first = next((k for k, v in enumerate(above) if not v and k > 0), len(above))*.1
     flag = '  <-- QUIET START' if head < peak-12 else ''
+    if first < .3 and len(e) > 8 and line['text'].split()[0].strip('.,!?').lower() in ('hmm', 'hm', 'ugh', 'oh', 'ah', 'uh', 'mm'):
+        flag += '  <-- FIRST WORD TOO SHORT (%.1fs)' % first
     warn += bool(flag)
     print(f"line {i+1} {line['speaker']:7s} {len(x)/sr:5.2f}s  peak {peak:6.1f} dB  first 0.5s {head:6.1f} dB{flag}  | {line['text']}")
     print('    env:', ' '.join(f'{v:.0f}' for v in e))
