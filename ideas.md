@@ -8,7 +8,7 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 
 | # | Gate | Score | Su | P | F | R | S | Angle | Idea | Status |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 59 | pass | 23 | 4 | 4 | 5 | 5 | 5 | Year-end | Her "2026 Wrapped" for him: top word "Hmm", minutes listening to wife: 4. His for her: "I'm not angry", said 1,248 times. | new |
+| 59 | pass | 23 | 4 | 4 | 5 | 5 | 5 | Year-end | Her "2026 Wrapped" for him: top word "Hmm", minutes listening to wife: 4. His for her: "I'm not angry", said 1,248 times. | done |
 | 56 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Then vs now | Newlyweds: "You hang up first." "No, you." 10 years later the whole call is: "Milk?" "Got it." Click. | new |
 | 47 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Married-life truths | Relatives: "Good news when?" He: "Sensex is up." | new |
 | 55 | pass | 22 | 5 | 4 | 4 | 4 | 5 | Phone/WhatsApp life | He laughs at his phone. "Show me." It is a meme about wives. Silence. She forwards it to his mother. | new |
