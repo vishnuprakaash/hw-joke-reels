@@ -7,4 +7,4 @@ Fill in Views (after 7 days) yourself, or ask Claude to, so the scoring can lear
 |---|---|---|---|---|---|---|---|
 | 2026-12-13 | 01-whats-the-date | pilot | Logical husband vs emotional wife | What's the date today? | pilot | made outside GitHub | |
 | 2026-12-14 | 02-push-harder | 37 | Double meaning (clean reveal) | Push harder! (pickle jar) | 33 | [run](https://github.com/vishnuprakaash/hw-joke-reels/actions/runs/49442938339) | |
-| 2026-12-15 | 03-whose-sambar | 24 | Home fights | Whose sambar is better? (mother-in-law tiffin reveal) | 32 | (starting) | |
+| 2026-12-15 | 03-whose-sambar | 24 | Home fights | Whose sambar is better? (mother-in-law tiffin reveal) | 32 | [run](https://github.com/vishnuprakaash/hw-joke-reels/actions/runs/49510368712) | |
