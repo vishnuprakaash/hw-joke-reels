@@ -8,7 +8,7 @@ Fill in Views (after 7 days) yourself, or ask Claude to, so the scoring can lear
 | 2026-12-13 | 01-whats-the-date | pilot | Logical husband vs emotional wife | What's the date today? | pilot | made outside GitHub | |
 | 2026-12-14 | 02-push-harder | 37 | Double meaning (clean reveal) | Push harder! (pickle jar) | 33 | [run](https://github.com/vishnuprakaash/hw-joke-reels/actions/runs/49442938339) | |
 | 2026-12-15 | 03-whose-sambar | 24 | Home fights | Whose sambar is better? (mother-in-law tiffin reveal) | 32 | [run 1, Gemini voices, 41 s](https://github.com/vishnuprakaash/hw-joke-reels/actions/runs/49510368712); [run 2, edge voices, 33 s](https://github.com/vishnuprakaash/hw-joke-reels/actions/runs/49513639483) | |
-| 2026-12-15 | 04-wrapped | 59 | Year-end | 2026 Wrapped (replaces 03 for today; punch: "I'm NOT angry!" "...A thousand and one.") | comedy 24/25, gate pass | [run, edge voices, 25 s](https://github.com/vishnuprakaash/hw-joke-reels/actions/runs/49530802598) | |
+| 2026-12-15 | 04-wrapped | 59 | Year-end | 2026 Wrapped (replaces 03 for today; punch: "I'm NOT angry!" "...A thousand and one.") | comedy 24/25, gate pass | [run 1](https://github.com/vishnuprakaash/hw-joke-reels/actions/runs/49530802598) ("Hmm" inaudible); [run 2, edge voices, 26 s](https://github.com/vishnuprakaash/hw-joke-reels/actions/runs/49537448195) | |
 
 Comedy gate check, 2026-12-15 (see SCORING.md): reel 03 "Whose sambar is better?" FAILS the gate (comedy score 15/25,
 Surprise 2, One-step 2): viewers guess "no right answer" before the punch, the tiffin twist takes three steps to work out,
