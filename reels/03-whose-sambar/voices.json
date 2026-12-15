@@ -1,0 +1,54 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "lines": [
+    {
+      "speaker": "wife",
+      "style": "Say sweetly but a little too sweetly, like a trap, with a pause before the last part, Indian English accent",
+      "text": "Be honest. Whose sambar is better? Mine... or your mother's?"
+    },
+    {
+      "speaker": "husband",
+      "style": "Say slowly and carefully, like a nervous diplomat choosing every word, Indian English accent",
+      "text": "Both are... equally... wonderful.",
+      "edge_rate": "-10%"
+    },
+    {
+      "speaker": "wife",
+      "style": "Say firmly and coldly, each word separate, Indian English accent",
+      "text": "Equally? Pick. One.",
+      "edge_rate": "-10%"
+    },
+    {
+      "speaker": "husband",
+      "style": "Say fast and panicky, over-enthusiastic, trying too hard, Indian English accent",
+      "text": "Yours! Yours is a hundred times better!",
+      "edge_rate": "+10%"
+    },
+    {
+      "speaker": "wife",
+      "style": "Say flatly and calmly, totally unimpressed, Indian English accent",
+      "text": "Your mother made this one. She sent it this morning.",
+      "edge_rate": "-5%"
+    },
+    {
+      "speaker": "husband",
+      "style": "Say in a tiny, guilty voice, trying to save himself, Indian English accent",
+      "text": "...Which is why it tasted just like yours.",
+      "edge_rate": "-10%",
+      "edge_pitch": "+5Hz"
+    }
+  ],
+  "ending": {
+    "speaker": "wife",
+    "style": "Say flatly, coldly and slowly, Indian English accent",
+    "text": "Enjoy the sofa tonight.",
+    "edge_rate": "-15%"
+  }
+}

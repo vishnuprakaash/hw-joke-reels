@@ -8,15 +8,17 @@ Score = Hook + Relatable + Share/tag + Twist + Comment bait + Rewatch + Easy to 
 | # | Score | H | R | S | T | C | L | A | Angle | Idea | Status |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 37 | 33 | 5 | 4 | 5 | 5 | 4 | 5 | 5 | Double meaning (clean reveal) | "Harder! Push harder!" Reveal: he is opening a pickle jar. | done |
-| 24 | 32 | 5 | 5 | 5 | 4 | 5 | 3 | 5 | Home fights | Mother-in-law's sambar vs hers. He tries diplomacy and fails. | new |
+| 24 | 32 | 5 | 5 | 5 | 4 | 5 | 3 | 5 | Home fights | Mother-in-law's sambar vs hers. He tries diplomacy and fails. | done |
 | 32 | 32 | 5 | 4 | 5 | 5 | 4 | 4 | 5 | Double meaning (clean reveal) | "I want something sparkly for our anniversary." He brings Eno. | new |
 | 39 | 32 | 5 | 4 | 5 | 5 | 4 | 4 | 5 | Double meaning (clean reveal) | "Did you finish?" "Almost..." Reveal: the last episode of her serial. | new |
 | 42 | 32 | 5 | 4 | 5 | 5 | 4 | 4 | 5 | Double meaning (clean reveal) | "I'm all yours tonight." Reveal: all the dishes are his tonight. | new |
 | 49 | 32 | 5 | 4 | 5 | 5 | 4 | 5 | 4 | Misheard words | "Let's have a baby..." He freezes, eyes wide. "...corn manchurian. I'm ordering." | new |
 | 47 | 32 | 4 | 5 | 5 | 4 | 5 | 4 | 5 | Married-life truths | Relatives: "Good news when?" He: "Sensex is up." | new |
+| 55 | 32 | 4 | 5 | 5 | 4 | 5 | 4 | 5 | Phone/WhatsApp life | He laughs at his phone. "Show me." It is a meme about wives. Silence. She forwards it to his mother. | new |
 | 4 | 31 | 5 | 5 | 4 | 4 | 4 | 4 | 5 | Logical husband vs emotional wife | "Do I look fat in this?" He takes 0.5 seconds too long. Freeze frame: "0.5 seconds." | new |
 | 33 | 31 | 4 | 4 | 5 | 5 | 5 | 4 | 4 | Double meaning (clean reveal) | "Take out the trash." He looks at her brother on the sofa. | new |
 | 50 | 31 | 4 | 4 | 5 | 4 | 5 | 4 | 5 | Married-life truths | New Year resolution: "No fighting this year." 12:01 AM: fight over whose idea it was. | new |
+| 56 | 31 | 4 | 5 | 5 | 4 | 4 | 4 | 5 | Then vs now | Newlyweds: "You hang up first." "No, you." 10 years later the whole call is: "Milk?" "Got it." Click. | new |
 | 29 | 30 | 5 | 4 | 5 | 4 | 4 | 4 | 4 | Double meaning (clean reveal) | "I need some space." He gives her two whole almirah shelves. | new |
 | 34 | 30 | 5 | 3 | 5 | 5 | 4 | 4 | 4 | Double meaning (clean reveal) | "Let's do it tonight, I'm so excited!" Reveal: filing income tax at midnight. | new |
 | 35 | 30 | 5 | 4 | 5 | 5 | 4 | 4 | 3 | Double meaning (clean reveal) | "It's too small, I can't fit in." Reveal: the new 1BHK in Mumbai. | new |
@@ -26,6 +28,8 @@ Score = Hook + Relatable + Share/tag + Twist + Comment bait + Rewatch + Easy to 
 | 13 | 30 | 4 | 5 | 5 | 4 | 5 | 3 | 4 | Home fights | AC remote war: 26 vs 18. The remote ends up hidden in the rice tin. | new |
 | 26 | 30 | 4 | 5 | 5 | 4 | 4 | 3 | 5 | Home fights | Blue ticks, no reply, he was "busy". She saw his reel likes. | new |
 | 44 | 30 | 4 | 5 | 5 | 4 | 4 | 4 | 4 | Married-life truths | Wedding album: "Who is that thin man?" "You." | new |
+| 57 | 30 | 4 | 5 | 5 | 4 | 4 | 3 | 5 | Misheard words | "Get me something for my neck." He brings a tube of pain balm. She meant a necklace. | new |
+| 58 | 30 | 4 | 5 | 5 | 4 | 5 | 3 | 4 | Married-life truths | Wedding season: he is ready in 3 minutes, she takes 3 hours, then makes him change his shirt to match her saree. | new |
 | 51 | 29 | 5 | 5 | 4 | 4 | 3 | 4 | 4 | Double meaning (clean reveal) | "Turn it on, I'm ready!" Reveal: cold December morning, she is waiting for the geyser. | new |
 | 2 | 29 | 4 | 5 | 5 | 3 | 4 | 3 | 5 | Logical husband vs emotional wife | "I'm cold." He says the AC at 24°C is scientifically comfortable and shows a chart. She wanted a hug. | new |
 | 3 | 29 | 4 | 5 | 5 | 3 | 5 | 3 | 4 | Logical husband vs emotional wife | "What are you thinking?" "Nothing." He genuinely is. She refuses to believe a brain can do that. | new |
@@ -38,6 +42,8 @@ Score = Hook + Relatable + Share/tag + Twist + Comment bait + Rewatch + Easy to 
 | 30 | 29 | 4 | 4 | 5 | 4 | 3 | 4 | 5 | Double meaning (clean reveal) | "Give me a ring sometime." He calls her. She meant a diamond. | new |
 | 52 | 29 | 4 | 3 | 5 | 4 | 5 | 3 | 5 | Role swap: logical wife, emotional husband | He: "Do I look fat in this kurta?" She: "Yes." He sulks on the sofa all evening. | new |
 | 53 | 29 | 4 | 4 | 5 | 4 | 4 | 3 | 5 | Phone/WhatsApp life | "Why am I saved as Bank in your phone?" "Every time you call, money goes." | new |
+| 59 | 29 | 4 | 5 | 5 | 4 | 4 | 3 | 4 | Year-end | Her "2026 Wrapped" for him: top word "Hmm", minutes listening to wife: 4. His for her: "I'm not angry", said 1,248 times. | new |
+| 60 | 29 | 4 | 5 | 5 | 3 | 5 | 3 | 4 | Festival / in-laws | "Your mother is coming for Pongal, just 2 days." Day 40: she has rearranged the kitchen. | new |
 | 6 | 29 | 4 | 5 | 4 | 4 | 3 | 4 | 5 | Logical husband vs emotional wife | "You never listen to me." "Sorry, what?" | new |
 | 40 | 28 | 5 | 4 | 4 | 4 | 3 | 4 | 4 | Double meaning (clean reveal) | "You're so hot right now." He's next to the gas stove, sweating. | new |
 | 14 | 28 | 4 | 5 | 5 | 3 | 4 | 4 | 3 | Home fights | Blanket stealing: time-lapse of the blanket migrating to her side. | new |
@@ -54,6 +60,7 @@ Score = Hook + Relatable + Share/tag + Twist + Comment bait + Rewatch + Easy to 
 | 28 | 27 | 4 | 4 | 4 | 4 | 3 | 4 | 4 | Home fights | She takes 47 selfies; he has his eyes closed in all of them. | new |
 | 31 | 27 | 4 | 4 | 4 | 4 | 3 | 3 | 5 | Double meaning (clean reveal) | "Let's take a break." He makes chai and biscuits. | new |
 | 46 | 27 | 4 | 5 | 4 | 3 | 3 | 3 | 5 | Married-life truths | EMI SMS arrives; both pretend to be asleep. | new |
+| 61 | 27 | 4 | 4 | 4 | 3 | 4 | 3 | 5 | Logical husband vs emotional wife | "Let's go to Goa for New Year!" He opens the hotel prices. They watch Goa fireworks on YouTube. | new |
 | 45 | 27 | 3 | 5 | 5 | 3 | 4 | 3 | 4 | Married-life truths | She hints for a gift for 30 days. He gets it on day 31. | new |
 | 54 | 27 | 3 | 5 | 5 | 3 | 4 | 3 | 4 | Then vs now | Newlyweds: he warms her cold hands. 10 years later: he warms his hands on her tea cup. | new |
 | 17 | 26 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | Home fights | He trusts instinct over Google Maps. They reach Pondicherry. | new |

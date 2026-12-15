@@ -1,0 +1,37 @@
+{
+  "title": "Whose sambar is better?",
+  "fps": 30,
+  "duration_seconds": 24.0,
+  "timing_source": "placeholder (no voice yet); retime from real dialogue audio",
+  "lines": [
+    {"id": "w1", "speaker": "wife", "start": 0.40, "end": 4.20,
+     "cards": [
+       {"at": 0.40, "lines": [["Be ", "honest.", ""]]},
+       {"at": 1.40, "lines": [["Whose ", "sambar", " is better?"]]},
+       {"at": 2.90, "lines": [["Mine... or ", "your mother's?", ""]]}
+     ]},
+    {"id": "h1", "speaker": "husband", "start": 4.80, "end": 7.20,
+     "cards": [
+       {"at": 4.80, "lines": [["Both are... ", "equally...", ""]]},
+       {"at": 6.30, "lines": [["", "wonderful.", ""]]}
+     ]},
+    {"id": "w2", "speaker": "wife", "start": 7.80, "end": 9.60,
+     "cards": [
+       {"at": 7.80, "lines": [["", "Equally?", ""]]},
+       {"at": 8.70, "lines": [["Pick. ", "One.", ""]]}
+     ]},
+    {"id": "h2", "speaker": "husband", "start": 10.20, "end": 12.20,
+     "cards": [
+       {"at": 10.20, "lines": [["", "Yours!", ""]]},
+       {"at": 10.90, "lines": [["Yours is a ", "hundred times", ""], ["better!", "", ""]]}
+     ]},
+    {"id": "w3", "speaker": "wife", "start": 13.00, "end": 16.00,
+     "cards": [
+       {"at": 13.00, "lines": [["", "Your mother", " made this one."]]},
+       {"at": 14.60, "lines": [["She sent it ", "this morning.", ""]]}
+     ]},
+    {"id": "h3", "speaker": "husband", "start": 18.30, "end": 20.40,
+     "cards": [{"at": 18.30, "small": true, "lines": [["...Which is why it tasted", "", ""], ["just like ", "yours.", ""]]}]}
+  ],
+  "ending": {"at": 20.85, "lines": [["Enjoy the ", "sofa", " tonight."]]}
+}
