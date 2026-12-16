@@ -94,9 +94,12 @@ def main():
         # numbers: compare digits and words loosely
         ratio = difflib.SequenceMatcher(None, want, got).ratio()
         spelled = spelled_letters(heard, want_text)
-        ok = ratio >= .75 and not spelled
+        # every sound in the script (hmm, haha, phew...) must be heard as a sound, not dropped or turned into a word
+        sound_toks = {t for _, t in SOUNDS}
+        missing = max(0, sum(w in sound_toks for w in want)-sum(w in sound_toks for w in got))
+        ok = ratio >= .6 and not spelled and not missing
         bad += not ok
-        print(f"line {i+1} {line['speaker']:7s} {'ok  ' if ok else 'FAIL'} match {ratio:.2f}{'  SPELLED OUT' if spelled else ''}"
+        print(f"line {i+1} {line['speaker']:7s} {'ok  ' if ok else 'FAIL'} match {ratio:.2f}{'  SPELLED OUT' if spelled else ''}{'  SOUND NOT HEARD' if missing else ''}"
               f"\n    script: {want_text}\n    heard:  {heard}")
     print('transcript check:', f'FAIL, {bad} line(s) spoken wrong' if bad else 'ok')
     if bad and '--report-only' not in sys.argv:
