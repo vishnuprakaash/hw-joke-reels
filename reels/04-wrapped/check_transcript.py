@@ -41,6 +41,22 @@ def spelled_letters(raw):
     return bool(re.search(r"\b[a-zA-Z]([\s.\-]+[a-zA-Z]\b){2,}", raw)) or bool(re.search(r"\b[A-Z]{2,}[\-.][A-Z]", raw))
 
 
+def load16k(f):
+    """wav -> mono float32 at 16 kHz (avoids faster-whisper's own decoder)"""
+    import numpy as np
+    from math import gcd
+    from scipy.io import wavfile
+    from scipy.signal import resample_poly
+    sr, x = wavfile.read(f)
+    if x.dtype.kind == 'i':
+        x = x.astype(np.float32)/np.iinfo(x.dtype).max
+    x = x.astype(np.float32)
+    if x.ndim > 1:
+        x = x.mean(axis=1)
+    g = gcd(sr, 16000)
+    return resample_poly(x, 16000//g, sr//g).astype(np.float32)
+
+
 def main():
     from faster_whisper import WhisperModel
     model = WhisperModel('small.en', device='cpu', compute_type='int8')
@@ -51,7 +67,7 @@ def main():
         f = ROOT/'audio'/'voice_lines'/f"{i+1}_{line['speaker']}.wav"
         if not f.exists():
             continue
-        segs, _ = model.transcribe(str(f), language='en', beam_size=5, condition_on_previous_text=False,
+        segs, _ = model.transcribe(load16k(f), language='en', beam_size=5, condition_on_previous_text=False,
                                    initial_prompt='Hmm. Ugh. Uh. Haha. Phew. Ooh.')
         heard = ' '.join(s.text.strip() for s in segs)
         want_text = line.get('script', line['text'])
