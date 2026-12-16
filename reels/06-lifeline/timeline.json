@@ -1,0 +1,304 @@
+{
+  "title": "Phone a friend",
+  "fps": 30,
+  "duration_seconds": 20.82,
+  "timing_source": "retimed from dialogue_raw.wav",
+  "room": "bedroom",
+  "cast": {
+    "husband": {
+      "spot": "left"
+    },
+    "wife": {
+      "spot": "right"
+    }
+  },
+  "opening": {
+    "husband": {
+      "face": "neutral",
+      "pose": "phone",
+      "prop": "phone",
+      "look": "down"
+    },
+    "wife": {
+      "face": "sweet",
+      "pose": "hips"
+    }
+  },
+  "lines": [
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 0.35,
+      "end": 2.67,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "Do I look ",
+              "fat",
+              ""
+            ],
+            [
+              "in this saree?",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "sweet",
+          "pose": "explain"
+        }
+      }
+    },
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 3.52,
+      "end": 4.28,
+      "cards": [
+        {
+          "at": 3.52,
+          "lines": [
+            [
+              "",
+              "No!",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "excited",
+          "look": null,
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "neutral",
+          "pose": "hips"
+        }
+      }
+    },
+    {
+      "id": "w2",
+      "speaker": "wife",
+      "start": 5.13,
+      "end": 7.71,
+      "cards": [
+        {
+          "at": 5.13,
+          "lines": [
+            [
+              "You answered ",
+              "too fast.",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 6.45,
+          "lines": [
+            [
+              "You didn't even ",
+              "look.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "annoyed",
+          "pose": "point"
+        },
+        "husband": {
+          "face": "nervous"
+        }
+      }
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 8.56,
+      "end": 10.62,
+      "cards": [
+        {
+          "at": 8.56,
+          "lines": [
+            [
+              "Okay, okay.",
+              "",
+              ""
+            ],
+            [
+              "Let me look ",
+              "properly.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "thinking",
+          "pose": "chin",
+          "prop": null,
+          "marks": []
+        },
+        "wife": {
+          "face": "neutral",
+          "pose": "hips"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.1,
+          "husband": {
+            "face": "thinking",
+            "look": "down"
+          },
+          "wife": {
+            "face": "annoyed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "speaker": "wife",
+      "start": 11.47,
+      "end": 13.27,
+      "cards": [
+        {
+          "at": 11.47,
+          "lines": [
+            [
+              "Now you're taking",
+              "",
+              ""
+            ],
+            [
+              "",
+              "too long!",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "angry",
+          "pose": "raise",
+          "prop": null
+        },
+        "husband": {
+          "face": "shocked",
+          "look": null,
+          "pose": "hands_up",
+          "marks": [
+            "sweat"
+          ]
+        }
+      }
+    },
+    {
+      "id": "h3",
+      "speaker": "husband",
+      "start": 15.57,
+      "end": 17.37,
+      "cards": [
+        {
+          "at": 15.57,
+          "small": true,
+          "lines": [
+            [
+              "Can I ",
+              "phone a friend?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "guilty",
+          "pose": "phone",
+          "prop": "phone",
+          "look": "camera",
+          "marks": [
+            "sweat"
+          ]
+        },
+        "wife": {
+          "face": "deadpan",
+          "pose": "crossed"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.2,
+          "wife": {
+            "face": "angry",
+            "marks": [
+              "vein"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "ending": {
+    "at": 17.82,
+    "lines": [
+      [
+        "Lifelines left: ",
+        "0",
+        ""
+      ]
+    ],
+    "acting": {
+      "wife": {
+        "face": "angry",
+        "pose": "hips"
+      },
+      "husband": {
+        "face": "nervous",
+        "pose": "plead",
+        "prop": null
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "h1",
+      "at": "start",
+      "kind": "pop"
+    },
+    {
+      "line": "w2",
+      "card": 1,
+      "kind": "pluck"
+    },
+    {
+      "line": "w3",
+      "at": "start",
+      "kind": "sting"
+    },
+    {
+      "line": "w3",
+      "at": "end",
+      "offset": 0.3,
+      "kind": "plink"
+    },
+    {
+      "line": "h3",
+      "at": "end",
+      "offset": 0.2,
+      "kind": "thud"
+    }
+  ]
+}
