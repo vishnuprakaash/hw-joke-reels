@@ -1,23 +1,55 @@
-# Viral score rubric (each 1 to 5, total out of 35)
+# Comedy gate and score
+
+Vishnu's rule (2026-12-15): **audit the comedy before you build.** A familiar situation is not a joke.
+Reel 03 "Whose sambar is better?" scored 32/35 on the old viral rubric (it rewarded relatable, shareable,
+easy-to-animate situations) but was not funny: viewers could guess the ending, and the twist needed three
+steps of logic. So every idea, and then every finished script, must pass this gate before anything is built.
+
+## Step 1. The gate (pass or fail)
+
+Write these down for the idea (in the done-log row's "Gate" notes for the one you build):
+
+1. **Punchline:** the exact last line, in one sentence. The laugh must sit in its last few words.
+2. **Guess test:** from the setup alone, write the 3 endings a viewer would most likely expect.
+   If the punchline is one of them, or close to one, it FAILS.
+3. **One-step test:** a viewer gets the laugh in one step of thought, in under a second, without
+   needing to notice a small prop or work out who was insulted. If it needs two or more steps, it FAILS.
+4. **Victim test:** it is clear who the joke is on, and nothing after the punchline contradicts it
+   (in sambar, he escaped with a clever line and was then punished anyway). If muddled, it FAILS.
+5. **Not a stock joke:** if it is a well-known forward or meme ("saved as Bank", "you never listen" / "what?",
+   "I'm fine"), it FAILS unless it has a fresh twist on top.
+
+An idea that ends on "silence", "wrong answer" or "she glares" is a situation, not a joke: it fails test 2.
+
+## Step 2. Comedy score (only for ideas that pass), each 1 to 5, total out of 25
 
 | Code | Factor | 5 means |
 | --- | --- | --- |
-| H | Hook | The first line stops the scroll in under 2 seconds (a loaded question, a suggestive line, a familiar fight starting) |
+| Su | Surprise | Nobody sees the punchline coming, yet it feels inevitable afterwards |
+| P | One-step punch | The laugh is instant, carried by the last 2 to 4 words |
+| F | Fresh detail | A specific detail viewers haven't seen in a hundred couple reels (a number, a brand, a very Indian specific) |
 | R | Relatable | Almost every Indian married couple has lived it |
-| S | Share/tag | Viewers will send it: "this is literally you", "tag your husband" |
-| T | Twist | The punchline is a real surprise, not just the expected ending |
-| C | Comment bait | People pick sides or share their own version in the comments |
-| L | Rewatch/loop | Short, and the ending makes you replay the start (double meanings score high) |
-| A | Easy to animate | Works with two figures in the living room and at most one small prop |
+| S | Share/tag | Viewers will send it: "this is literally us", "tag your husband" |
 
-Rules for the daily run:
-- Score honestly: a weak idea's score goes down, even if it is ours.
-- Don't use the same angle two days in a row (see done-log.md). Rotate mainly between: Logical vs emotional, Home fights, Married-life truths, Role swap, Then vs now, Phone/WhatsApp life, Misheard words, plus new angles you discover.
-- Double meaning is rare: at most one reel in any 7 days, and at most 1 new double-meaning idea per day (Vishnu's rule, 2026-12-15). See DAILY.md.
-- Tie-break: higher Hook first, then Share/tag.
-- Double meanings must resolve clean (safe for YouTube Shorts, Instagram and a family audience).
-- Once real view counts are added to done-log.md, change the weights to match what actually worked.
+An idea needs **Su 4+ and P 4+** to be built. Ties: higher Su, then F.
+Score honestly and coldly: when in doubt, round down. Most ideas should fail; that is the point.
 
-Where to look for fresh ideas each day: festivals and the season coming up (Pongal, Valentine's Day, IPL, exams, monsoon, weddings), Indian household
-staples (pressure cooker, maid's leave, in-laws' visit, EMI, kids' homework), phone/WhatsApp life, cricket, food, shopping sales, travel,
-and new angles: wife-logical/husband-emotional role swaps, "then vs now" newlyweds vs 10 years married, and misheard words.
+## Step 3. Script audit (after writing script.md, before voices or rendering)
+
+Re-run the gate on the written script, reading it as a stranger who sees only the lines before the punchline:
+- Is the punchline still a surprise, still the very last words, still one step?
+- Can every line be cut shorter? Cut any line the punchline doesn't need (aim for 4 to 6 lines).
+- Is there a second ending after the punchline (an end card that restates or contradicts it)? The end card
+  may only add a short tag that makes it funnier; otherwise make it text only or drop it.
+If the script fails, rewrite it once. If it still fails, drop the idea (status `cut`) and take the next one.
+
+## Other rules
+- Double meaning is rare: at most one reel in any 7 days, and at most 1 new double-meaning idea per day
+  (Vishnu, 2026-12-15). Double meanings must resolve clean (safe for YouTube Shorts, Instagram, family audience).
+- Don't use the same angle two days in a row (see done-log.md). Angles: Logical vs emotional, Home fights,
+  Married-life truths, Role swap, Then vs now, Phone/WhatsApp life, Misheard words, Festival/season, plus new ones.
+- Once real view counts are in done-log.md, check the gate's calls against them and adjust.
+
+Where to look for fresh ideas: festivals and the season coming up (New Year, Pongal, Valentine's Day, IPL, exams,
+weddings), Indian household staples (pressure cooker, maid's leave, in-laws' visit, EMI, kids' homework),
+phone/WhatsApp life, cricket, food, shopping sales, travel, role swaps, "then vs now", misheard words.

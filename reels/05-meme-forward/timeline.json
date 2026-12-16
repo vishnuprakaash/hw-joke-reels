@@ -1,0 +1,302 @@
+{
+  "title": "Show me the meme",
+  "fps": 30,
+  "duration_seconds": 21.08,
+  "timing_source": "retimed from dialogue_raw.wav",
+  "room": "living",
+  "cast": {
+    "husband": {
+      "spot": "left"
+    },
+    "wife": {
+      "spot": "right"
+    }
+  },
+  "opening": {
+    "husband": {
+      "face": "happy",
+      "pose": "phone",
+      "prop": "phone",
+      "look": "down"
+    },
+    "wife": {
+      "face": "neutral",
+      "pose": "crossed"
+    }
+  },
+  "lines": [
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 0.35,
+      "end": 2.67,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "Why are you ",
+              "laughing",
+              ""
+            ],
+            [
+              "at your phone?",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "annoyed",
+          "pose": "hips"
+        },
+        "husband": {
+          "face": "excited",
+          "marks": []
+        }
+      }
+    },
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 3.52,
+      "end": 5.06,
+      "cards": [
+        {
+          "at": 3.52,
+          "lines": [
+            [
+              "Nothing! Just a ",
+              "meme.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "happy",
+          "look": null
+        },
+        "wife": {
+          "face": "thinking"
+        }
+      }
+    },
+    {
+      "id": "w2",
+      "speaker": "wife",
+      "start": 5.91,
+      "end": 6.93,
+      "cards": [
+        {
+          "at": 5.91,
+          "lines": [
+            [
+              "",
+              "Show me.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "deadpan",
+          "pose": "offer"
+        },
+        "husband": {
+          "face": "nervous"
+        }
+      }
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 7.78,
+      "end": 9.06,
+      "cards": [
+        {
+          "at": 7.78,
+          "lines": [
+            [
+              "It's about ",
+              "wives.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "guilty",
+          "pose": "offer"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.25,
+          "wife": {
+            "face": "annoyed",
+            "pose": "phone",
+            "prop": "phone",
+            "look": "down"
+          },
+          "husband": {
+            "pose": "idle",
+            "prop": null,
+            "face": "nervous"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "speaker": "wife",
+      "start": 9.91,
+      "end": 12.49,
+      "cards": [
+        {
+          "at": 9.91,
+          "lines": [
+            [
+              "",
+              "Lovely.",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 10.412,
+          "lines": [
+            [
+              "I just sent it",
+              "",
+              ""
+            ],
+            [
+              "to your ",
+              "mother.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "sweet",
+          "look": null
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "shocked",
+            "marks": [
+              "exclaim"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "speaker": "husband",
+      "start": 14.79,
+      "end": 17.63,
+      "cards": [
+        {
+          "at": 14.79,
+          "small": true,
+          "lines": [
+            [
+              "...Mummy is the one",
+              "",
+              ""
+            ],
+            [
+              "who ",
+              "sent it to me.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "deadpan",
+          "marks": [],
+          "look": "camera"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.15,
+          "wife": {
+            "face": "shocked",
+            "pose": "oops",
+            "prop": null,
+            "marks": [
+              "exclaim"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "ending": {
+    "at": 18.08,
+    "lines": [
+      [
+        "",
+        "Forwarded",
+        " many times."
+      ]
+    ],
+    "acting": {
+      "wife": {
+        "face": "angry",
+        "pose": "hips",
+        "marks": []
+      },
+      "husband": {
+        "face": "smug",
+        "pose": "crossed"
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "w2",
+      "at": "end",
+      "offset": 0.1,
+      "kind": "pop"
+    },
+    {
+      "line": "h2",
+      "at": "end",
+      "offset": 0.25,
+      "kind": "whoosh"
+    },
+    {
+      "line": "w3",
+      "card": 1,
+      "kind": "sting"
+    },
+    {
+      "line": "w3",
+      "at": "end",
+      "offset": 0.4,
+      "kind": "plink"
+    },
+    {
+      "line": "h3",
+      "at": "end",
+      "offset": 0.15,
+      "kind": "rise"
+    }
+  ]
+}

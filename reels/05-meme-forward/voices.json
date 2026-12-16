@@ -1,0 +1,18 @@
+{
+  "gemini_voices": {"wife": "Kore", "husband": "Puck"},
+  "edge_voices": {"wife": "en-IN-NeerjaNeural", "husband": "en-IN-PrabhatNeural"},
+  "lines": [
+    {"speaker": "wife", "style": "Say suspiciously, eyes narrowed, at a brisk natural pace, no long pauses, Indian English accent",
+     "text": "Why are you laughing at your phone?"},
+    {"speaker": "husband", "style": "Say quickly, still laughing a little, at a brisk natural pace, no long pauses, Indian English accent",
+     "text": "Nothing! Just a meme.", "edge_rate": "+10%"},
+    {"speaker": "wife", "style": "Say flatly, holding out her hand, at a brisk natural pace, no long pauses, Indian English accent",
+     "text": "Show me."},
+    {"speaker": "husband", "style": "Say nervously and quietly, at a brisk natural pace, no long pauses, Indian English accent",
+     "text": "It's about wives.", "edge_rate": "+5%"},
+    {"speaker": "wife", "style": "Say sweetly, with a fake sugary smile, at a brisk natural pace, no long pauses, Indian English accent",
+     "text": "Lovely. I just sent it to your mother.", "edge_rate": "+5%"},
+    {"speaker": "husband", "style": "Say quietly and plainly, matter-of-fact, at a brisk natural pace, Indian English accent",
+     "text": "Mummy is the one who sent it to me.", "edge_rate": "+5%"}
+  ]
+}

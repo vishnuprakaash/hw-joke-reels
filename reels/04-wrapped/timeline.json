@@ -1,0 +1,162 @@
+{
+  "title": "2026 Wrapped",
+  "fps": 30,
+  "duration_seconds": 20.86,
+  "timing_source": "retimed from dialogue_raw.wav",
+  "lines": [
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 0.35,
+      "end": 2.01,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "Your ",
+              "2026 Wrapped",
+              ""
+            ],
+            [
+              "is ready.",
+              "",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 2.86,
+      "end": 4.36,
+      "cards": [
+        {
+          "at": 2.86,
+          "lines": [
+            [
+              "",
+              "Ooh!",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 3.121,
+          "lines": [
+            [
+              "What's my ",
+              "top word?",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "speaker": "wife",
+      "start": 5.21,
+      "end": 6.91,
+      "cards": [
+        {
+          "at": 5.21,
+          "lines": [
+            [
+              "",
+              "\"Hmm.\"",
+              ""
+            ],
+            [
+              "",
+              "4,000",
+              " times."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 7.76,
+      "end": 11.86,
+      "cards": [
+        {
+          "at": 7.76,
+          "lines": [
+            [
+              "Fine. I made ",
+              "yours",
+              " too."
+            ]
+          ]
+        },
+        {
+          "at": 9.306,
+          "lines": [
+            [
+              "Top line: ",
+              "\"I'm not angry.\"",
+              ""
+            ],
+            [
+              "",
+              "1,000",
+              " times."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "speaker": "wife",
+      "start": 12.71,
+      "end": 13.81,
+      "cards": [
+        {
+          "at": 12.71,
+          "lines": [
+            [
+              "I'm ",
+              "NOT",
+              " angry!"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "speaker": "husband",
+      "start": 16.11,
+      "end": 17.41,
+      "cards": [
+        {
+          "at": 16.11,
+          "small": true,
+          "lines": [
+            [
+              "...",
+              "1,001.",
+              ""
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "ending": {
+    "at": 17.86,
+    "lines": [
+      [
+        "2026: ",
+        "Wrapped.",
+        ""
+      ]
+    ]
+  }
+}
