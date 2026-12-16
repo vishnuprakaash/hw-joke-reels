@@ -7,7 +7,7 @@
     {"speaker": "husband", "style": "Say excitedly, like a kid, at a brisk natural pace, no long pauses, Indian English accent",
      "text": "Ooh! What's my top word?", "edge_rate": "+10%"},
     {"speaker": "wife", "style": "Say flatly and dryly, at a brisk natural pace, no long pauses, Indian English accent",
-     "text": "Hmmmm. Four thousand times."},
+     "text": "Hmm. Four thousand times."},
     {"speaker": "husband", "style": "Say smugly, getting even, at a brisk natural pace, no long pauses, Indian English accent",
      "text": "Fine. I made yours too. Top line: I'm not angry. A thousand times.", "edge_rate": "+5%"},
     {"speaker": "wife", "style": "Snap sharply and angrily, at a brisk natural pace, Indian English accent",

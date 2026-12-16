@@ -11,8 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 # sounds Whisper may write in different ways: map them all to one token
 SOUNDS = [
-    (r'^h+m+$|^m+$|^hm+$|^mm+hm+$|^hum$', 'hmm'),
-    (r'^u+h+$|^u+m+$|^e+r+m*$|^a+h+$', 'uh'),
+    (r'^h+m+$|^hm+$|^hum$', 'hmm'),
+    (r'^u+h+$|^u+m+$|^e+r+m*$|^a+h+$|^m{3,}$', 'uh'),
     (r'^u+g+h+$|^a+r*g+h+$|^a+a+g*h+$', 'ugh'),
     (r'^(ha)+h?$|^he(he)+$', 'haha'),
     (r'^o+h+$|^o+o+h*$|^oo+$', 'oh'),
@@ -23,9 +23,25 @@ NUM = {'0': 'zero', '1': 'one', '2': 'two', '3': 'three', '4': 'four', '5': 'fiv
        '8': 'eight', '9': 'nine'}
 
 
+ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
+TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
+
+
+def say(n):
+    """4000 -> 'four thousand', 2026 -> 'two thousand twenty six' (Whisper writes digits)"""
+    n = int(n)
+    if n < 20: return ONES[n]
+    if n < 100: return TENS[n//10]+('' if n % 10 == 0 else ' '+ONES[n % 10])
+    if n < 1000: return ONES[n//100]+' hundred'+('' if n % 100 == 0 else ' '+say(n % 100))
+    if n < 1000000: return say(n//1000)+' thousand'+('' if n % 1000 == 0 else ' '+say(n % 1000))
+    return str(n)
+
+
 def words(text):
-    text = text.lower().replace('-', ' ').replace('’', "'")
+    text = ' '+text.lower().replace('-', ' ').replace('’', "'")
+    text = re.sub(r"\ba (hundred|thousand)", r"one \1", text)
     text = re.sub(r"(\d),(\d)", r"\1\2", text)
+    text = re.sub(r"\d+", lambda m: ' '+say(m.group())+' ', text).replace(' and ', ' ')
     out = []
     for w in re.findall(r"[a-z0-9']+", text):
         w = w.strip("'")
@@ -36,9 +52,11 @@ def words(text):
     return out
 
 
-def spelled_letters(raw):
-    """True if the transcript has letters read out one by one: 'H M M', 'H-M-M', 'H.M.M.'"""
-    return bool(re.search(r"\b[a-zA-Z]([\s.\-]+[a-zA-Z]\b){2,}", raw)) or bool(re.search(r"\b[A-Z]{2,}[\-.][A-Z]", raw))
+def spelled_letters(raw, script=''):
+    """True if the transcript has letters read out one by one: 'H M M', 'H-M-M', 'H.M.M.', or an
+    all-caps sound like 'HMMM' that the script did not write in capitals"""
+    caps = [w for w in re.findall(r"\b[A-Z]{3,}\b", raw) if w not in script]
+    return bool(caps) or bool(re.search(r"\b[a-zA-Z]([\s.\-]+[a-zA-Z]\b){2,}", raw)) or bool(re.search(r"\b[A-Z]{2,}[\-.][A-Z]", raw))
 
 
 def load16k(f):
@@ -72,9 +90,10 @@ def main():
         heard = ' '.join(s.text.strip() for s in segs)
         want_text = line.get('script', line['text'])
         want, got = words(want_text), words(heard)
+        want = [w for w in want if w != 'and']; got = [w for w in got if w != 'and']
         # numbers: compare digits and words loosely
         ratio = difflib.SequenceMatcher(None, want, got).ratio()
-        spelled = spelled_letters(heard)
+        spelled = spelled_letters(heard, want_text)
         ok = ratio >= .75 and not spelled
         bad += not ok
         print(f"line {i+1} {line['speaker']:7s} {'ok  ' if ok else 'FAIL'} match {ratio:.2f}{'  SPELLED OUT' if spelled else ''}"

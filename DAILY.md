@@ -17,7 +17,10 @@
    Write the punchline and the 3 "expected endings" from the guess test at the top of `script.md`.
 4. Write `voices.json` (lines, speakers, acting notes for Gemini, edge rate/pitch). Every acting note must ask for
    "a brisk natural pace, no long pauses" (notes like "slowly" or "with a pause" made reel 03 run 41 s), because the free
-   Gemini quota only covers one full run a day. Add an `ending` entry that voices
+   Gemini quota only covers one full run a day.
+   Sounds: write them the way voices say them, never with stretched letters. Use "Hmm", "Hm", "Haha", "Phew", "Ooh",
+   "Umm". Never "Hmmmm", "Mmm" or "Tsk": the voices spell them out as letters ("H-M-M-M-M" went out in reel 04).
+   edge-tts can't say "Ugh" or "Uh" (it says "Oh"/"Ah"); avoid them or reword. make_voices.py also rewrites risky spellings. Add an `ending` entry that voices
    the end card (usually the wife, flat and cold), the same way as reel 01.
 5. Write `timeline.json`: one entry per line in the same order, caption cards with the key word highlighted,
    plus an `ending` card. Times can be rough; retime.py refits them to the real voices.
@@ -33,3 +36,7 @@
     (the workflow posts the video to Telegram with it), and include it in the final summary: a post caption
     (one funny line, a question that invites comments, 5 to 8 hashtags). Every reel carries the small @yes.dear.toons
     watermark top-left: keep build_video.py from the newest reel folder unchanged.
+11. Voice audit (Vishnu, 2026-12-16): the workflow transcribes every voiced line with Whisper (`check_transcript.py`)
+    and FAILS before rendering if a line isn't spoken as written (wrong word, letters spelled out). A failed run posts
+    nothing to Telegram. Read the failing line in the log, reword it (see the Sounds rule in step 4), push and re-run once.
+    Keep `check_audio.py` and `check_transcript.py` in every new reel folder (copied from the newest one).

@@ -49,9 +49,26 @@ def gemini(model, voice, text):
     return base64.b64decode(part['data'])
 
 
+# Sounds TTS voices read out as letters (measured 2026-12-16, edge-tts Neerja/Prabhat + Whisper):
+# "Hmmmm" -> "H-M-M-M-M", "Tsk" -> "T-S-K". Spell sounds the way the voices say them.
+SAFE_SOUNDS = [
+    (r'\b[Hh]m{3,}\b', 'Hmm'),     # Hmmm/Hmmmm -> Hmm
+    (r'\b[Mm]{3,}\b', 'Hmm'),      # Mmm -> Hmm (edge says "um")
+    (r'\b[Tt]sk+\b', 'Tch'),       # Tsk -> spelled T-S-K
+    (r'\b[Hh]a ha ha\b', 'Hahaha'),
+]
+
+
+def speakable(text):
+    import re
+    for pat, rep in SAFE_SOUNDS:
+        text = re.sub(pat, rep, text)
+    return text
+
+
 def edge(line, raw):
     voice = CFG['edge_voices'][line['speaker']]
-    subprocess.run([sys.executable, '-m', 'edge_tts', '--voice', voice, '--text', line['text'],
+    subprocess.run([sys.executable, '-m', 'edge_tts', '--voice', voice, '--text', speakable(line['text']),
                     f"--rate={line.get('edge_rate', '+0%')}", f"--pitch={line.get('edge_pitch', '+0Hz')}",
                     '--write-media', str(raw)], check=True)
 
@@ -85,7 +102,7 @@ def make(a):
         else:
             for m in ([model] if model else MODELS):
                 try:
-                    data = gemini_retry(m, CFG['gemini_voices'][who], f"{line['style']}: {line['text']}"); model = m; break
+                    data = gemini_retry(m, CFG['gemini_voices'][who], f"{line['style']}: {speakable(line['text'])}"); model = m; break
                 except Exception as e:  # try the next model name
                     print('model', m, 'failed:', e, file=sys.stderr)
             else:
