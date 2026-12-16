@@ -1,0 +1,242 @@
+{
+ "gemini_voices": {
+  "wife": "Kore",
+  "husband": "Puck"
+ },
+ "edge_voices": {
+  "wife": "en-IN-NeerjaNeural",
+  "husband": "en-IN-PrabhatNeural"
+ },
+ "lines": [
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Hmm."
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Hm."
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Hmmm."
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Hmmmm."
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Hmm..."
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Mmm."
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Hmmm, four thousand times."
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Hmm, four thousand times."
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Mmm, four thousand times."
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Ugh."
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Ugh, fine."
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Uh."
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Uh, okay."
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Umm, okay."
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Haha!"
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Ha ha!"
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Hahaha!"
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Phew."
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Ooh!"
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Oh."
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Huh?"
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Aaagh!"
+  },
+  {
+   "speaker": "wife",
+   "style": "Say naturally, Indian English accent",
+   "text": "Tsk."
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Hmm."
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Hm."
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Hmmm."
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Hmmmm."
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Hmm..."
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Mmm."
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Hmmm, four thousand times."
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Hmm, four thousand times."
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Mmm, four thousand times."
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Ugh."
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Ugh, fine."
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Uh."
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Uh, okay."
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Umm, okay."
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Haha!"
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Ha ha!"
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Hahaha!"
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Phew."
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Ooh!"
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Oh."
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Huh?"
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Aaagh!"
+  },
+  {
+   "speaker": "husband",
+   "style": "Say naturally, Indian English accent",
+   "text": "Tsk."
+  }
+ ]
+}

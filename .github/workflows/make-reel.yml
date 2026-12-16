@@ -37,7 +37,7 @@ jobs:
       - name: Install tools
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q pillow numpy scipy edge-tts
+          pip install -q pillow numpy scipy edge-tts faster-whisper
 
       - name: Make voices
         if: inputs.voices != 'uploaded'
@@ -51,6 +51,9 @@ jobs:
 
       - name: Check voices (audit before render)
         run: if [ -f check_audio.py ]; then python3 check_audio.py; fi
+
+      - name: Check every line is spoken as written (transcript)
+        run: if [ -f check_transcript.py ]; then python3 check_transcript.py; fi
 
       - name: Fit picture to voices
         run: python3 retime.py dialogue_raw.wav
