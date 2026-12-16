@@ -1,0 +1,18 @@
+{
+  "gemini_voices": {"wife": "Kore", "husband": "Puck"},
+  "edge_voices": {"wife": "en-IN-NeerjaNeural", "husband": "en-IN-PrabhatNeural"},
+  "lines": [
+    {"speaker": "wife", "style": "Say sweetly but testing him, at a brisk natural pace, no long pauses, Indian English accent",
+     "text": "Do I look fat in this saree?"},
+    {"speaker": "husband", "style": "Say instantly and loudly, at a brisk natural pace, no long pauses, Indian English accent",
+     "text": "No!", "edge_rate": "+10%"},
+    {"speaker": "wife", "style": "Say suspiciously, annoyed, at a brisk natural pace, no long pauses, Indian English accent",
+     "text": "You answered too fast. You didn't even look."},
+    {"speaker": "husband", "style": "Say carefully and seriously, at a brisk natural pace, no long pauses, Indian English accent",
+     "text": "Okay, okay. Let me look properly."},
+    {"speaker": "wife", "style": "Snap sharply and angrily, at a brisk natural pace, Indian English accent",
+     "text": "Now you're taking too long!", "edge_rate": "+5%"},
+    {"speaker": "husband", "style": "Say quietly and nervously, like a quiz show contestant, at a brisk natural pace, Indian English accent",
+     "text": "Can I phone a friend?", "edge_rate": "+5%"}
+  ]
+}

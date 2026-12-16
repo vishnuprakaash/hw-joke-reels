@@ -3,6 +3,8 @@
 **Look (Vishnu, 2026-12-16): the B10 warm look is retired. "Same approved look" now means the toon look in
 `templates/toon-reel` (reel 05 onwards). The newest reel folder to model on is the newest toon reel; never copy reels 01 to 04.**
 
+0. Built ahead? If `done-log.md` already has a row dated today (a reel built in advance), do NOT build a second reel:
+   only do step 1's exploring and scoring, commit, and say in the summary which reel is today's and its run link.
 1. Explore: add at least 5 fresh ideas to `ideas.md` (status `new`). Use the idea sources in `SCORING.md`,
    check that none repeat anything in `done-log.md` or `ideas.md`.
    **Comedy gate (Vishnu's rule: audit before you build):** run every new idea through the gate in `SCORING.md`

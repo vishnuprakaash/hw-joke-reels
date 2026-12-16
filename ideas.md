@@ -13,7 +13,7 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 47 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Married-life truths | Relatives: "Good news when?" He: "Sensex is up." | new |
 | 62 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Phone/WhatsApp life | He posts "Good morning" with a sunflower in the family group. She: "You haven't said good morning to ME in six years." Ping: he forwards her the same sunflower. | new |
 | 55 | pass | 22 | 5 | 4 | 4 | 4 | 5 | Phone/WhatsApp life | He laughs at his phone. "Show me." It is a meme about wives. Silence. She forwards it to his mother. | done |
-| 4 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Logical husband vs emotional wife | "Do I look fat in this?" He takes 0.5 seconds too long. Freeze frame: "0.5 seconds." | new |
+| 4 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Logical husband vs emotional wife | "Do I look fat in this?" He takes 0.5 seconds too long. Freeze frame: "0.5 seconds." | done |
 | 20 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Home fights | She sends 5 grocery items; he brings 2 of them and a power bank. | new |
 | 61 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Logical husband vs emotional wife | "Let's go to Goa for New Year!" He opens the hotel prices. They watch Goa fireworks on YouTube. | new |
 | 9 | pass | 21 | 5 | 4 | 4 | 4 | 4 | Logical husband vs emotional wife | "Guess what happened today?" He guesses right first try and ruins the whole story. | new |
