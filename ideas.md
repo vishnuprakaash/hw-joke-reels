@@ -11,7 +11,8 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 59 | pass | 23 | 4 | 4 | 5 | 5 | 5 | Year-end | Her "2026 Wrapped" for him: top word "Hmm", minutes listening to wife: 4. His for her: "I'm not angry", said 1,248 times. | done |
 | 56 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Then vs now | Newlyweds: "You hang up first." "No, you." 10 years later the whole call is: "Milk?" "Got it." Click. | new |
 | 47 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Married-life truths | Relatives: "Good news when?" He: "Sensex is up." | new |
-| 55 | pass | 22 | 5 | 4 | 4 | 4 | 5 | Phone/WhatsApp life | He laughs at his phone. "Show me." It is a meme about wives. Silence. She forwards it to his mother. | new |
+| 62 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Phone/WhatsApp life | He posts "Good morning" with a sunflower in the family group. She: "You haven't said good morning to ME in six years." Ping: he forwards her the same sunflower. | new |
+| 55 | pass | 22 | 5 | 4 | 4 | 4 | 5 | Phone/WhatsApp life | He laughs at his phone. "Show me." It is a meme about wives. Silence. She forwards it to his mother. | done |
 | 4 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Logical husband vs emotional wife | "Do I look fat in this?" He takes 0.5 seconds too long. Freeze frame: "0.5 seconds." | new |
 | 20 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Home fights | She sends 5 grocery items; he brings 2 of them and a power bank. | new |
 | 61 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Logical husband vs emotional wife | "Let's go to Goa for New Year!" He opens the hotel prices. They watch Goa fireworks on YouTube. | new |
@@ -26,11 +27,13 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 54 | pass | 20 | 4 | 4 | 4 | 4 | 4 | Then vs now | Newlyweds: he warms her cold hands. 10 years later: he warms his hands on her tea cup. | new |
 | 28 | pass | 20 | 4 | 5 | 3 | 4 | 4 | Home fights | She takes 47 selfies; he has his eyes closed in all of them. | new |
 | 57 | pass | 20 | 4 | 5 | 3 | 4 | 4 | Misheard words | "Get me something for my neck." He brings a tube of pain balm. She meant a necklace. | new |
+| 63 | pass | 20 | 4 | 4 | 4 | 4 | 4 | Kitchen | "Cut the onions." He is crying. "Don't be dramatic, it's just onions." "It's not the onions. I just opened the gas bill." | new |
 | 35 | pass | 19 | 4 | 4 | 4 | 3 | 4 | Double meaning (clean reveal) | "It's too small, I can't fit in." Reveal: the new 1BHK in Mumbai. | new |
 | 52 | pass | 19 | 4 | 4 | 4 | 3 | 4 | Role swap: logical wife, emotional husband | He: "Do I look fat in this kurta?" She: "Yes." He sulks on the sofa all evening. | new |
 | 29 | pass | 19 | 4 | 4 | 3 | 4 | 4 | Double meaning (clean reveal) | "I need some space." He gives her two whole almirah shelves. | new |
 | 39 | pass | 19 | 4 | 4 | 3 | 4 | 4 | Double meaning (clean reveal) | "Did you finish?" "Almost..." Reveal: the last episode of her serial. | new |
 | 7 | pass | 19 | 4 | 5 | 2 | 4 | 4 | Logical husband vs emotional wife | "You've changed." He checks his shirt: "Yes, this morning." | new |
+| 64 | pass | 19 | 4 | 4 | 3 | 4 | 4 | Bedroom | 1 AM. "Are you asleep?" "Yes." "Then who is answering?" "...My lawyer." | new |
 | 33 | pass | 18 | 4 | 4 | 3 | 3 | 4 | Double meaning (clean reveal) | "Take out the trash." He looks at her brother on the sofa. | new |
 | 49 | pass | 18 | 4 | 4 | 3 | 3 | 4 | Misheard words | "Let's have a baby..." He freezes, eyes wide. "...corn manchurian. I'm ordering." | new |
 | 34 | pass | 17 | 4 | 4 | 3 | 3 | 3 | Double meaning (clean reveal) | "Let's do it tonight, I'm so excited!" Reveal: filing income tax at midnight. | new |
@@ -42,6 +45,7 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 26 | fail: two steps (ticks + reel likes) | 18 | 3 | 3 | 3 | 5 | 4 | Home fights | Blue ticks, no reply, he was "busy". She saw his reel likes. | new |
 | 12 | fail: guessable | 18 | 3 | 4 | 2 | 5 | 4 | Logical husband vs emotional wife | "Should I cut my hair?" "Sure." "So you think my hair is bad?" | new |
 | 14 | fail: no punchline | 18 | 3 | 4 | 2 | 5 | 4 | Home fights | Blanket stealing: time-lapse of the blanket migrating to her side. | new |
+| 65 | fail: guessable (AC fight ending) | 18 | 3 | 4 | 3 | 5 | 3 | Home fights | "Make it 24." "It IS 24." She shivers. "Then make it 26." | new |
 | 17 | fail: guessable | 17 | 3 | 4 | 3 | 4 | 3 | Home fights | He trusts instinct over Google Maps. They reach Pondicherry. | new |
 | 2 | fail: stock: he is logical, she wanted a hug | 17 | 2 | 4 | 2 | 5 | 4 | Logical husband vs emotional wife | "I'm cold." He says the AC at 24°C is scientifically comfortable and shows a chart. She wanted a hug. | new |
 | 3 | fail: stock 'nothing' joke | 17 | 2 | 4 | 2 | 5 | 4 | Logical husband vs emotional wife | "What are you thinking?" "Nothing." He genuinely is. She refuses to believe a brain can do that. | new |
@@ -52,6 +56,7 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 48 | fail: guessable | 17 | 2 | 4 | 2 | 5 | 4 | Married-life truths | "Your mom is calling." She goes to the balcony. 90 minutes later: still there. | new |
 | 6 | fail: stock 'sorry, what?' | 17 | 2 | 5 | 1 | 5 | 4 | Logical husband vs emotional wife | "You never listen to me." "Sorry, what?" | new |
 | 21 | fail: stock: she eats his food | 17 | 2 | 5 | 1 | 5 | 4 | Home fights | "I'm not hungry" at the restaurant. She eats half his biryani. | new |
+| 66 | fail: guessable (messy kitchen) | 17 | 3 | 3 | 3 | 5 | 3 | Kitchen | He cooks once: "See? Cooking is easy!" Pan out: every vessel in the house is in the sink. | new |
 | 18 | fail: guessable | 16 | 3 | 5 | 2 | 3 | 3 | Home fights | He fixes the tap himself instead of the plumber. Now it's a fountain. | new |
 | 30 | fail: guessable pun | 16 | 3 | 4 | 2 | 4 | 3 | Double meaning (clean reveal) | "Give me a ring sometime." He calls her. She meant a diamond. | new |
 | 1 | fail: ends on silence: situation, not a joke | 16 | 2 | 4 | 1 | 5 | 4 | Logical husband vs emotional wife | "I'm fine." He believes her, goes back to cricket. The room temperature drops 10 degrees. | new |
