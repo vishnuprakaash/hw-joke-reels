@@ -1,5 +1,8 @@
 # Daily reel recipe (used by the 4 PM scheduled run)
 
+**Look (Vishnu, 2026-12-16): the B10 warm look is retired. "Same approved look" now means the toon look in
+`templates/toon-reel` (reel 05 onwards). The newest reel folder to model on is the newest toon reel; never copy reels 01 to 04.**
+
 1. Explore: add at least 5 fresh ideas to `ideas.md` (status `new`). Use the idea sources in `SCORING.md`,
    check that none repeat anything in `done-log.md` or `ideas.md`.
    **Comedy gate (Vishnu's rule: audit before you build):** run every new idea through the gate in `SCORING.md`
