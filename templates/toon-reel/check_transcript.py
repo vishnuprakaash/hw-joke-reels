@@ -55,7 +55,11 @@ def words(text):
 def spelled_letters(raw, script=''):
     """True if the transcript has letters read out one by one: 'H M M', 'H-M-M', 'H.M.M.', or an
     all-caps sound like 'HMMM' that the script did not write in capitals"""
-    caps = [w for w in re.findall(r"\b[A-Z]{3,}\b", raw) if w not in script]
+    acronyms = re.findall(r"\b[A-Z]{2,}\b", script)  # e.g. EMI, written in capitals to be spelled out
+    near = lambda w: any(len(a) == len(w) and sum(x == y for x, y in zip(a, w)) >= len(w)-1 for a in acronyms)
+    for a in acronyms:  # an acronym read letter by letter (E-M-I, E.M.I.) is what the script asked for
+        raw = re.sub(r"\b" + r"[\s.\-]*".join(a) + r"\b\.?", a, raw, flags=re.I)
+    caps = [w for w in re.findall(r"\b[A-Z]{3,}\b", raw) if w not in script and not near(w)]
     return bool(caps) or bool(re.search(r"\b[a-zA-Z]([\s.\-]+[a-zA-Z]\b){2,}", raw)) or bool(re.search(r"\b[A-Z]{2,}[\-.][A-Z]", raw))
 
 
