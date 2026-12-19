@@ -1,0 +1,14 @@
+{
+  "gemini_voices": {"wife": "Kore", "husband": "Puck"},
+  "edge_voices": {"wife": "en-IN-NeerjaNeural", "husband": "en-IN-PrabhatNeural"},
+  "lines": [
+    {"speaker": "wife", "style": "Say in a sulky, complaining tone, at a brisk natural pace, no long pauses, Indian English accent",
+     "text": "Fifteen years married, and not one romantic word from you."},
+    {"speaker": "husband", "style": "Say calmly and confidently, at a brisk natural pace, no long pauses, Indian English accent",
+     "text": "Okay. Close your eyes."},
+    {"speaker": "husband", "style": "Say softly and sincerely, like a heartfelt confession, at a brisk natural pace, no long pauses, Indian English accent",
+     "text": "Today, I paid the last EMI of our home loan.", "edge_rate": "-5%"},
+    {"speaker": "wife", "style": "Say in an emotional, tearful near-whisper, deeply moved, at a brisk natural pace, Indian English accent",
+     "text": "Say it again.", "edge_rate": "-5%"}
+  ]
+}

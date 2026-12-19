@@ -1,0 +1,40 @@
+# Toon reel template (the page's look from 2026-12-16)
+
+Big-head toon husband and wife (thick black outline, expressive eyes and brows, stick arms) drawn over a
+realistic 3D room at night. Vishnu approved this look on 2026-12-16; every new reel uses it. Do not restyle.
+
+New reel: `cp -r templates/toon-reel reels/NN-short-name`, then write only these files (no Python changes needed):
+`script.md`, `voices.json`, `timeline.json`, `caption.txt`, `RUN.md`. Copy the shape of the newest toon reel
+(first one: `reels/05-meme-forward`).
+
+## timeline.json
+- `room`: a picture in `rooms/` (`kitchen`, `living`, `bedroom`). Pick the one the story needs.
+- `cast`: `{"husband": {"spot": "left"}, "wife": {"spot": "right"}}`. Spots: `left`, `right` (standing).
+  `seat_left` / `seat_right` (sitting, smaller, camera zooms in) exist in `living` and `bedroom`; seat BOTH or neither.
+- `opening`: acting before line 1. Each line's `acting` starts just before the line. `beats` change acting inside a line:
+  `{"card": 1, ...}` (when caption card 1 appears), `{"after": 0.6, ...}` (seconds after the line starts),
+  `{"at_end": 0.2, ...}` (after the line ends). `ending.acting` plays under the end card.
+- Acting keys (any subset, the rest carry over):
+  - `face`: neutral, happy, excited, smug, annoyed, angry, nervous, shocked, sad, deadpan, sweet, thinking, guilty, love
+    (angry adds a vein, nervous/guilty add sweat, excited adds sparkles, sweet adds blush, love adds hearts)
+  - `pose`: idle, hips, point, crossed, shrug, scratch, facepalm, phone, hands_up, explain, chin, raise, plead, oops, offer
+  - `prop` (in the hand nearer the partner): phone, ladle, cup, remote, paper, rose, spoon, or null
+  - `look`: down, up, away, camera, or null (looks at the partner)
+  - `marks`: list of sweat, vein, blush, tear, question, exclaim, sparkle, hearts, zzz ([] clears extra marks)
+- Mouths open and close with the real voice; blinking, breathing and the camera push before the punchline are automatic.
+- `sfx`: `{"line": "w2", "at": "end"|"start", "card": 1, "offset": 0.1, "kind": ...}`. Kinds: pluck, sting, rise,
+  plink, thud, clink, whoosh, pop, cloth, whistle (pressure cooker). Music stops after the second-to-last line and
+  a clock ticks through the silent beat; a comic button plays on the end card.
+- Caption `cards` and `ending.lines` work exactly as in reels 01 to 04 (`[lead, highlight, tail]`).
+
+## Local check (no Gemini quota spent)
+`python3 fake_voices.py && python3 retime.py dialogue_raw.wav && python3 animation/render.py --contact 0.5,3,6,9,12,15,18 --output /tmp/contact.jpg`
+Look at the contact sheet, then delete `dialogue_raw.wav`, `dialogue_raw.lines.json` and `audio/` before committing.
+
+## A new room
+Only when a joke needs a place we don't have (e.g. a car, a balcony, a restaurant). In a cloud session:
+`python3 -m venv /tmp/bv && /tmp/bv/bin/pip install bpy` (Blender as a Python module, free, Python 3.13), add a
+`build_<name>()` function to `rooms/build_room.py` modelled on the others, register it in the dict near the bottom, and run
+`/tmp/bv/bin/python rooms/build_room.py <name> 540 960 32 /tmp/prev.png` to preview, then
+`/tmp/bv/bin/python rooms/build_room.py <name> 1080 1920 128 rooms/<name>.png` (about 5 minutes on 4 cores).
+It also writes `rooms/<name>.json` (seat positions). Commit both.

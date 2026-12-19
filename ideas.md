@@ -8,6 +8,9 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 
 | # | Gate | Score | Su | P | F | R | S | Angle | Idea | Status |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 67 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Married-life truths | "Fifteen years, not one romantic word." "Close your eyes... Today I paid the last EMI of our home loan." She, in tears: "Say it again." | done |
+| 68 | pass | 22 | 4 | 4 | 5 | 5 | 4 | Home fights | "Kamala is on leave for 4 days." Silence. He: "I'll go to my mother's for a few days." She, already packing: "I'm coming with you." | new |
+| 69 | pass | 20 | 4 | 4 | 3 | 5 | 4 | Then vs now | Newlyweds: "Message me when you reach, okay?" 10 years later: "Message me when you reach... the shop. I'll send the list." | new |
 | 59 | pass | 23 | 4 | 4 | 5 | 5 | 5 | Year-end | Her "2026 Wrapped" for him: top word "Hmm", minutes listening to wife: 4. His for her: "I'm not angry", said 1,248 times. | done |
 | 56 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Then vs now | Newlyweds: "You hang up first." "No, you." 10 years later the whole call is: "Milk?" "Got it." Click. | new |
 | 47 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Married-life truths | Relatives: "Good news when?" He: "Sensex is up." | new |
@@ -37,6 +40,10 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 33 | pass | 18 | 4 | 4 | 3 | 3 | 4 | Double meaning (clean reveal) | "Take out the trash." He looks at her brother on the sofa. | new |
 | 49 | pass | 18 | 4 | 4 | 3 | 3 | 4 | Misheard words | "Let's have a baby..." He freezes, eyes wide. "...corn manchurian. I'm ordering." | new |
 | 34 | pass | 17 | 4 | 4 | 3 | 3 | 3 | Double meaning (clean reveal) | "Let's do it tonight, I'm so excited!" Reveal: filing income tax at midnight. | new |
+| 70 | fail: stock (both meet at the fridge at midnight) | 16 | 2 | 4 | 2 | 5 | 3 | New Year | Jan 1 diet together. Midnight: both meet at the fridge, each holding a gulab jamun. | new |
+| 71 | fail: well-known forward | 16 | 2 | 5 | 1 | 4 | 4 | Married-life truths | "If I die, will you marry again?" "No." "Why?" "Once is enough." | new |
+| 72 | fail: repeats #54 | 17 | 3 | 4 | 2 | 5 | 3 | Then vs now | Newlyweds: "Cold? Take my jacket." 10 years later: "Cold? Blanket's on the top shelf. Goodnight." | new |
+| 73 | fail: stock (sale savings) | 15 | 2 | 4 | 1 | 5 | 3 | Shopping | Year-end sale: "I saved 4,000 today!" "How much did you spend?" | new |
 | 58 | fail: guessable | 20 | 3 | 4 | 3 | 5 | 5 | Married-life truths | Wedding season: he is ready in 3 minutes, she takes 3 hours, then makes him change his shirt to match her saree. | new |
 | 60 | fail: guessable (she stays long) | 20 | 3 | 4 | 3 | 5 | 5 | Festival / in-laws | "Your mother is coming for Pongal, just 2 days." Day 40: she has rearranged the kitchen. | new |
 | 37 | done (pre-gate) | 19 | 3 | 5 | 3 | 4 | 4 | Double meaning (clean reveal) | "Harder! Push harder!" Reveal: he is opening a pickle jar. | done |
