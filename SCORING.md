@@ -47,7 +47,14 @@ If the script fails, rewrite it once. If it still fails, drop the idea (status `
 - Double meaning is rare: at most one reel in any 7 days, and at most 1 new double-meaning idea per day
   (Vishnu, 2026-12-15). Double meanings must resolve clean (safe for YouTube Shorts, Instagram, family audience).
 - Don't use the same angle two days in a row (see done-log.md). Angles: Logical vs emotional, Home fights,
-  Married-life truths, Role swap, Then vs now, Phone/WhatsApp life, Misheard words, Festival/season, plus new ones.
+  Married-life truths, Role swap, Then vs now, Phone/WhatsApp life, Misheard words, Festival/season, Me vs my wife, Expectation vs reality, Money/EMI,
+  Food, Travel, Health/fitness, Tech gap, Cricket vs serials, Work from home, Sleep/bedroom, Memory, Chores/maid,
+  Shopping, Social media, Inner voice (says vs thinks), Old age (same fights at 70), Wholesome middle-class love,
+  plus new ones. In-laws, kids, neighbours and the doctor need side characters (paused until Vishnu restarts that work).
+- **Me vs my wife** (Vishnu, 2026-12-20): one scenario, how each of them behaves, told by the husband ("Me: ... My wife: ...").
+  A list of differences is an observation, not a joke: it only passes if it ends on a twist (her habit turns out to serve
+  him, or the comparison turns back on him). Built with the normal template: caption cards headed "ME" / "MY WIFE", his
+  line then hers, then the twist as the last line.
 - Once real view counts are in done-log.md, check the gate's calls against them and adjust.
 
 Where to look for fresh ideas: festivals and the season coming up (New Year, Pongal, Valentine's Day, IPL, exams,
