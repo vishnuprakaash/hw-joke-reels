@@ -9,8 +9,9 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | # | Gate | Score | Su | P | F | R | S | Angle | Idea | Status |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 67 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Married-life truths | "Fifteen years, not one romantic word." "Close your eyes... Today I paid the last EMI of our home loan." She, in tears: "Say it again." | done |
-| 68 | pass | 22 | 4 | 4 | 5 | 5 | 4 | Home fights | "Kamala is on leave for 4 days." Silence. He: "I'll go to my mother's for a few days." She, already packing: "I'm coming with you." | new |
+| 68 | pass | 22 | 4 | 4 | 5 | 5 | 4 | Home fights | "Kamala is on leave for 4 days." Silence. He: "I'll go to my mother's for a few days." She, already packing: "I'm coming with you." | done |
 | 69 | pass | 20 | 4 | 4 | 3 | 5 | 4 | Then vs now | Newlyweds: "Message me when you reach, okay?" 10 years later: "Message me when you reach... the shop. I'll send the list." | new |
+| 74 | pass | 21 | 4 | 5 | 3 | 5 | 4 | Winter / bedroom | December, 2 AM. She, softly: "Are you cold?" He, touched: "A little." She takes his blanket: "Me too." | new |
 | 59 | pass | 23 | 4 | 4 | 5 | 5 | 5 | Year-end | Her "2026 Wrapped" for him: top word "Hmm", minutes listening to wife: 4. His for her: "I'm not angry", said 1,248 times. | done |
 | 56 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Then vs now | Newlyweds: "You hang up first." "No, you." 10 years later the whole call is: "Milk?" "Got it." Click. | new |
 | 47 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Married-life truths | Relatives: "Good news when?" He: "Sensex is up." | new |
@@ -44,6 +45,11 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 71 | fail: well-known forward | 16 | 2 | 5 | 1 | 4 | 4 | Married-life truths | "If I die, will you marry again?" "No." "Why?" "Once is enough." | new |
 | 72 | fail: repeats #54 | 17 | 3 | 4 | 2 | 5 | 3 | Then vs now | Newlyweds: "Cold? Take my jacket." 10 years later: "Cold? Blanket's on the top shelf. Goodnight." | new |
 | 73 | fail: stock (sale savings) | 15 | 2 | 4 | 1 | 5 | 3 | Shopping | Year-end sale: "I saved 4,000 today!" "How much did you spend?" | new |
+| 75 | fail: victim muddled, two steps | 15 | 3 | 3 | 3 | 3 | 3 | Festival / season | "Let's put up a Christmas tree!" "We don't even celebrate Christmas." "Neither does Amazon, but they have a sale." | new |
+| 76 | fail: guessable (then vs now New Year) | 17 | 2 | 4 | 2 | 5 | 4 | Then vs now | Newlyweds Dec 31: "Let's stay up till midnight!" 10 years later, 10 PM: "Wake me up if anything happens." | new |
+| 77 | fail: no punchline | 15 | 2 | 3 | 3 | 5 | 2 | Kitchen / winter | "Who drank my tea?" "It was cold anyway." "I left it for two minutes!" "It's December." | new |
+| 78 | fail: guessable (search-history gag is common) | 18 | 3 | 4 | 3 | 4 | 4 | Phone/WhatsApp life | She grabs his phone, he panics. His search history: "how to make wife happy without spending money". | new |
+| 79 | fail: guessable (he ignores news for cricket) | 17 | 3 | 4 | 2 | 4 | 4 | Cricket | Last over. "I have something important to tell you." "After this over." "I'm pregnant." "Wait, free hit!" | new |
 | 58 | fail: guessable | 20 | 3 | 4 | 3 | 5 | 5 | Married-life truths | Wedding season: he is ready in 3 minutes, she takes 3 hours, then makes him change his shirt to match her saree. | new |
 | 60 | fail: guessable (she stays long) | 20 | 3 | 4 | 3 | 5 | 5 | Festival / in-laws | "Your mother is coming for Pongal, just 2 days." Day 40: she has rearranged the kitchen. | new |
 | 37 | done (pre-gate) | 19 | 3 | 5 | 3 | 4 | 4 | Double meaning (clean reveal) | "Harder! Push harder!" Reveal: he is opening a pickle jar. | done |
