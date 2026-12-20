@@ -11,6 +11,9 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 67 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Married-life truths | "Fifteen years, not one romantic word." "Close your eyes... Today I paid the last EMI of our home loan." She, in tears: "Say it again." | done |
 | 68 | pass | 22 | 4 | 4 | 5 | 5 | 4 | Home fights | "Kamala is on leave for 4 days." Silence. He: "I'll go to my mother's for a few days." She, already packing: "I'm coming with you." | done |
 | 69 | pass | 20 | 4 | 4 | 3 | 5 | 4 | Then vs now | Newlyweds: "Message me when you reach, okay?" 10 years later: "Message me when you reach... the shop. I'll send the list." | new |
+| 85 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Me vs my wife | Split screen, "Getting ready for a wedding". Me: shirt, 3 minutes, done. Her: 3 hours, then she looks at him: "You are wearing THAT?" | new |
+| 86 | pass | 22 | 4 | 5 | 4 | 5 | 5 | Me vs my wife | Split screen, "Shopping for 1 item". Me: walks in, buys it, leaves, 4 minutes. Her: 6 shops, buys 5 things, none of them the item. Him: "Did you get it?" Her: "It was not in my budget." | new |
+| 87 | pass | 21 | 4 | 4 | 4 | 5 | 4 | Me vs my wife | Split screen, "Phone at 1% battery". Me: calm, puts it on charge. Her: full panic, 4 chargers, one finally works: "Why didn't you tell me it was at 1%?" | new |
 | 80 | pass | 22 | 4 | 4 | 5 | 5 | 4 | Chart / types-of | Wife at a whiteboard, "Types of husbands": a two-circle diagram, "Remembers" and "Listens". Overlap is empty. She points at it: "Legend: extinct." (He, from the sofa: "Remembers what?") | new |
 | 81 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Chart / types-of | Husband's pie chart, "Where my salary goes": EMI, groceries, her shopping, and a tiny slice "Me". He points: "This slice is my chai." She: "Chai is in groceries." | new |
 | 82 | pass | 21 | 4 | 4 | 4 | 5 | 4 | Chart / types-of | Wife, flowchart "Is he listening?": Eyes on phone? yes -> Says "hmm"? yes -> Says "hmm"? Every arrow loops back to "Repeat from the top." | new |
@@ -48,6 +51,8 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 71 | fail: well-known forward | 16 | 2 | 5 | 1 | 4 | 4 | Married-life truths | "If I die, will you marry again?" "No." "Why?" "Once is enough." | new |
 | 72 | fail: repeats #54 | 17 | 3 | 4 | 2 | 5 | 3 | Then vs now | Newlyweds: "Cold? Take my jacket." 10 years later: "Cold? Blanket's on the top shelf. Goodnight." | new |
 | 73 | fail: stock (sale savings) | 15 | 2 | 4 | 1 | 5 | 3 | Shopping | Year-end sale: "I saved 4,000 today!" "How much did you spend?" | new |
+| 88 | fail: guessable (he is calm, she overreacts) | 17 | 2 | 4 | 3 | 5 | 3 | Me vs my wife | Split screen, "Cockroach in the kitchen". Me: faints. Her: slippers. | new |
+| 89 | fail: stock (road trip directions) | 16 | 2 | 4 | 2 | 5 | 3 | Me vs my wife | Split screen, "Asking for directions": he never asks, she asks everyone. | new |
 | 83 | fail: guessable (rich/handsome/loyal triangle variant) | 18 | 3 | 4 | 3 | 5 | 4 | Chart / types-of | Venn of "romantic / practical / cheap": husbands exist only in one circle. | new |
 | 84 | fail: stock (bar chart of who works more) | 16 | 2 | 4 | 2 | 5 | 3 | Chart / types-of | Bar chart: her work vs his work, his bar is tiny. | new |
 | 75 | fail: victim muddled, two steps | 15 | 3 | 3 | 3 | 3 | 3 | Festival / season | "Let's put up a Christmas tree!" "We don't even celebrate Christmas." "Neither does Amazon, but they have a sale." | new |
