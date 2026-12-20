@@ -11,6 +11,9 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 67 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Married-life truths | "Fifteen years, not one romantic word." "Close your eyes... Today I paid the last EMI of our home loan." She, in tears: "Say it again." | done |
 | 68 | pass | 22 | 4 | 4 | 5 | 5 | 4 | Home fights | "Kamala is on leave for 4 days." Silence. He: "I'll go to my mother's for a few days." She, already packing: "I'm coming with you." | done |
 | 69 | pass | 20 | 4 | 4 | 3 | 5 | 4 | Then vs now | Newlyweds: "Message me when you reach, okay?" 10 years later: "Message me when you reach... the shop. I'll send the list." | new |
+| 80 | pass | 22 | 4 | 4 | 5 | 5 | 4 | Chart / types-of | Wife at a whiteboard, "Types of husbands": a two-circle diagram, "Remembers" and "Listens". Overlap is empty. She points at it: "Legend: extinct." (He, from the sofa: "Remembers what?") | new |
+| 81 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Chart / types-of | Husband's pie chart, "Where my salary goes": EMI, groceries, her shopping, and a tiny slice "Me". He points: "This slice is my chai." She: "Chai is in groceries." | new |
+| 82 | pass | 21 | 4 | 4 | 4 | 5 | 4 | Chart / types-of | Wife, flowchart "Is he listening?": Eyes on phone? yes -> Says "hmm"? yes -> Says "hmm"? Every arrow loops back to "Repeat from the top." | new |
 | 74 | pass | 21 | 4 | 5 | 3 | 5 | 4 | Winter / bedroom | December, 2 AM. She, softly: "Are you cold?" He, touched: "A little." She takes his blanket: "Me too." | new |
 | 59 | pass | 23 | 4 | 4 | 5 | 5 | 5 | Year-end | Her "2026 Wrapped" for him: top word "Hmm", minutes listening to wife: 4. His for her: "I'm not angry", said 1,248 times. | done |
 | 56 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Then vs now | Newlyweds: "You hang up first." "No, you." 10 years later the whole call is: "Milk?" "Got it." Click. | new |
@@ -45,6 +48,8 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 71 | fail: well-known forward | 16 | 2 | 5 | 1 | 4 | 4 | Married-life truths | "If I die, will you marry again?" "No." "Why?" "Once is enough." | new |
 | 72 | fail: repeats #54 | 17 | 3 | 4 | 2 | 5 | 3 | Then vs now | Newlyweds: "Cold? Take my jacket." 10 years later: "Cold? Blanket's on the top shelf. Goodnight." | new |
 | 73 | fail: stock (sale savings) | 15 | 2 | 4 | 1 | 5 | 3 | Shopping | Year-end sale: "I saved 4,000 today!" "How much did you spend?" | new |
+| 83 | fail: guessable (rich/handsome/loyal triangle variant) | 18 | 3 | 4 | 3 | 5 | 4 | Chart / types-of | Venn of "romantic / practical / cheap": husbands exist only in one circle. | new |
+| 84 | fail: stock (bar chart of who works more) | 16 | 2 | 4 | 2 | 5 | 3 | Chart / types-of | Bar chart: her work vs his work, his bar is tiny. | new |
 | 75 | fail: victim muddled, two steps | 15 | 3 | 3 | 3 | 3 | 3 | Festival / season | "Let's put up a Christmas tree!" "We don't even celebrate Christmas." "Neither does Amazon, but they have a sale." | new |
 | 76 | fail: guessable (then vs now New Year) | 17 | 2 | 4 | 2 | 5 | 4 | Then vs now | Newlyweds Dec 31: "Let's stay up till midnight!" 10 years later, 10 PM: "Wake me up if anything happens." | new |
 | 77 | fail: no punchline | 15 | 2 | 3 | 3 | 5 | 2 | Kitchen / winter | "Who drank my tea?" "It was cold anyway." "I left it for two minutes!" "It's December." | new |
