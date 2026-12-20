@@ -3,7 +3,7 @@
   "edge_voices": {"wife": "en-IN-NeerjaNeural", "husband": "en-IN-PrabhatNeural"},
   "lines": [
     {"speaker": "wife", "style": "Say in a grim, worried tone, like announcing bad news, at a brisk natural pace, no long pauses, Indian English accent",
-     "text": "Kamala called. She's on leave for four days."},
+     "text": "The maid called. She's on leave for four days."},
     {"speaker": "husband", "style": "Say in shock, alarmed, at a brisk natural pace, no long pauses, Indian English accent",
      "text": "Four days?"},
     {"speaker": "husband", "style": "Say in a too-casual, slightly nervous tone, like making an excuse, at a brisk natural pace, no long pauses, Indian English accent",

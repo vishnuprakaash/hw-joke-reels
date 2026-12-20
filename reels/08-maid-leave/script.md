@@ -17,11 +17,13 @@ differs from yesterday's (reel 07 was Married-life truths); #56 needs a time-ski
 
 ## Script audit
 4 short lines, punch is the last four words. The silent glare (clock tick) after line 3 sets up the explosion that never comes.
-End card text only, a short tag that adds Mummy: "Kamala on leave = Mummy on duty".
+End card text only, a short tag that adds Mummy: "Maid on leave = Mummy on duty".
 
-1. WIFE (phone in hand, grim): Kamala called. She's on leave for four days.
+1. WIFE (phone in hand, grim): The maid called. She's on leave for four days.
 2. HUSBAND (shocked): Four days?
 3. HUSBAND (scratching his head, looking away, too casual): Actually, Mummy was asking for me. I'll stay there for a few days.
    (beat: clock ticks; she glares, vein; he sweats)
 4. WIFE (sudden big smile): Wait. I'm coming with you.
-End card: "Kamala on leave = Mummy on duty" (she excited, he deadpan to camera)
+End card: "Maid on leave = Mummy on duty" (she excited, he deadpan to camera)
+
+Run 1 (2026-12-20): Whisper heard "Kamala called" as "Come luck old" (match 0.56), so line 1 now says "The maid called."
