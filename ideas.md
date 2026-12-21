@@ -24,6 +24,9 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 62 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Phone/WhatsApp life | He posts "Good morning" with a sunflower in the family group. She: "You haven't said good morning to ME in six years." Ping: he forwards her the same sunflower. | new |
 | 55 | pass | 22 | 5 | 4 | 4 | 4 | 5 | Phone/WhatsApp life | He laughs at his phone. "Show me." It is a meme about wives. Silence. She forwards it to his mother. | done |
 | 4 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Logical husband vs emotional wife | "Do I look fat in this?" He takes 0.5 seconds too long. Freeze frame: "0.5 seconds." | done |
+| 93 | pass | 22 | 4 | 4 | 4 | 5 | 5 | Me vs my wife | Packing for Goa. Me: two T-shirts in a backpack, 5 minutes. My wife: three suitcases. At the hotel: "Do you have my toothbrush? My charger? A shirt?" She opens suitcase three: "This one is yours." | new |
+| 98 | pass | 22 | 4 | 4 | 4 | 5 | 5 | Me vs my wife | "Five minutes." Me: 5 minutes. My wife: 50 minutes, and I complain. Then: "Coming, just one over left." She: "Your one over is the whole match." (the joke turns on him) | new |
+| 96 | pass | 20 | 4 | 4 | 4 | 4 | 4 | Me vs my wife | Me driving, wife in the passenger seat: "Bike! Speed breaker! Slow! LEFT!" Wife driving, me in the passenger seat: completely silent. Because I'm on the phone to the insurance agent. (needs a new car room) | new |
 | 20 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Home fights | She sends 5 grocery items; he brings 2 of them and a power bank. | new |
 | 61 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Logical husband vs emotional wife | "Let's go to Goa for New Year!" He opens the hotel prices. They watch Goa fireworks on YouTube. | new |
 | 9 | pass | 21 | 5 | 4 | 4 | 4 | 4 | Logical husband vs emotional wife | "Guess what happened today?" He guesses right first try and ruins the whole story. | new |
@@ -60,6 +63,12 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 77 | fail: no punchline | 15 | 2 | 3 | 3 | 5 | 2 | Kitchen / winter | "Who drank my tea?" "It was cold anyway." "I left it for two minutes!" "It's December." | new |
 | 78 | fail: guessable (search-history gag is common) | 18 | 3 | 4 | 3 | 4 | 4 | Phone/WhatsApp life | She grabs his phone, he panics. His search history: "how to make wife happy without spending money". | new |
 | 79 | fail: guessable (he ignores news for cricket) | 17 | 3 | 4 | 2 | 4 | 4 | Cricket | Last over. "I have something important to tell you." "After this over." "I'm pregnant." "Wait, free hit!" | new |
+| 90 | fail: stock (man flu) | 17 | 2 | 4 | 2 | 5 | 4 | Me vs my wife | Me at 99°F: "Call my mother, write my will." My wife at 102°F: cooks, packs tiffin, "It's just a cold." | new |
+| 91 | fail: stock (phone torch) | 17 | 2 | 5 | 2 | 4 | 4 | Me vs my wife | Me: "Where's my wallet?" from the sofa; she finds it in my pocket. Her: "Where's my phone?" using its torch to search. | new |
+| 92 | fail: guessable (buys from the first shop) | 16 | 2 | 4 | 2 | 5 | 3 | Me vs my wife | Shopping: me, one shirt in 4 minutes. My wife: 14 shops, 3 hours, buys the one from the first shop. | new |
+| 94 | fail: observation, Su 3 | 18 | 3 | 4 | 3 | 4 | 4 | Me vs my wife | Me: forget our anniversary. My wife: remembers what I said on 14 Feb 2016 at 7:42 PM. "That's not memory, that's evidence." | new |
+| 95 | fail: round-two ending is guessable | 18 | 3 | 4 | 3 | 5 | 3 | Me vs my wife | After a fight, me: asleep in 2 minutes. My wife: awake till 3 AM, wakes me: "And ANOTHER thing." "Is this the same fight?" | new |
+| 97 | fail: well-known ("just something simple") | 16 | 2 | 4 | 2 | 5 | 3 | Me vs my wife | Guests coming. Me: buy chips. My wife: nine dishes, clean house, "Sorry, nothing special, just simple food." | new |
 | 58 | fail: guessable | 20 | 3 | 4 | 3 | 5 | 5 | Married-life truths | Wedding season: he is ready in 3 minutes, she takes 3 hours, then makes him change his shirt to match her saree. | new |
 | 60 | fail: guessable (she stays long) | 20 | 3 | 4 | 3 | 5 | 5 | Festival / in-laws | "Your mother is coming for Pongal, just 2 days." Day 40: she has rearranged the kitchen. | new |
 | 37 | done (pre-gate) | 19 | 3 | 5 | 3 | 4 | 4 | Double meaning (clean reveal) | "Harder! Push harder!" Reveal: he is opening a pickle jar. | done |
