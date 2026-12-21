@@ -1,0 +1,413 @@
+{
+  "title": "Types of husbands",
+  "fps": 30,
+  "room": "living",
+  "cast": {
+    "husband": {
+      "spot": "left"
+    },
+    "wife": {
+      "spot": "right"
+    }
+  },
+  "board": {
+    "box": [
+      190,
+      480,
+      890,
+      990
+    ],
+    "items": [
+      {
+        "kind": "text",
+        "text": "TYPES OF HUSBANDS",
+        "x": 0.5,
+        "y": 0.13,
+        "size": 46,
+        "maxw": 0.86,
+        "show": {
+          "line": "w1",
+          "card": 0,
+          "offset": 0.15
+        },
+        "hide": {
+          "ending": true,
+          "offset": -0.05
+        }
+      },
+      {
+        "kind": "circle",
+        "x": 0.36,
+        "y": 0.58,
+        "r": 0.27,
+        "color": "#2a5bd7",
+        "show": {
+          "line": "w1",
+          "card": 1,
+          "offset": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "text": "LISTENS",
+        "x": 0.225,
+        "y": 0.58,
+        "size": 38,
+        "maxw": 0.22,
+        "color": "#2a5bd7",
+        "show": {
+          "line": "w1",
+          "card": 2,
+          "offset": 0.05
+        }
+      },
+      {
+        "kind": "circle",
+        "x": 0.64,
+        "y": 0.58,
+        "r": 0.27,
+        "color": "#d62f4f",
+        "show": {
+          "line": "w2",
+          "card": 0,
+          "offset": 0.3
+        }
+      },
+      {
+        "kind": "text",
+        "text": "REMEMBERS",
+        "x": 0.775,
+        "y": 0.58,
+        "size": 38,
+        "maxw": 0.22,
+        "color": "#d62f4f",
+        "show": {
+          "line": "w2",
+          "card": 1,
+          "offset": 0.05
+        }
+      },
+      {
+        "kind": "text",
+        "text": "?",
+        "x": 0.5,
+        "y": 0.58,
+        "size": 70,
+        "color": "#26262e",
+        "show": {
+          "line": "h1",
+          "card": 0,
+          "offset": 0.4
+        },
+        "hide": {
+          "line": "w3",
+          "card": 1
+        }
+      },
+      {
+        "kind": "text",
+        "text": "MUMMY\nSAYS IT",
+        "x": 0.5,
+        "y": 0.58,
+        "size": 34,
+        "maxw": 0.22,
+        "color": "#159a4c",
+        "show": {
+          "line": "w3",
+          "card": 1,
+          "offset": 0.35
+        }
+      }
+    ]
+  },
+  "opening": {
+    "husband": {
+      "face": "neutral",
+      "pose": "crossed",
+      "prop": null,
+      "look": null
+    },
+    "wife": {
+      "face": "smug",
+      "pose": "explain",
+      "prop": null,
+      "look": "camera"
+    }
+  },
+  "lines": [
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 0.35,
+      "end": 3.19,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "Types of ",
+              "husbands.",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 1.393,
+          "lines": [
+            [
+              "Circle one:",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 2.031,
+          "lines": [
+            [
+              "the ones who ",
+              "listen.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "smug",
+          "pose": "explain",
+          "look": "camera"
+        },
+        "husband": {
+          "face": "thinking",
+          "pose": "chin"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "wife": {
+            "pose": "point",
+            "look": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "speaker": "wife",
+      "start": 4.04,
+      "end": 6.88,
+      "cards": [
+        {
+          "at": 4.04,
+          "lines": [
+            [
+              "Circle two:",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 4.719,
+          "lines": [
+            [
+              "the ones who ",
+              "remember",
+              ""
+            ],
+            [
+              "what you said.",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "sweet",
+          "pose": "point",
+          "look": "camera"
+        },
+        "husband": {
+          "face": "happy",
+          "pose": "idle"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "smug",
+            "pose": "hips"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 7.73,
+      "end": 10.05,
+      "cards": [
+        {
+          "at": 7.73,
+          "lines": [
+            [
+              "And the ",
+              "middle",
+              " one"
+            ],
+            [
+              "is ",
+              "me,",
+              " right?"
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "excited",
+          "pose": "raise",
+          "marks": [
+            "sparkle"
+          ]
+        },
+        "wife": {
+          "face": "deadpan",
+          "pose": "crossed",
+          "look": null
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.3,
+          "wife": {
+            "face": "annoyed"
+          },
+          "husband": {
+            "face": "happy",
+            "marks": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "speaker": "wife",
+      "start": 12.35,
+      "end": 15.19,
+      "cards": [
+        {
+          "at": 12.35,
+          "lines": [
+            [
+              "The middle is only",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 13.567,
+          "lines": [
+            [
+              "when his ",
+              "mother",
+              " says it."
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "deadpan",
+          "pose": "point",
+          "look": "camera"
+        },
+        "husband": {
+          "face": "happy"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "shocked",
+            "pose": "idle",
+            "marks": [
+              "exclaim",
+              "sweat"
+            ]
+          },
+          "wife": {
+            "face": "smug"
+          }
+        }
+      ]
+    }
+  ],
+  "ending": {
+    "at": 15.64,
+    "lines": [
+      [
+        "Meanwhile, phone rings:",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Mummy calling...",
+        ""
+      ]
+    ],
+    "acting": {
+      "husband": {
+        "face": "love",
+        "pose": "phone",
+        "prop": "phone",
+        "look": null,
+        "marks": [
+          "hearts"
+        ]
+      },
+      "wife": {
+        "face": "deadpan",
+        "pose": "crossed",
+        "look": "camera",
+        "marks": []
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "w1",
+      "card": 1,
+      "kind": "pluck"
+    },
+    {
+      "line": "w2",
+      "card": 0,
+      "kind": "pluck"
+    },
+    {
+      "line": "h1",
+      "at": "start",
+      "kind": "pop"
+    },
+    {
+      "line": "w3",
+      "card": 1,
+      "kind": "sting"
+    },
+    {
+      "ending": true,
+      "kind": "plink"
+    }
+  ],
+  "duration_seconds": 18.64,
+  "timing_source": "retimed from dialogue_raw.wav"
+}

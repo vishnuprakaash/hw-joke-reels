@@ -26,6 +26,10 @@ New reel: `cp -r templates/toon-reel reels/NN-short-name`, then write only these
   plink, thud, clink, whoosh, pop, cloth, whistle (pressure cooker). Music stops after the second-to-last line and
   a clock ticks through the silent beat; a comic button plays on the end card.
 - Caption `cards` and `ending.lines` work exactly as in reels 01 to 04 (`[lead, highlight, tail]`).
+- `board` (optional, from reel 09): a whiteboard on the wall for chart / "types of" jokes. Items (text, circle, line, arrow)
+  appear on a caption card or at a line's start/end and draw on like a marker; see the docstring at the top of
+  `animation/scene.py` and `reels/09-types-of-husbands/timeline.json`. Box [190, 480, 890, 990] fits between the captions
+  and the heads; hide the board title with `"hide": {"ending": true}` so the end card can sit over it.
 
 ## Local check (no Gemini quota spent)
 `python3 fake_voices.py && python3 retime.py dialogue_raw.wav && python3 animation/render.py --contact 0.5,3,6,9,12,15,18 --output /tmp/contact.jpg`

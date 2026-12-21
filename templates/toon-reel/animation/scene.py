@@ -11,6 +11,13 @@ Everything is driven by ../timeline.json, so a new joke needs NO code changes:
   ending.acting     acting when the end card appears
 Acting keys: face (characters.FACES), pose (characters.POSES), prop (characters.PROPS or null),
 look (down/up/away/camera), marks (list: sweat, vein, blush, tear, question, exclaim, sparkle, hearts, zzz).
+  board     optional whiteboard on the wall for chart / "types of" jokes (see draw_board below):
+            {"box": [x0, y0, x1, y1] in 1080x1920 pixels, "items": [...]}. Item kinds: "text" (text, x, y, size,
+            color, maxw), "circle" (x, y, r, color), "line" (x0, y0, x1, y1, color), "arrow" (same). x, y, r, maxw are
+            fractions of the board width (y of the board height). Each item has "show" and optional "hide":
+            {"line": "w1", "card": 0} (0-based caption card), {"line": "w1", "at": "start"|"end", "offset": 0.2} or
+            {"ending": true} (e.g. hide the board title so the end card can sit over it).
+            Circles, lines and arrows draw on like a marker; text pops in.
 Mouths move with the real voice (audio/dialogue_timeline.wav), and both people blink and breathe.
 """
 from functools import lru_cache
@@ -270,9 +277,93 @@ def background(width):
     return im.resize((width, round(width*16/9)), Image.Resampling.LANCZOS) if im.width != width else im
 
 
+# ---------------------------------------------------------------- whiteboard (chart / "types of" jokes)
+BOARD = PLAN.get('board')
+SS = 2  # supersampling for clean marker strokes
+
+
+def board_time(ref):
+    if ref is None: return None
+    if ref.get('ending'): return PLAN['ending']['at']+ref.get('offset', 0.)
+    line = L[ref['line']]
+    if 'card' in ref:
+        t = line['cards'][min(ref['card'], len(line['cards'])-1)]['at']
+    else:
+        t = line['end'] if ref.get('at') == 'end' else line['start']
+    return t+ref.get('offset', 0.)
+
+
+@lru_cache(maxsize=1)
+def board_base():
+    x0, y0, x1, y1 = BOARD['box']; w, h = (x1-x0)*SS, (y1-y0)*SS
+    pad = 26*SS
+    im = Image.new('RGBA', (w+2*pad, h+2*pad), (0, 0, 0, 0))
+    from PIL import ImageDraw, ImageFilter
+    sh = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle(
+        (pad+8*SS, pad+14*SS, pad+w+8*SS, pad+h+14*SS), 14*SS, fill=(10, 8, 12, 120))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(12*SS)))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((pad, pad, pad+w, pad+h), 14*SS, fill=(170, 172, 178, 255))          # aluminium frame
+    d.rounded_rectangle((pad+3*SS, pad+3*SS, pad+w-3*SS, pad+h-3*SS), 12*SS, fill=(205, 207, 212, 255))
+    f = 14*SS
+    d.rectangle((pad+f, pad+f, pad+w-f, pad+h-f), fill=(244, 244, 238, 255))               # board
+    # soft room light falling on the board
+    a = np.zeros((h, w), np.float32); yy = np.linspace(0, 1, h)[:, None]; xx = np.linspace(0, 1, w)[None, :]
+    a = (np.clip(1-((xx-.35)**2*2.2+(yy-.15)**2*1.6), 0, 1)*55).astype(np.uint8)
+    glare = Image.new('RGBA', (w, h), (255, 248, 230, 0)); glare.putalpha(Image.fromarray(a))
+    mask = Image.new('L', im.size, 0); ImageDraw.Draw(mask).rectangle((pad+f, pad+f, pad+w-f, pad+h-f), fill=255)
+    layer = Image.new('RGBA', im.size, (0, 0, 0, 0)); layer.paste(glare, (pad, pad))
+    layer.putalpha(Image.fromarray(np.minimum(np.array(layer.getchannel('A')), np.array(mask))))
+    im.alpha_composite(layer)
+    # marker tray
+    d.rounded_rectangle((pad+w*.18, pad+h-4*SS, pad+w*.82, pad+h+12*SS), 5*SS, fill=(150, 152, 158, 255))
+    for i, c in enumerate([(220, 50, 70), (40, 90, 200), (30, 30, 36)]):
+        cx = pad+w*(.6+.07*i)
+        d.rounded_rectangle((cx, pad+h-11*SS, cx+52*SS, pad+h-1*SS), 4*SS, fill=c+(255,))
+    return im, pad
+
+
+def draw_board(im, t):
+    if not BOARD: return
+    from PIL import ImageDraw
+    base, pad = board_base()
+    x0, y0, x1, y1 = BOARD['box']; w, h = (x1-x0)*SS, (y1-y0)*SS
+    layer = base.copy(); d = ImageDraw.Draw(layer)
+    X = lambda fx: pad+fx*w
+    Y = lambda fy: pad+fy*h
+    for it in BOARD['items']:
+        t0 = board_time(it['show']); t1 = board_time(it.get('hide'))
+        if t < t0 or (t1 is not None and t >= t1): continue
+        q = ease((t-t0)/it.get('draw', .45))
+        col = it.get('color', '#26262e'); width = round(it.get('width', 7)*SS)
+        if it['kind'] == 'circle':
+            r = it['r']*w; cx, cy = X(it['x']), Y(it['y'])
+            if q > 0: d.arc((cx-r, cy-r, cx+r, cy+r), -100, -100+360*q, fill=col, width=width)
+        elif it['kind'] in ('line', 'arrow'):
+            ax, ay, bx, by = X(it['x0']), Y(it['y0']), X(it['x1']), Y(it['y1'])
+            ex, ey = mix(ax, bx, q), mix(ay, by, q)
+            d.line((ax, ay, ex, ey), fill=col, width=width)
+            if it['kind'] == 'arrow' and q > .95:
+                ang = math.atan2(by-ay, bx-ax); L_ = 26*SS
+                for da in (2.6, -2.6):
+                    d.line((bx, by, bx+L_*math.cos(ang+da), by+L_*math.sin(ang+da)), fill=col, width=width)
+        else:
+            size = round(it.get('size', 40)*SS); k = mix(.6, 1, ease((t-t0)/.12))+.08*math.sin(min(1, (t-t0)/.25)*math.pi)
+            rows = it['text'].split('\n')
+            maxw = it.get('maxw', .9)*w
+            while size > 8 and max(font(size).getlength(r) for r in rows) > maxw: size -= 1
+            fnt = font(max(1, round(size*k)))
+            lh = size*1.08*k; cy = Y(it['y'])-lh*(len(rows)-1)/2
+            for j, row in enumerate(rows):
+                d.text((X(it['x']), cy+j*lh), row, font=fnt, fill=col, anchor='mm')
+    small = layer.resize((layer.width//SS, layer.height//SS), Image.Resampling.LANCZOS)
+    im.alpha_composite(small, (x0-pad//SS, y0-pad//SS))
+
+
 # ---------------------------------------------------------------- frame
 def frame(t, width=1080, antialias=1):
     im = background(1080).copy()
+    draw_board(im, t)
     people = sorted(WHO, key=lambda w: PLACE[w]['foot'])  # further back first
     for w in people:
         spr, pos = C.draw(w, person_state(w, t))
