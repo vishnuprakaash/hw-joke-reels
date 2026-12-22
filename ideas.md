@@ -10,6 +10,11 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 |---|---|---|---|---|---|---|---|---|---|---|
 | 67 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Married-life truths | "Fifteen years, not one romantic word." "Close your eyes... Today I paid the last EMI of our home loan." She, in tears: "Say it again." | done |
 | 68 | pass | 22 | 4 | 4 | 5 | 5 | 4 | Home fights | "Kamala is on leave for 4 days." Silence. He: "I'll go to my mother's for a few days." She, already packing: "I'm coming with you." | done |
+| 107 | pass | 21 | 4 | 4 | 4 | 4 | 5 | Married-life truths | "If I got lost in a mela, how would you find me?" "Simple. I'd buy something without asking you." "And?" "You'd appear in two seconds." | new |
+| 110 | pass | 21 | 4 | 4 | 5 | 4 | 4 | Health/fitness | He, proud: "Ten thousand steps today!" She: "You didn't even leave the house." He: "You asked for water. Then the charger. Then the OTHER charger." | new |
+| 108 | pass | 20 | 4 | 4 | 5 | 3 | 4 | Old age (same fights at 70) | At 70. "You never listen!" "Hearing aid. Battery is dead." "You don't wear a hearing aid." | new |
+| 105 | fail: guessable (he forgets what she said) | 17 | 3 | 4 | 2 | 4 | 4 | New Year | "My resolution is to listen to you more." "Good. What did I just say mine was?" "...Happy New Year!" | new |
+| 106 | fail: stock (wife can't keep a secret) | 16 | 2 | 4 | 2 | 4 | 4 | Me vs my wife | A secret. Me: tell nobody. My wife: tells only one person. Everyone, one person at a time. | new |
 | 69 | pass | 20 | 4 | 4 | 3 | 5 | 4 | Then vs now | Newlyweds: "Message me when you reach, okay?" 10 years later: "Message me when you reach... the shop. I'll send the list." | new |
 | 104 | pass | 19 | 4 | 4 | 3 | 4 | 4 | Me vs my wife | Booking a holiday. Me: compare hotel prices for three weeks. My wife: books in three minutes. Me, proudly: "Found it 2,000 cheaper!" Her: "Too late. I booked last week." | new |
 | 99 | fail: guessable (selective hearing, cricket) | 17 | 2 | 4 | 2 | 5 | 4 | Chart / types-of | Bar chart "What he hears": her voice 10%, cricket commentary 100%, "Dinner's ready" 100%. | new |
@@ -27,7 +32,7 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 59 | pass | 23 | 4 | 4 | 5 | 5 | 5 | Year-end | Her "2026 Wrapped" for him: top word "Hmm", minutes listening to wife: 4. His for her: "I'm not angry", said 1,248 times. | done |
 | 56 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Then vs now | Newlyweds: "You hang up first." "No, you." 10 years later the whole call is: "Milk?" "Got it." Click. | new |
 | 47 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Married-life truths | Relatives: "Good news when?" He: "Sensex is up." | new |
-| 62 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Phone/WhatsApp life | He posts "Good morning" with a sunflower in the family group. She: "You haven't said good morning to ME in six years." Ping: he forwards her the same sunflower. | new |
+| 62 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Phone/WhatsApp life | "You send good morning to the family group every day. In six years, not one for me." He: "Check your phone. This one is only for you." She melts: "So sweet!" Then reads: "Forwarded many times." (punch sharpened 2026-12-22) | done |
 | 55 | pass | 22 | 5 | 4 | 4 | 4 | 5 | Phone/WhatsApp life | He laughs at his phone. "Show me." It is a meme about wives. Silence. She forwards it to his mother. | done |
 | 4 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Logical husband vs emotional wife | "Do I look fat in this?" He takes 0.5 seconds too long. Freeze frame: "0.5 seconds." | done |
 | 93 | pass | 22 | 4 | 4 | 4 | 5 | 5 | Me vs my wife | Packing for Goa. Me: two T-shirts in a backpack, 5 minutes. My wife: three suitcases. At the hotel: "Do you have my toothbrush? My charger? A shirt?" She opens suitcase three: "This one is yours." | new |

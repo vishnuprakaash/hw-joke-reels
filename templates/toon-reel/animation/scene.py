@@ -18,6 +18,9 @@ look (down/up/away/camera), marks (list: sweat, vein, blush, tear, question, exc
             {"line": "w1", "card": 0} (0-based caption card), {"line": "w1", "at": "start"|"end", "offset": 0.2} or
             {"ending": true} (e.g. hide the board title so the end card can sit over it).
             Circles, lines and arrows draw on like a marker; text pops in.
+  chat      optional close-up of a phone message, for WhatsApp-life jokes (see draw_chat below):
+            {"box": [x0, y0, x1, y1], "name": "Husband", "picture": "sunflower", "text": "Good Morning", "time": "10:47 PM",
+            "label": "Forwarded many times", "show": {...}, "label_show": {...}, "hide": {...}}. Times as for board items.
 Mouths move with the real voice (audio/dialogue_timeline.wav), and both people blink and breathe.
 """
 from functools import lru_cache
@@ -360,6 +363,80 @@ def draw_board(im, t):
     im.alpha_composite(small, (x0-pad//SS, y0-pad//SS))
 
 
+# ---------------------------------------------------------------- phone message close-up (WhatsApp-life jokes)
+CHAT = PLAN.get('chat')
+
+
+def sunflower(d, cx, cy, r):
+    """A cheerful forwarded-greeting sunflower; r is the outer petal radius."""
+    d.line((cx, cy, cx-r*.1, cy+r*2.2), fill='#3f8f3a', width=round(r*.13))
+    for ring, (col, reach, off) in enumerate([('#e79a12', 1., 0.), ('#ffc928', .92, .5)]):
+        for i in range(16):
+            a = (i+off)*2*math.pi/16; ux, uy = math.cos(a), math.sin(a)
+            tip, mid, wd = r*reach, r*.68, r*.15
+            d.polygon([(cx+ux*r*.3, cy+uy*r*.3), (cx+ux*mid-uy*wd, cy+uy*mid+ux*wd), (cx+ux*tip, cy+uy*tip),
+                       (cx+ux*mid+uy*wd, cy+uy*mid-ux*wd)], fill=col)
+    d.ellipse((cx-r*.42, cy-r*.42, cx+r*.42, cy+r*.42), fill='#5b3417')
+    for i in range(60):   # seed spiral
+        a = i*2.39996; q = r*.37*math.sqrt(i/60)
+        x, y = cx+q*math.cos(a), cy+q*math.sin(a); e = r*.024
+        d.ellipse((x-e, y-e, x+e, y+e), fill='#8d5a2b')
+
+
+@lru_cache(maxsize=2)
+def chat_card(with_label):
+    from PIL import ImageDraw, ImageFilter
+    x0, y0, x1, y1 = CHAT['box']; w, h = (x1-x0)*SS, (y1-y0)*SS; pad = 30*SS
+    im = Image.new('RGBA', (w+2*pad, h+2*pad), (0, 0, 0, 0))
+    sh = Image.new('RGBA', im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((pad, pad+12*SS, pad+w, pad+h+12*SS), 34*SS, fill=(5, 5, 10, 170))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(12*SS)))
+    d = ImageDraw.Draw(im); X = lambda v: pad+v*SS
+    d.rounded_rectangle((pad, pad, pad+w, pad+h), 34*SS, fill='#17171d')                      # phone edge
+    d.rounded_rectangle((X(9), X(9), pad+w-9*SS, pad+h-9*SS), 27*SS, fill='#efe7dc')          # chat background
+    d.rounded_rectangle((X(9), X(9), pad+w-9*SS, X(84)), 27*SS, fill='#2f6f8f')
+    d.rectangle((X(9), X(50), pad+w-9*SS, X(84)), fill='#2f6f8f')
+    d.ellipse((X(28), X(21), X(78), X(71)), fill='#f2c35e')
+    d.text((X(53), X(46)), CHAT.get('name', 'Husband')[:1], font=font(28*SS), fill='#17171d', anchor='mm')
+    d.text((X(96), X(46)), CHAT.get('name', 'Husband'), font=font(29*SS), fill='white', anchor='lm')
+    bx0, by0, bx1, by1 = X(34), X(102), pad+w-34*SS, pad+h-24*SS                                # message bubble
+    d.rounded_rectangle((bx0, by0, bx1, by1), 20*SS, fill='white')
+    top = by0+60*SS                                                                        # room kept for the label
+    if with_label:
+        for k in (0, 13):   # double forward arrow
+            ax, ay = bx0+(22+k)*SS, by0+31*SS
+            d.line([(ax, ay-10*SS), (ax+11*SS, ay), (ax, ay+10*SS)], fill='#d62f4f', width=5*SS, joint='curve')
+        d.text((bx0+56*SS, by0+32*SS), CHAT['label'], font=font(34*SS), fill='#d62f4f', anchor='lm')
+    pw, ph = round(bx1-bx0-24*SS), round(by1-top-46*SS)                                      # picture
+    g = np.linspace(0, 1, ph)[:, None, None]
+    sky = (np.array([255, 176, 92])*(1-g)+np.array([255, 236, 170])*g).astype(np.uint8)
+    pic = Image.fromarray(np.broadcast_to(sky, (ph, pw, 3)).copy())
+    pd = ImageDraw.Draw(pic)
+    if CHAT.get('picture') == 'sunflower': sunflower(pd, pw*.22, ph*.46, ph*.37)
+    rows = CHAT['text'].split('\n'); size = 62*SS
+    while max(font(size).getlength(r) for r in rows) > pw*.54: size -= 1
+    for j, row in enumerate(rows):
+        pd.text((pw*.70, ph*.5+(j-(len(rows)-1)/2)*size*1.1), row, font=font(size), fill='#b3261e', anchor='mm',
+                stroke_width=4*SS, stroke_fill='white')
+    m = Image.new('L', pic.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, pw-1, ph-1), 14*SS, fill=255)
+    im.paste(pic, (round(bx0+12*SS), round(top)), m)
+    d.text((bx1-18*SS, by1-23*SS), CHAT.get('time', ''), font=font(23*SS), fill='#77777f', anchor='rm')
+    return im.resize((im.width//SS, im.height//SS), Image.Resampling.LANCZOS)
+
+
+def draw_chat(im, t):
+    if not CHAT: return
+    t0 = board_time(CHAT['show']); t1 = board_time(CHAT.get('hide'))
+    if t < t0 or (t1 is not None and t >= t1): return
+    tl = board_time(CHAT.get('label_show', CHAT['show'])); labelled = bool(CHAT.get('label')) and t >= tl
+    spr = chat_card(labelled)
+    k = mix(.7, 1, ease((t-t0)/.16))+.04*math.sin(min(1, (t-t0)/.3)*math.pi)
+    if labelled: k += .05*math.sin(min(1, (t-tl)/.3)*math.pi)   # a bump as the label lands
+    if abs(k-1) > .001: spr = spr.resize((round(spr.width*k), round(spr.height*k)), Image.Resampling.BICUBIC)
+    x0, y0, x1, y1 = CHAT['box']
+    im.alpha_composite(spr, (round((x0+x1-spr.width)/2), round((y0+y1-spr.height)/2)))
+
+
 # ---------------------------------------------------------------- frame
 def frame(t, width=1080, antialias=1):
     im = background(1080).copy()
@@ -369,6 +446,7 @@ def frame(t, width=1080, antialias=1):
         spr, pos = C.draw(w, person_state(w, t))
         im.alpha_composite(spr, (max(pos[0], 0), max(pos[1], 0)), (max(-pos[0], 0), max(-pos[1], 0)))
     im = camera(im, t)
+    draw_chat(im, t)
     sh = top_shade(1080); im.alpha_composite(sh, (0, 0))
     captions(im, t)
     if width != 1080:
