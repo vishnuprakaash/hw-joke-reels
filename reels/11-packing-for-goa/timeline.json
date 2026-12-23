@@ -65,7 +65,7 @@
       "id": "h1",
       "speaker": "husband",
       "start": 0.35,
-      "end": 2.93,
+      "end": 3.992,
       "cards": [
         {
           "at": 0.35,
@@ -78,7 +78,7 @@
           ]
         },
         {
-          "at": 1.436,
+          "at": 1.82,
           "lines": [
             [
               "Me: ",
@@ -117,11 +117,11 @@
     {
       "id": "h2",
       "speaker": "husband",
-      "start": 3.78,
-      "end": 5.32,
+      "start": 4.842,
+      "end": 7.828,
       "cards": [
         {
-          "at": 3.78,
+          "at": 4.842,
           "lines": [
             [
               "My wife:",
@@ -152,11 +152,11 @@
     {
       "id": "h3",
       "speaker": "husband",
-      "start": 6.17,
-      "end": 7.71,
+      "start": 8.678,
+      "end": 10.656,
       "cards": [
         {
-          "at": 6.17,
+          "at": 8.678,
           "lines": [
             [
               "Who needs",
@@ -196,11 +196,11 @@
     {
       "id": "h4",
       "speaker": "husband",
-      "start": 8.56,
-      "end": 11.4,
+      "start": 11.506,
+      "end": 15.023,
       "cards": [
         {
-          "at": 8.56,
+          "at": 11.506,
           "lines": [
             [
               "Did you pack my",
@@ -215,7 +215,7 @@
           ]
         },
         {
-          "at": 10.165,
+          "at": 13.494,
           "lines": [
             [
               "My ",
@@ -225,7 +225,7 @@
           ]
         },
         {
-          "at": 10.844,
+          "at": 14.335,
           "lines": [
             [
               "My ",
@@ -275,11 +275,11 @@
     {
       "id": "w1",
       "speaker": "wife",
-      "start": 13.7,
-      "end": 15.5,
+      "start": 17.323,
+      "end": 19.16,
       "cards": [
         {
-          "at": 13.7,
+          "at": 17.323,
           "lines": [
             [
               "The third suitcase",
@@ -289,7 +289,7 @@
           ]
         },
         {
-          "at": 14.9,
+          "at": 18.548,
           "lines": [
             [
               "",
@@ -338,7 +338,7 @@
     }
   ],
   "ending": {
-    "at": 15.95,
+    "at": 19.61,
     "lines": [
       [
         "In his backpack:",
@@ -401,6 +401,6 @@
       "kind": "plink"
     }
   ],
-  "duration_seconds": 18.95,
+  "duration_seconds": 22.61,
   "timing_source": "retimed from dialogue_raw.wav"
 }
