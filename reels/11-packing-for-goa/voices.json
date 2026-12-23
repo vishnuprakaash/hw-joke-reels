@@ -1,0 +1,37 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "lines": [
+    {
+      "speaker": "husband",
+      "style": "Say smug and boastful, very pleased with himself, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Two days in Goa. Me, one small backpack."
+    },
+    {
+      "speaker": "husband",
+      "style": "Say amused and mocking, in disbelief, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "My wife, three suitcases!"
+    },
+    {
+      "speaker": "husband",
+      "style": "Say teasing, laughing at her, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Who needs three suitcases?"
+    },
+    {
+      "speaker": "husband",
+      "style": "Say suddenly worried and sheepish, panic rising with each item, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Did you pack my toothbrush? My charger? My pants?"
+    },
+    {
+      "speaker": "wife",
+      "style": "Say flat, calm and completely deadpan, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "The third suitcase is yours."
+    }
+  ]
+}

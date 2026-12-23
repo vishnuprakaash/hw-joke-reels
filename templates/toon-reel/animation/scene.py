@@ -21,6 +21,10 @@ look (down/up/away/camera), marks (list: sweat, vein, blush, tear, question, exc
   chat      optional close-up of a phone message, for WhatsApp-life jokes (see draw_chat below):
             {"box": [x0, y0, x1, y1], "name": "Husband", "picture": "sunflower", "text": "Good Morning", "time": "10:47 PM",
             "label": "Forwarded many times", "show": {...}, "label_show": {...}, "hide": {...}}. Times as for board items.
+  luggage   optional bags on the floor, for travel jokes (see draw_luggage below): a list of
+            {"kind": "suitcase" | "backpack", "x": centre, "y": bottom, "w": .., "h": .., "color": "#2f7f86",
+            "label": "HIS", "label_show": {...}} in 1080x1920 pixels; label_show takes times as for board items.
+            The label is a paper tag that pops onto the bag. Drawn in list order, in front of the people.
 Mouths move with the real voice (audio/dialogue_timeline.wav), and both people blink and breathe.
 """
 from functools import lru_cache
@@ -437,6 +441,62 @@ def draw_chat(im, t):
     im.alpha_composite(spr, (round((x0+x1-spr.width)/2), round((y0+y1-spr.height)/2)))
 
 
+# ---------------------------------------------------------------- bags on the floor (travel jokes)
+LUGGAGE = PLAN.get('luggage', [])
+INK = '#17171d'
+
+
+@lru_cache(maxsize=16)
+def bag_sprite(index):
+    from PIL import ImageDraw, ImageFilter
+    b = LUGGAGE[index]; w, h = b['w']*SS, b['h']*SS; pad = 60*SS; o = 7*SS
+    im = Image.new('RGBA', (w+2*pad, h+2*pad), (0, 0, 0, 0))
+    sh = Image.new('RGBA', im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).ellipse((pad-8*SS, pad+h-14*SS, pad+w+8*SS, pad+h+16*SS), fill=(5, 5, 10, 130))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(7*SS)))
+    d = ImageDraw.Draw(im); x0, y0, x1, y1 = pad, pad, pad+w, pad+h; cx = (x0+x1)/2
+    rgb = tuple(int(b['color'][i:i+2], 16) for i in (1, 3, 5))
+    dark = tuple(round(v*.72) for v in rgb); light = tuple(round(v+(255-v)*.28) for v in rgb)
+    if b['kind'] == 'backpack':
+        d.arc((cx-w*.16, y0-28*SS, cx+w*.16, y0+28*SS), 180, 360, fill=INK, width=o)             # top loop
+        d.rounded_rectangle((x0, y0, x1, y1), round(w*.34), fill=rgb, outline=INK, width=o)
+        d.arc((x0+w*.14, y0+h*.14, x1-w*.14, y0+h*.62), 195, 345, fill=dark, width=5*SS)         # zip
+        d.rounded_rectangle((x0+w*.17, y0+h*.52, x1-w*.17, y1-h*.1), 16*SS, fill=dark, outline=INK, width=5*SS)
+        d.line((x0+w*.27, y0+h*.64, x1-w*.27, y0+h*.64), fill=light, width=4*SS)
+    else:   # a suitcase lying flat, handle to the viewer
+        d.rounded_rectangle((x0, y0, x1, y1), 24*SS, fill=rgb, outline=INK, width=o)
+        d.line((x0+24*SS, y0+16*SS, x1-24*SS, y0+16*SS), fill=light, width=5*SS)
+        d.line((x0+o, y0+h*.5, x1-o, y0+h*.5), fill=dark, width=5*SS)
+        for fx in (.14, .86):                                                                  # straps
+            d.rectangle((x0+w*fx-11*SS, y0+o, x0+w*fx+11*SS, y1-o), fill=dark)
+        d.rounded_rectangle((cx-w*.15, y0+h*.36, cx+w*.15, y0+h*.68), 14*SS, outline=INK, width=o)
+    return im.resize((im.width//SS, im.height//SS), Image.Resampling.LANCZOS)
+
+
+@lru_cache(maxsize=16)
+def bag_tag(index):
+    from PIL import ImageDraw
+    text = LUGGAGE[index]['label']; f = font(50*SS); w = round(f.getlength(text))+56*SS; h = 78*SS
+    im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((0, 0, w-1, h-1), 14*SS, fill='#fff4d6', outline=INK, width=6*SS)
+    d.text((w/2, h/2), text, font=f, fill='#d62f4f', anchor='mm')
+    im = im.rotate(5, Image.Resampling.BICUBIC, expand=True)
+    return im.resize((im.width//SS, im.height//SS), Image.Resampling.LANCZOS)
+
+
+def draw_luggage(im, t):
+    for i, b in enumerate(LUGGAGE):
+        spr = bag_sprite(i)
+        im.alpha_composite(spr, (round(b['x']-spr.width/2), round(b['y']-b['h']-60)))
+    for i, b in enumerate(LUGGAGE):   # tags last, so no bag covers them
+        if not b.get('label'): continue
+        t0 = board_time(b['label_show']) if b.get('label_show') else -1.
+        if t < t0: continue
+        tag = bag_tag(i); k = mix(.5, 1, ease((t-t0)/.14))+.18*math.sin(min(1, (t-t0)/.3)*math.pi)
+        if abs(k-1) > .001: tag = tag.resize((round(tag.width*k), round(tag.height*k)), Image.Resampling.BICUBIC)
+        im.alpha_composite(tag, (round(b['x']-tag.width/2), round(b['y']-b['h']/2-tag.height/2)))
+
+
 # ---------------------------------------------------------------- frame
 def frame(t, width=1080, antialias=1):
     im = background(1080).copy()
@@ -445,6 +505,7 @@ def frame(t, width=1080, antialias=1):
     for w in people:
         spr, pos = C.draw(w, person_state(w, t))
         im.alpha_composite(spr, (max(pos[0], 0), max(pos[1], 0)), (max(-pos[0], 0), max(-pos[1], 0)))
+    draw_luggage(im, t)
     im = camera(im, t)
     draw_chat(im, t)
     sh = top_shade(1080); im.alpha_composite(sh, (0, 0))

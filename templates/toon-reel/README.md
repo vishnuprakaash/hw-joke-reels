@@ -35,6 +35,10 @@ New reel: `cp -r templates/toon-reel reels/NN-short-name`, then write only these
   and the heads, with a `label` (e.g. "Forwarded many times") that can land later on the punchline. See the docstring in
   `animation/scene.py` and `reels/10-good-morning/timeline.json`.
 
+- `luggage` (optional, from reel 11): suitcases and a backpack on the floor for travel jokes, each with an optional paper
+  tag (e.g. "HIS") that pops on at the punchline. See the docstring in `animation/scene.py` and
+  `reels/11-packing-for-goa/timeline.json`.
+
 ## Local check (no Gemini quota spent)
 `python3 fake_voices.py && python3 retime.py dialogue_raw.wav && python3 animation/render.py --contact 0.5,3,6,9,12,15,18 --output /tmp/contact.jpg`
 Look at the contact sheet, then delete `dialogue_raw.wav`, `dialogue_raw.lines.json` and `audio/` before committing.
