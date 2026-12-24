@@ -10,7 +10,7 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 |---|---|---|---|---|---|---|---|---|---|---|
 | 67 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Married-life truths | "Fifteen years, not one romantic word." "Close your eyes... Today I paid the last EMI of our home loan." She, in tears: "Say it again." | done |
 | 68 | pass | 22 | 4 | 4 | 5 | 5 | 4 | Home fights | "Kamala is on leave for 4 days." Silence. He: "I'll go to my mother's for a few days." She, already packing: "I'm coming with you." | done |
-| 117 | pass | 22 | 4 | 4 | 5 | 4 | 5 | Tech gap | After a fight. He: "What is the new Wi-Fi password?" She: "What you should have said last night." He types: "I am sorry?" She: "Capital S." | new |
+| 117 | pass | 22 | 4 | 4 | 5 | 4 | 5 | Tech gap | After a fight. "Did you change the Wi-Fi password?" "Yes. It's what you should have said last night." "Good night?" "Wrong password." "I am sorry?" "Capital S." (wrong guess added 2026-12-24) | done |
 | 118 | pass | 21 | 4 | 5 | 4 | 4 | 4 | Sleep/bedroom | "I don't snore. Prove it!" She holds up her phone: "Two lakh views." | new |
 | 119 | fail: guessable (he once called it a waste) | 17 | 2 | 4 | 3 | 4 | 4 | Money/EMI | Gold hits a record. He: "Best investment I ever made!" She: "You mean the gold you called a waste?" | new |
 | 120 | fail: guessable (same reply at home) | 16 | 2 | 4 | 3 | 4 | 3 | Work from home | "What do you say when your boss shouts?" "Same as at home. 'Noted.'" | new |
