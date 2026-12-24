@@ -11,14 +11,14 @@ Idea #81 (22/25). Joint top `new` score; the chart format Vishnu asked for, last
 - One-step: his only slice is gone, and the board shows it. PASS.
 - Victim: the husband; the end card gives his new share. PASS.
 - Not a stock joke: "salary vs her shopping" is stock, so her shopping is just one slice; the joke is the chai. PASS.
-- Simple at one listen (test added 2026-12-24, after this reel was made): FAIL, narrowly. The punch depends on "groceries", heard two lines earlier in a list.
+- Simple at one listen: PASS since the 2026-12-24 rewrite. One situation, 22 words, longest line 8 words, and the punch answers the line just before it.
 - Comedy score: Su 4, P 5, F 4, R 5, S 4 = 22/25.
 
 ## Script audit
-The punch ends on "groceries", which she read out in line 2, so nobody has to work it out. PASS.
+She no longer reads out the list; the chart shows it, and the listener only needs "my chai" and "chai is in groceries". PASS.
 
 1. HUSBAND (presenting): This is where my salary goes.
-2. WIFE (reading): EMI, groceries, my shopping... What's that tiny slice?
+2. WIFE (curious): What's that tiny slice?
 3. HUSBAND (treasuring it): That one is all mine! My evening chai.
    (beat: clock ticks; she studies the board)
 4. WIFE (accountant): Chai is in groceries.

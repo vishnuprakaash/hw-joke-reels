@@ -12,9 +12,9 @@
   },
   "opening": {
     "husband": {
-      "face": "happy",
-      "pose": "hips",
-      "look": "camera"
+      "face": "nervous",
+      "pose": "idle",
+      "look": null
     },
     "wife": {
       "face": "sad",
@@ -30,34 +30,24 @@
       "id": "h1",
       "speaker": "husband",
       "start": 0.35,
-      "end": 5.805,
+      "end": 3.05,
       "cards": [
         {
           "at": 0.35,
           "lines": [
             [
-              "ME:",
-              " fever",
-              ""
-            ],
-            [
-              "My wife cooks.",
-              "",
+              "You have a ",
+              "fever?",
               ""
             ]
           ]
         },
         {
-          "at": 3.44,
+          "at": 1.83,
           "lines": [
             [
-              "MY WIFE:",
-              " fever",
-              ""
-            ],
-            [
-              "",
-              "I cook!",
+              "Today, ",
+              "I'll cook!",
               ""
             ]
           ]
@@ -65,9 +55,9 @@
       ],
       "acting": {
         "husband": {
-          "face": "happy",
+          "face": "nervous",
           "pose": "explain",
-          "look": "camera"
+          "look": null
         },
         "wife": {
           "face": "sad",
@@ -85,6 +75,10 @@
             "face": "smug",
             "pose": "raise",
             "prop": "ladle"
+          },
+          "wife": {
+            "face": "nervous",
+            "look": null
           }
         }
       ]
@@ -92,11 +86,11 @@
     {
       "id": "w1",
       "speaker": "wife",
-      "start": 6.655,
-      "end": 8.646,
+      "start": 3.9,
+      "end": 5.891,
       "cards": [
         {
-          "at": 6.655,
+          "at": 3.9,
           "lines": [
             [
               "Why is the khichdi",
@@ -138,11 +132,11 @@
     {
       "id": "h2",
       "speaker": "husband",
-      "start": 9.496,
-      "end": 13.409,
+      "start": 6.741,
+      "end": 10.654,
       "cards": [
         {
-          "at": 9.536,
+          "at": 6.781,
           "lines": [
             [
               "",
@@ -152,7 +146,7 @@
           ]
         },
         {
-          "at": 11.0,
+          "at": 8.24,
           "lines": [
             [
               "Tomorrow, I'm making",
@@ -210,11 +204,11 @@
     {
       "id": "w2",
       "speaker": "wife",
-      "start": 15.709,
-      "end": 16.728,
+      "start": 12.954,
+      "end": 13.973,
       "cards": [
         {
-          "at": 15.709,
+          "at": 12.954,
           "lines": [
             [
               "I'm ",
@@ -260,7 +254,7 @@
     }
   ],
   "ending": {
-    "at": 17.178,
+    "at": 14.423,
     "lines": [
       [
         "Fever: ",
@@ -320,6 +314,6 @@
       "kind": "pop"
     }
   ],
-  "duration_seconds": 20.18,
+  "duration_seconds": 17.42,
   "timing_source": "retimed from dialogue_raw.wav"
 }

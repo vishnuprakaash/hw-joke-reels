@@ -1,27 +1,23 @@
-# Reel 13: "Wi-Fi password" (Tech gap)
+# Reel 13: "Wi-Fi password" (Tech gap), simpler version
 
-Style: toon look (templates/toon-reel), living room at night, both standing. Vertical 9:16, about 19 seconds.
-Idea #117 (joint top `new` score with #86, #20, #61, #81, #98). Picked over #56 (needs a time skip) and #47 (needs relatives, side characters are paused).
+Style: toon look (templates/toon-reel), living room at night, both standing. Vertical 9:16, about 14 seconds.
+Idea #117. Rewritten on 2026-12-24 for Vishnu's rule "Listener should understand without much complexity": the first version
+(6 lines, ending on "Capital S.") made the listener guess a fight, solve a riddle and know a password rule.
 
 ## Comedy gate (SCORING.md)
-- Punchline: "Capital S."
-- Guess test, endings a viewer expects once he says "I am sorry?":
-  1. She melts and forgives him; 2. "Too late" / "Say it properly"; 3. "Correct" and the Wi-Fi connects.
-  Instead she treats his apology as a typing mistake. None of the three. PASS.
-- One-step: he said the password, she corrects the spelling. Everyone has typed a password. PASS.
-- Victim: the husband; even his apology has a typo. The end card only adds that she isn't connected yet. PASS.
-- Not a stock joke: apology-as-password with a case-sensitive correction isn't a known forward. PASS.
-- Simple at one listen (test added 2026-12-24, after this reel was made): FAIL. The listener has to guess that there was a fight, solve "what you should have said", and know that passwords care about capital letters.
-- Comedy score: Su 4, P 4, F 5, R 4, S 5 = 22/25.
+- Punchline: "Louder."
+- Guess test, endings a viewer expects after he says "I am sorry?":
+  1. "Correct", and the Wi-Fi connects; 2. "Okay, I forgive you"; 3. "Sorry for what?"
+  Instead she wants it again, with volume. None of the three. PASS.
+- One-step: he was tricked into apologising and she is enjoying it. PASS.
+- Victim: the husband. PASS.
+- Not a stock joke: PASS.
+- Simple at one listen: PASS. One situation, 15 words, longest line 6 words, and the punch answers the line just before it.
+- Comedy score: Su 4, P 5, F 4, R 4, S 5 = 22/25.
 
-## Script audit
-Added one wrong guess ("Good night?"), so the apology is attempt two and she is already in password mode. The punch is the whole last line.
-
-1. HUSBAND (tapping his phone): Did you change the Wi-Fi password?
-2. WIFE (cool): Yes. It's what you should have said last night.
-3. HUSBAND (clueless, hopeful): Good night?
-4. WIFE (flat): Wrong password.
-5. HUSBAND (small, giving in): I am sorry?
-   (beat: clock ticks; she almost softens)
-6. WIFE (flat, to camera): Capital S.
+1. HUSBAND (casual, phone in hand): What's the new Wi-Fi password?
+2. WIFE (cool): The password is: I am sorry.
+3. HUSBAND (confused, reading it back): I am sorry?
+   (beat: clock ticks; she enjoys it)
+4. WIFE (flat): Louder.
 End card: "Wi-Fi: connected / Wife: connecting..."

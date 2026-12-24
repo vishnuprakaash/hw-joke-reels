@@ -13,4 +13,3 @@ By hand (python3 with pillow numpy scipy edge-tts faster-whisper sherpa-onnx, pl
 
 Voices already made: `dialogue_raw.wav` (Gemini 2.5 Flash TTS, Kore and Puck, several lines per request to save the daily quota).
 To re-render without spending quota, skip step 1, or run the workflow with voices=uploaded.
-After step 3, set the second caption card of line h1 back to 3.44 s (retime.py puts it at "I cook!", after the wrong pause).
