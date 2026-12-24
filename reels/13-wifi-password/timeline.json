@@ -28,7 +28,7 @@
       "id": "h1",
       "speaker": "husband",
       "start": 0.35,
-      "end": 2.181,
+      "end": 2.55,
       "cards": [
         {
           "at": 0.35,
@@ -72,11 +72,11 @@
     {
       "id": "w1",
       "speaker": "wife",
-      "start": 3.031,
-      "end": 6.051,
+      "start": 3.4,
+      "end": 6.421,
       "cards": [
         {
-          "at": 3.071,
+          "at": 3.44,
           "lines": [
             [
               "",
@@ -86,7 +86,7 @@
           ]
         },
         {
-          "at": 4.18,
+          "at": 4.55,
           "lines": [
             [
               "It's what you",
@@ -144,11 +144,11 @@
     {
       "id": "h2",
       "speaker": "husband",
-      "start": 6.901,
-      "end": 7.909,
+      "start": 7.271,
+      "end": 8.241,
       "cards": [
         {
-          "at": 6.901,
+          "at": 7.271,
           "lines": [
             [
               "",
@@ -183,11 +183,11 @@
     {
       "id": "w2",
       "speaker": "wife",
-      "start": 8.759,
-      "end": 10.072,
+      "start": 9.091,
+      "end": 10.404,
       "cards": [
         {
-          "at": 8.759,
+          "at": 9.091,
           "lines": [
             [
               "",
@@ -221,11 +221,11 @@
     {
       "id": "h3",
       "speaker": "husband",
-      "start": 10.922,
-      "end": 12.055,
+      "start": 11.254,
+      "end": 12.234,
       "cards": [
         {
-          "at": 10.922,
+          "at": 11.254,
           "lines": [
             [
               "I am ",
@@ -279,11 +279,11 @@
     {
       "id": "w3",
       "speaker": "wife",
-      "start": 14.355,
-      "end": 15.651,
+      "start": 14.534,
+      "end": 15.829,
       "cards": [
         {
-          "at": 14.355,
+          "at": 14.534,
           "lines": [
             [
               "",
@@ -326,7 +326,7 @@
     }
   ],
   "ending": {
-    "at": 16.101,
+    "at": 16.279,
     "lines": [
       [
         "Wi-Fi: ",
@@ -390,6 +390,6 @@
       "kind": "pop"
     }
   ],
-  "duration_seconds": 19.1,
+  "duration_seconds": 19.28,
   "timing_source": "retimed from dialogue_raw.wav"
 }

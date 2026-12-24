@@ -10,7 +10,7 @@
   "lines": [
     {
       "speaker": "husband",
-      "style": "Say puzzled and a little annoyed, at a brisk natural pace, no long pauses, Indian English accent",
+      "style": "Say puzzled and a little annoyed, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
       "text": "Did you change the Wi-Fi password?"
     },
     {
@@ -20,7 +20,7 @@
     },
     {
       "speaker": "husband",
-      "style": "Say clueless but hopeful, as a guess, at a brisk natural pace, no long pauses, Indian English accent",
+      "style": "Say clueless but hopeful, as a guess, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
       "text": "Good night?"
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "speaker": "husband",
-      "style": "Say small and nervous, giving in, as a question, at a brisk natural pace, no long pauses, Indian English accent",
+      "style": "Say small and nervous, giving in, as a question, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
       "text": "I am sorry?"
     },
     {

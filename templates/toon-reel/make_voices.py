@@ -132,6 +132,7 @@ def make(a):
                                  capture_output=True, text=True, check=True).stdout)
         spans.append([round(t, 4), round(t+d, 4)]); t += d+1.2
     (ROOT/'dialogue_raw.lines.json').write_text(json.dumps(spans)+'\n')
+    (ROOT/'audio'/'engine.txt').write_text(a.engine+'\n')  # check_speakers.py needs to know
     print('dialogue_raw.wav ready via', model)
 
 

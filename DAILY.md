@@ -49,4 +49,8 @@
 11. Voice audit (Vishnu, 2026-12-16): the workflow transcribes every voiced line with Whisper (`check_transcript.py`)
     and FAILS before rendering if a line isn't spoken as written (wrong word, letters spelled out). A failed run posts
     nothing to Telegram. Read the failing line in the log, reword it (see the Sounds rule in step 4), push and re-run once.
-    `check_audio.py` and `check_transcript.py` come with the template; keep them.
+    `check_audio.py`, `check_transcript.py` and `check_speakers.py` come with the template; keep them.
+    **Right voice for every line (Vishnu, 2026-12-24):** `check_speakers.py` fails the build if a line does not sound like its
+    speaker (reel 13 went out with two husband lines in a woman-like voice). Run it on every reel, also when rendering in a
+    Claude session, before `retime.py`. Never post a reel that fails it: re-record the line. Husband acting notes should say
+    "in a low, relaxed male voice, never high or squeaky"; notes like "puzzled", "nervous" or "small" push Gemini's male voice up.
