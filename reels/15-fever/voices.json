@@ -1,0 +1,32 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "lines": [
+    {
+      "speaker": "husband",
+      "style": "Say proud, like presenting himself as a great husband, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "When I have a fever, my wife cooks. When she has a fever, I cook!"
+    },
+    {
+      "speaker": "wife",
+      "style": "Say weak and tired, confused while chewing, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Why is the khichdi crunchy?"
+    },
+    {
+      "speaker": "husband",
+      "style": "Say very proud and cheerful, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Secret recipe! Tomorrow, I'm making biryani!"
+    },
+    {
+      "speaker": "wife",
+      "style": "Say suddenly bright, healthy and very firm, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "I'm cured."
+    }
+  ]
+}
