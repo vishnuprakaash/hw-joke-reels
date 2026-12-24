@@ -1,0 +1,325 @@
+{
+  "title": "Fever",
+  "fps": 30,
+  "room": "kitchen",
+  "cast": {
+    "husband": {
+      "spot": "left"
+    },
+    "wife": {
+      "spot": "right"
+    }
+  },
+  "opening": {
+    "husband": {
+      "face": "happy",
+      "pose": "hips",
+      "look": "camera"
+    },
+    "wife": {
+      "face": "sad",
+      "pose": "idle",
+      "look": "down",
+      "marks": [
+        "sweat"
+      ]
+    }
+  },
+  "lines": [
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 0.35,
+      "end": 5.805,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "ME:",
+              " fever",
+              ""
+            ],
+            [
+              "My wife cooks.",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 3.44,
+          "lines": [
+            [
+              "MY WIFE:",
+              " fever",
+              ""
+            ],
+            [
+              "",
+              "I cook!",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "happy",
+          "pose": "explain",
+          "look": "camera"
+        },
+        "wife": {
+          "face": "sad",
+          "pose": "idle",
+          "look": "down",
+          "marks": [
+            "sweat"
+          ]
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "smug",
+            "pose": "raise",
+            "prop": "ladle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 6.655,
+      "end": 8.646,
+      "cards": [
+        {
+          "at": 6.655,
+          "lines": [
+            [
+              "Why is the khichdi",
+              "",
+              ""
+            ],
+            [
+              "",
+              "crunchy?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "nervous",
+          "pose": "raise",
+          "prop": "spoon",
+          "look": "down",
+          "marks": []
+        },
+        "husband": {
+          "face": "excited",
+          "pose": "hips",
+          "look": null
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.05,
+          "wife": {
+            "face": "annoyed",
+            "look": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 9.496,
+      "end": 13.409,
+      "cards": [
+        {
+          "at": 9.536,
+          "lines": [
+            [
+              "",
+              "Secret recipe!",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 11.0,
+          "lines": [
+            [
+              "Tomorrow, I'm making",
+              "",
+              ""
+            ],
+            [
+              "",
+              "biryani!",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "smug",
+          "pose": "raise",
+          "prop": "ladle"
+        },
+        "wife": {
+          "face": "annoyed",
+          "pose": "idle"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "excited",
+            "marks": [
+              "sparkle"
+            ]
+          },
+          "wife": {
+            "face": "shocked"
+          }
+        },
+        {
+          "at_end": 0.5,
+          "wife": {
+            "face": "nervous",
+            "look": "camera"
+          }
+        },
+        {
+          "at_end": 1.4,
+          "wife": {
+            "face": "deadpan",
+            "prop": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "speaker": "wife",
+      "start": 15.709,
+      "end": 16.728,
+      "cards": [
+        {
+          "at": 15.709,
+          "lines": [
+            [
+              "I'm ",
+              "cured.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "sweet",
+          "pose": "hips",
+          "look": null,
+          "prop": null,
+          "marks": [
+            "sparkle"
+          ]
+        },
+        "husband": {
+          "face": "happy"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.15,
+          "husband": {
+            "face": "shocked",
+            "pose": "oops",
+            "prop": null,
+            "marks": [
+              "question"
+            ]
+          },
+          "wife": {
+            "face": "deadpan",
+            "pose": "crossed",
+            "look": "camera",
+            "marks": []
+          }
+        }
+      ]
+    }
+  ],
+  "ending": {
+    "at": 17.178,
+    "lines": [
+      [
+        "Fever: ",
+        "gone",
+        ""
+      ],
+      [
+        "Khichdi: ",
+        "still crunchy",
+        ""
+      ]
+    ],
+    "acting": {
+      "wife": {
+        "face": "smug",
+        "pose": "offer",
+        "prop": "ladle",
+        "look": null
+      },
+      "husband": {
+        "face": "sad",
+        "pose": "idle",
+        "look": "down",
+        "marks": []
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "h1",
+      "card": 1,
+      "kind": "pop"
+    },
+    {
+      "line": "w1",
+      "at": "start",
+      "kind": "clink"
+    },
+    {
+      "line": "h2",
+      "card": 1,
+      "kind": "rise"
+    },
+    {
+      "line": "w2",
+      "at": "start",
+      "kind": "plink"
+    },
+    {
+      "line": "w2",
+      "at": "end",
+      "offset": 0.1,
+      "kind": "sting"
+    },
+    {
+      "ending": true,
+      "kind": "pop"
+    }
+  ],
+  "duration_seconds": 20.18,
+  "timing_source": "retimed from dialogue_raw.wav"
+}

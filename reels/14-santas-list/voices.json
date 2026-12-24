@@ -1,0 +1,32 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "lines": [
+    {
+      "speaker": "husband",
+      "style": "Say cheerful, sharing a fun fact, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "You know, Santa keeps a list of everyone's mistakes!"
+    },
+    {
+      "speaker": "wife",
+      "style": "Say curious and impressed, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Really? Every mistake?"
+    },
+    {
+      "speaker": "husband",
+      "style": "Say excited and amazed, showing off, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Every single one! For the whole year!"
+    },
+    {
+      "speaker": "wife",
+      "style": "Say flat and unimpressed, almost feeling sorry for him, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Only one year?"
+    }
+  ]
+}

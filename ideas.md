@@ -8,9 +8,15 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 
 | # | Gate | Score | Su | P | F | R | S | Angle | Idea | Status |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 122 | pass | 22 | 4 | 5 | 4 | 4 | 5 | Festival/season | "Santa keeps a list of everyone's mistakes!" "Every mistake?" "For the whole year!" She, unimpressed: "Only one year?" | done |
+| 123 | pass | 22 | 4 | 4 | 4 | 5 | 5 | Home fights | "You can never find anything in this house!" "I found you." "Your mother found me." | new |
+| 124 | pass | 21 | 4 | 4 | 5 | 4 | 4 | New Year | Jan 1. "My resolution is no online shopping." Doorbell. "What's that?" "Last year's order." | new |
+| 125 | fail: well-known forward (dream of a necklace) | 15 | 2 | 4 | 1 | 4 | 4 | Married-life truths | "I dreamt you bought me a gold necklace." "Go back to sleep and wear it." | new |
+| 126 | fail: observation, no punch | 16 | 2 | 3 | 3 | 5 | 3 | Me vs my wife | Alarms. Me: one, at 6:00. My wife: six alarms. I wake up for all of them. | new |
+| 127 | fail: stock ("anywhere" / "not there") | 16 | 2 | 4 | 1 | 5 | 4 | Chart / types-of | Flowchart "Where should we eat?": every arrow from "Anywhere" ends at "Not there". | new |
 | 67 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Married-life truths | "Fifteen years, not one romantic word." "Close your eyes... Today I paid the last EMI of our home loan." She, in tears: "Say it again." | done |
 | 68 | pass | 22 | 4 | 4 | 5 | 5 | 4 | Home fights | "Kamala is on leave for 4 days." Silence. He: "I'll go to my mother's for a few days." She, already packing: "I'm coming with you." | done |
-| 117 | pass | 22 | 4 | 4 | 5 | 4 | 5 | Tech gap | After a fight. He: "What is the new Wi-Fi password?" She: "What you should have said last night." He types: "I am sorry?" She: "Capital S." | new |
+| 117 | pass | 22 | 4 | 4 | 5 | 4 | 5 | Tech gap | After a fight. "Did you change the Wi-Fi password?" "Yes. It's what you should have said last night." "Good night?" "Wrong password." "I am sorry?" "Capital S." (wrong guess added 2026-12-24) | done |
 | 118 | pass | 21 | 4 | 5 | 4 | 4 | 4 | Sleep/bedroom | "I don't snore. Prove it!" She holds up her phone: "Two lakh views." | new |
 | 119 | fail: guessable (he once called it a waste) | 17 | 2 | 4 | 3 | 4 | 4 | Money/EMI | Gold hits a record. He: "Best investment I ever made!" She: "You mean the gold you called a waste?" | new |
 | 120 | fail: guessable (same reply at home) | 16 | 2 | 4 | 3 | 4 | 3 | Work from home | "What do you say when your boss shouts?" "Same as at home. 'Noted.'" | new |
@@ -19,7 +25,7 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 110 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Health/fitness | He, proud: "Ten thousand steps today!" She: "You didn't even leave the house." He: "You wanted water. Then your charger. Then the OTHER charger." She, sweetly: "You're welcome." (sharpened 2026-12-24: she gets the last word) | done |
 | 108 | pass | 20 | 4 | 4 | 5 | 3 | 4 | Old age (same fights at 70) | At 70. "You never listen!" "Hearing aid. Battery is dead." "You don't wear a hearing aid." | new |
 | 111 | pass | 21 | 4 | 4 | 4 | 5 | 4 | Tech gap | He, proud: "I got us a smart home. Now everything listens to me." "Lights off." Nothing. She, softly: "Lights off." Dark. "Even the house." | new |
-| 112 | pass | 20 | 4 | 4 | 4 | 4 | 4 | Me vs my wife | Sick day. She has a fever: "Don't worry, I'll cook today." He cooks. She tastes it, stands up: "I'm cured." | new |
+| 112 | pass | 21 | 4 | 5 | 4 | 4 | 4 | Me vs my wife | "When I have a fever, my wife cooks. When she has a fever, I cook!" "Why is the khichdi crunchy?" "Secret recipe! Tomorrow, I'm making biryani!" She: "I'm cured." (sharpened 2026-12-24: the biryani threat) | done |
 | 113 | fail: guessable (she already knows) | 17 | 2 | 4 | 3 | 4 | 4 | Money/EMI | "I hid 5,000 from you for a surprise." "I know. I spent it in October." | new |
 | 114 | fail: two steps (needs the tatkal rush) | 16 | 3 | 3 | 4 | 3 | 3 | Travel | Tatkal booking, 9:59:58. He is ready, fingers on keys. She: "Enter the OTP." It's on the phone she is talking on. | new |
 | 115 | fail: stock (secret Santa gift for himself) | 15 | 2 | 4 | 2 | 3 | 4 | Christmas | He gives her a big gift box. It's an air fryer: "For us." | new |
@@ -37,7 +43,7 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 86 | pass | 22 | 4 | 5 | 4 | 5 | 5 | Me vs my wife | Split screen, "Shopping for 1 item". Me: walks in, buys it, leaves, 4 minutes. Her: 6 shops, buys 5 things, none of them the item. Him: "Did you get it?" Her: "It was not in my budget." | new |
 | 87 | pass | 21 | 4 | 4 | 4 | 5 | 4 | Me vs my wife | Split screen, "Phone at 1% battery". Me: calm, puts it on charge. Her: full panic, 4 chargers, one finally works: "Why didn't you tell me it was at 1%?" | new |
 | 80 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Chart / types-of | Wife at a whiteboard, "Types of husbands": circles "Listens" and "Remembers". He: "And the middle one is me, right?" She: "The middle is only when his mother says it." (rewritten 2026-12-21: the empty-overlap punch was guessable) | done |
-| 81 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Chart / types-of | Husband's pie chart, "Where my salary goes": EMI, groceries, her shopping, and a tiny slice "Me". He points: "This slice is my chai." She: "Chai is in groceries." | new |
+| 81 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Chart / types-of | Husband's pie chart, "Where my salary goes": EMI, groceries, her shopping, and a tiny slice. "That one is all mine! My evening chai." She: "Chai is in groceries." The slice vanishes. | done |
 | 82 | pass | 21 | 4 | 4 | 4 | 5 | 4 | Chart / types-of | Wife, flowchart "Is he listening?": Eyes on phone? yes -> Says "hmm"? yes -> Says "hmm"? Every arrow loops back to "Repeat from the top." | new |
 | 74 | pass | 21 | 4 | 5 | 3 | 5 | 4 | Winter / bedroom | December, 2 AM. She, softly: "Are you cold?" He, touched: "A little." She takes his blanket: "Me too." | new |
 | 59 | pass | 23 | 4 | 4 | 5 | 5 | 5 | Year-end | Her "2026 Wrapped" for him: top word "Hmm", minutes listening to wife: 4. His for her: "I'm not angry", said 1,248 times. | done |

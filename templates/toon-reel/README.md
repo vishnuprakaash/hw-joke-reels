@@ -43,6 +43,10 @@ New reel: `cp -r templates/toon-reel reels/NN-short-name`, then write only these
 `python3 fake_voices.py && python3 retime.py dialogue_raw.wav && python3 animation/render.py --contact 0.5,3,6,9,12,15,18 --output /tmp/contact.jpg`
 Look at the contact sheet, then delete `dialogue_raw.wav`, `dialogue_raw.lines.json` and `audio/` before committing.
 
+## Before rendering real voices
+`python3 check_audio.py && python3 check_transcript.py && python3 check_speakers.py`. The last one (needs `pip install sherpa-onnx`)
+compares every line with the approved husband and wife voices in `speaker_refs.json` and fails on a wrong or swapped voice.
+
 ## A new room
 Only when a joke needs a place we don't have (e.g. a car, a balcony, a restaurant). In a cloud session:
 `python3 -m venv /tmp/bv && /tmp/bv/bin/pip install bpy` (Blender as a Python module, free, Python 3.13), add a

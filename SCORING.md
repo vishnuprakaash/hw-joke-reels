@@ -19,6 +19,14 @@ Write these down for the idea (in the done-log row's "Gate" notes for the one yo
 5. **Not a stock joke:** if it is a well-known forward or meme ("saved as Bank", "you never listen" / "what?",
    "I'm fine"), it FAILS unless it has a fresh twist on top.
 
+6. **Simple at one listen** (Vishnu, 2026-12-24: "Listener should understand without much complexity"): a first-time
+   listener, hearing it once and not reading captions, gets both the setup and the punchline. It FAILS if any of these is not true:
+   - One situation, said plainly in the first line. No layered setup, no riddle to solve, no back story to guess.
+   - At most 10 words per spoken line and about 35 words in the whole reel; 4 lines is ideal, 20 seconds is the limit.
+   - Everyday words only: no jargon, and no technical rule the listener must know for the punchline to work.
+   - The punchline needs only the line just before it, not a word remembered from earlier.
+   - You can retell the whole joke in one short sentence.
+
 An idea that ends on "silence", "wrong answer" or "she glares" is a situation, not a joke: it fails test 2.
 
 ## Step 2. Comedy score (only for ideas that pass), each 1 to 5, total out of 25
@@ -38,6 +46,7 @@ Score honestly and coldly: when in doubt, round down. Most ideas should fail; th
 
 Re-run the gate on the written script, reading it as a stranger who sees only the lines before the punchline:
 - Is the punchline still a surprise, still the very last words, still one step?
+- Is it simple at one listen (gate test 6)? Count the words per line and check every point again on the final lines.
 - Can every line be cut shorter? Cut any line the punchline doesn't need (aim for 4 to 6 lines).
 - Is there a second ending after the punchline (an end card that restates or contradicts it)? The end card
   may only add a short tag that makes it funnier; otherwise make it text only or drop it.

@@ -8,7 +8,7 @@
 1. Explore: add at least 5 fresh ideas to `ideas.md` (status `new`). Use the idea sources in `SCORING.md`,
    check that none repeat anything in `done-log.md` or `ideas.md`.
    **Comedy gate (Vishnu's rule: audit before you build):** run every new idea through the gate in `SCORING.md`
-   (punchline, guess test, one-step test, victim test, not a stock joke). Mark it `pass` or `fail` with a short reason,
+   (punchline, guess test, one-step test, victim test, not a stock joke, simple at one listen). Mark it `pass` or `fail` with a short reason,
    and give passing ideas the comedy score (Su, P, F, R, S, out of 25). Re-sort the table: passing ideas first, by score.
    Pick: a `!` idea first, otherwise the highest-scoring `pass` idea with status `new` (Su 4+ and P 4+) whose angle
    differs from yesterday's reel in `done-log.md`. Never build a `fail` idea, however relatable.
@@ -18,7 +18,7 @@
    Big-head toon husband and wife over a realistic 3D room at night; read `templates/toon-reel/README.md`. Do not restyle,
    and do not copy reels 01 to 04 (old look). Pick the room the story needs from `rooms/` (kitchen, living, bedroom);
    make a new room only if the joke needs a place we don't have (README explains how).
-3. Write `script.md` (4 to 6 short lines, 15 to 25 seconds, punchline in the last few words of the last line).
+3. Write `script.md` (4 to 6 short lines, at most 10 words each and about 35 in all, 15 to 20 seconds, punchline in the last few words of the last line).
    Then do the **script audit** in `SCORING.md` step 3. If the script fails twice, mark the idea `cut` and go back to step 1's pick.
    Write the punchline and the 3 "expected endings" from the guess test at the top of `script.md`.
 4. Write `voices.json` (lines, speakers, acting notes for Gemini, edge rate/pitch). Every acting note must ask for
@@ -49,4 +49,8 @@
 11. Voice audit (Vishnu, 2026-12-16): the workflow transcribes every voiced line with Whisper (`check_transcript.py`)
     and FAILS before rendering if a line isn't spoken as written (wrong word, letters spelled out). A failed run posts
     nothing to Telegram. Read the failing line in the log, reword it (see the Sounds rule in step 4), push and re-run once.
-    `check_audio.py` and `check_transcript.py` come with the template; keep them.
+    `check_audio.py`, `check_transcript.py` and `check_speakers.py` come with the template; keep them.
+    **Right voice for every line (Vishnu, 2026-12-24):** `check_speakers.py` fails the build if a line does not sound like its
+    speaker (reel 13 went out with two husband lines in a woman-like voice). Run it on every reel, also when rendering in a
+    Claude session, before `retime.py`. Never post a reel that fails it: re-record the line. Husband acting notes should say
+    "in a low, relaxed male voice, never high or squeaky"; notes like "puzzled", "nervous" or "small" push Gemini's male voice up.

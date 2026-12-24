@@ -1,0 +1,32 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "lines": [
+    {
+      "speaker": "husband",
+      "style": "Say like a confident office presenter, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "This is where my salary goes."
+    },
+    {
+      "speaker": "wife",
+      "style": "Say reading a list aloud, then curious, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "EMI, groceries, my shopping... What's that tiny slice?"
+    },
+    {
+      "speaker": "husband",
+      "style": "Say proud and touched, treasuring it, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "That one is all mine! My evening chai."
+    },
+    {
+      "speaker": "wife",
+      "style": "Say flat and matter of fact, like an accountant, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Chai is in groceries."
+    }
+  ]
+}

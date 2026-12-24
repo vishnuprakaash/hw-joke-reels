@@ -1,0 +1,42 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "lines": [
+    {
+      "speaker": "husband",
+      "style": "Say puzzled and a little annoyed, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Did you change the Wi-Fi password?"
+    },
+    {
+      "speaker": "wife",
+      "style": "Say cool and pointed, still upset with him, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Yes. It's what you should have said last night."
+    },
+    {
+      "speaker": "husband",
+      "style": "Say clueless but hopeful, as a guess, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Good night?"
+    },
+    {
+      "speaker": "wife",
+      "style": "Say flat and cold, like a computer error message, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Wrong password."
+    },
+    {
+      "speaker": "husband",
+      "style": "Say small and nervous, giving in, as a question, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "I am sorry?"
+    },
+    {
+      "speaker": "wife",
+      "style": "Say in a flat, unimpressed voice, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Capital S."
+    }
+  ]
+}

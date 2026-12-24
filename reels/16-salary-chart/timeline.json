@@ -1,0 +1,510 @@
+{
+  "title": "Where my salary goes",
+  "fps": 30,
+  "room": "living",
+  "cast": {
+    "husband": {
+      "spot": "left"
+    },
+    "wife": {
+      "spot": "right"
+    }
+  },
+  "board": {
+    "box": [
+      190,
+      486,
+      890,
+      986
+    ],
+    "items": [
+      {
+        "kind": "text",
+        "text": "MY SALARY",
+        "x": 0.5,
+        "y": 0.1,
+        "size": 44,
+        "show": {
+          "line": "h1",
+          "card": 0,
+          "offset": 0.1
+        },
+        "hide": {
+          "ending": true,
+          "offset": -0.05
+        }
+      },
+      {
+        "kind": "circle",
+        "x": 0.44,
+        "y": 0.56,
+        "r": 0.26,
+        "color": "#26262e",
+        "show": {
+          "line": "h1",
+          "card": 0,
+          "offset": 0.5
+        }
+      },
+      {
+        "kind": "line",
+        "x0": 0.44,
+        "y0": 0.56,
+        "x1": 0.44,
+        "y1": 0.196,
+        "color": "#26262e",
+        "width": 6,
+        "show": {
+          "line": "h1",
+          "card": 0,
+          "offset": 0.9
+        }
+      },
+      {
+        "kind": "line",
+        "x0": 0.44,
+        "y0": 0.56,
+        "x1": 0.3727,
+        "y1": 0.9116,
+        "color": "#26262e",
+        "width": 6,
+        "show": {
+          "line": "h1",
+          "card": 0,
+          "offset": 1.05
+        }
+      },
+      {
+        "kind": "line",
+        "x0": 0.44,
+        "y0": 0.56,
+        "x1": 0.6943,
+        "y1": 0.4843,
+        "color": "#26262e",
+        "width": 6,
+        "show": {
+          "line": "h1",
+          "card": 0,
+          "offset": 1.2
+        }
+      },
+      {
+        "kind": "line",
+        "x0": 0.44,
+        "y0": 0.56,
+        "x1": 0.6975,
+        "y1": 0.6107,
+        "color": "#26262e",
+        "width": 6,
+        "show": {
+          "line": "h1",
+          "card": 0,
+          "offset": 1.35
+        },
+        "hide": {
+          "line": "w2",
+          "card": 0,
+          "offset": 0.75
+        }
+      },
+      {
+        "kind": "text",
+        "text": "EMI",
+        "x": 0.312,
+        "y": 0.5916,
+        "size": 50,
+        "maxw": 0.26,
+        "color": "#2a5bd7",
+        "show": {
+          "line": "w1",
+          "card": 0
+        }
+      },
+      {
+        "kind": "text",
+        "text": "GROCERIES",
+        "x": 0.5302,
+        "y": 0.7106,
+        "size": 30,
+        "maxw": 0.26,
+        "color": "#159a4c",
+        "show": {
+          "line": "w1",
+          "card": 0,
+          "offset": 0.5
+        }
+      },
+      {
+        "kind": "text",
+        "text": "HER\nSHOPPING",
+        "x": 0.5484,
+        "y": 0.4029,
+        "size": 28,
+        "maxw": 0.26,
+        "color": "#d62f4f",
+        "show": {
+          "line": "w1",
+          "card": 0,
+          "offset": 1.0
+        }
+      },
+      {
+        "kind": "text",
+        "text": "?",
+        "x": 0.8,
+        "y": 0.55,
+        "size": 64,
+        "show": {
+          "line": "w1",
+          "card": 1,
+          "offset": 0.2
+        },
+        "hide": {
+          "line": "h2",
+          "card": 0
+        }
+      },
+      {
+        "kind": "arrow",
+        "x0": 0.82,
+        "y0": 0.55,
+        "x1": 0.7,
+        "y1": 0.557,
+        "color": "#c46a00",
+        "width": 6,
+        "show": {
+          "line": "h2",
+          "card": 0,
+          "offset": 0.1
+        },
+        "hide": {
+          "line": "w2",
+          "card": 0,
+          "offset": 0.75
+        }
+      },
+      {
+        "kind": "text",
+        "text": "ME",
+        "x": 0.885,
+        "y": 0.55,
+        "size": 54,
+        "maxw": 0.2,
+        "color": "#c46a00",
+        "show": {
+          "line": "h2",
+          "card": 0,
+          "offset": 0.15
+        },
+        "hide": {
+          "line": "w2",
+          "card": 0,
+          "offset": 0.75
+        }
+      }
+    ]
+  },
+  "opening": {
+    "husband": {
+      "face": "happy",
+      "pose": "explain",
+      "look": "camera"
+    },
+    "wife": {
+      "face": "neutral",
+      "pose": "idle"
+    }
+  },
+  "lines": [
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 0.35,
+      "end": 2.357,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "This is where",
+              "",
+              ""
+            ],
+            [
+              "my ",
+              "salary",
+              " goes."
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "happy",
+          "pose": "explain",
+          "look": "camera"
+        },
+        "wife": {
+          "face": "thinking",
+          "pose": "chin"
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 3.208,
+      "end": 7.834,
+      "cards": [
+        {
+          "at": 3.248,
+          "lines": [
+            [
+              "EMI, groceries,",
+              "",
+              ""
+            ],
+            [
+              "",
+              "my shopping...",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 6.28,
+          "lines": [
+            [
+              "What's that",
+              "",
+              ""
+            ],
+            [
+              "",
+              "tiny slice?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "happy",
+          "pose": "point",
+          "look": "up"
+        },
+        "husband": {
+          "face": "neutral",
+          "pose": "crossed",
+          "look": null
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "wife": {
+            "face": "thinking",
+            "pose": "point",
+            "marks": [
+              "question"
+            ]
+          },
+          "husband": {
+            "face": "excited"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 8.684,
+      "end": 11.715,
+      "cards": [
+        {
+          "at": 8.724,
+          "lines": [
+            [
+              "That one is",
+              "",
+              ""
+            ],
+            [
+              "",
+              "all mine!",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 10.6,
+          "lines": [
+            [
+              "My evening ",
+              "chai.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "excited",
+          "pose": "raise",
+          "marks": [
+            "sparkle"
+          ]
+        },
+        "wife": {
+          "face": "neutral",
+          "pose": "idle",
+          "look": null,
+          "marks": []
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "love",
+            "pose": "offer",
+            "prop": "cup",
+            "marks": []
+          }
+        },
+        {
+          "at_end": 0.6,
+          "wife": {
+            "face": "thinking",
+            "pose": "chin",
+            "look": "up"
+          }
+        },
+        {
+          "at_end": 1.6,
+          "wife": {
+            "face": "deadpan",
+            "look": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "speaker": "wife",
+      "start": 14.015,
+      "end": 15.516,
+      "cards": [
+        {
+          "at": 14.015,
+          "lines": [
+            [
+              "Chai is in",
+              "",
+              ""
+            ],
+            [
+              "",
+              "groceries.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "deadpan",
+          "pose": "point",
+          "look": null
+        },
+        "husband": {
+          "face": "happy"
+        }
+      },
+      "beats": [
+        {
+          "after": 0.75,
+          "husband": {
+            "face": "shocked",
+            "pose": "offer",
+            "prop": "cup",
+            "marks": [
+              "exclaim"
+            ]
+          }
+        },
+        {
+          "at_end": 0.25,
+          "wife": {
+            "face": "smug",
+            "pose": "crossed",
+            "look": "camera"
+          }
+        }
+      ]
+    }
+  ],
+  "ending": {
+    "at": 15.966,
+    "lines": [
+      [
+        "My share: ",
+        "0%",
+        ""
+      ]
+    ],
+    "acting": {
+      "husband": {
+        "face": "sad",
+        "pose": "offer",
+        "prop": "cup",
+        "look": "camera",
+        "marks": [
+          "tear"
+        ]
+      },
+      "wife": {
+        "face": "smug",
+        "pose": "crossed",
+        "look": "away"
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "h1",
+      "at": "start",
+      "offset": 0.5,
+      "kind": "whoosh"
+    },
+    {
+      "line": "w1",
+      "card": 1,
+      "kind": "pluck"
+    },
+    {
+      "line": "h2",
+      "card": 0,
+      "kind": "plink"
+    },
+    {
+      "line": "w2",
+      "at": "start",
+      "offset": 0.75,
+      "kind": "cloth"
+    },
+    {
+      "line": "w2",
+      "at": "end",
+      "offset": 0.1,
+      "kind": "sting"
+    },
+    {
+      "ending": true,
+      "kind": "pop"
+    }
+  ],
+  "duration_seconds": 18.97,
+  "timing_source": "retimed from dialogue_raw.wav"
+}
