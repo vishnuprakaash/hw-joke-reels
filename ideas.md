@@ -10,8 +10,13 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 |---|---|---|---|---|---|---|---|---|---|---|
 | 67 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Married-life truths | "Fifteen years, not one romantic word." "Close your eyes... Today I paid the last EMI of our home loan." She, in tears: "Say it again." | done |
 | 68 | pass | 22 | 4 | 4 | 5 | 5 | 4 | Home fights | "Kamala is on leave for 4 days." Silence. He: "I'll go to my mother's for a few days." She, already packing: "I'm coming with you." | done |
+| 117 | pass | 22 | 4 | 4 | 5 | 4 | 5 | Tech gap | After a fight. He: "What is the new Wi-Fi password?" She: "What you should have said last night." He types: "I am sorry?" She: "Capital S." | new |
+| 118 | pass | 21 | 4 | 5 | 4 | 4 | 4 | Sleep/bedroom | "I don't snore. Prove it!" She holds up her phone: "Two lakh views." | new |
+| 119 | fail: guessable (he once called it a waste) | 17 | 2 | 4 | 3 | 4 | 4 | Money/EMI | Gold hits a record. He: "Best investment I ever made!" She: "You mean the gold you called a waste?" | new |
+| 120 | fail: guessable (same reply at home) | 16 | 2 | 4 | 3 | 4 | 3 | Work from home | "What do you say when your boss shouts?" "Same as at home. 'Noted.'" | new |
+| 121 | fail: no punchline | 15 | 2 | 3 | 3 | 5 | 2 | New Year | Dec 31: he orders the cake, she asks for "Happy New Year" in icing, it arrives saying "Happy Birthday". | new |
 | 107 | pass | 21 | 4 | 4 | 4 | 4 | 5 | Married-life truths | "If I got lost in a mela, how would you find me?" "Simple. I'd buy something without asking you." "And?" "You'd appear in two seconds." | new |
-| 110 | pass | 21 | 4 | 4 | 5 | 4 | 4 | Health/fitness | He, proud: "Ten thousand steps today!" She: "You didn't even leave the house." He: "You asked for water. Then the charger. Then the OTHER charger." | new |
+| 110 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Health/fitness | He, proud: "Ten thousand steps today!" She: "You didn't even leave the house." He: "You wanted water. Then your charger. Then the OTHER charger." She, sweetly: "You're welcome." (sharpened 2026-12-24: she gets the last word) | done |
 | 108 | pass | 20 | 4 | 4 | 5 | 3 | 4 | Old age (same fights at 70) | At 70. "You never listen!" "Hearing aid. Battery is dead." "You don't wear a hearing aid." | new |
 | 111 | pass | 21 | 4 | 4 | 4 | 5 | 4 | Tech gap | He, proud: "I got us a smart home. Now everything listens to me." "Lights off." Nothing. She, softly: "Lights off." Dark. "Even the house." | new |
 | 112 | pass | 20 | 4 | 4 | 4 | 4 | 4 | Me vs my wife | Sick day. She has a fever: "Don't worry, I'll cook today." He cooks. She tastes it, stands up: "I'm cured." | new |
