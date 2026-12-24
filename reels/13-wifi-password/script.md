@@ -11,6 +11,7 @@ Idea #117 (joint top `new` score with #86, #20, #61, #81, #98). Picked over #56 
 - One-step: he said the password, she corrects the spelling. Everyone has typed a password. PASS.
 - Victim: the husband; even his apology has a typo. The end card only adds that she isn't connected yet. PASS.
 - Not a stock joke: apology-as-password with a case-sensitive correction isn't a known forward. PASS.
+- Simple at one listen (test added 2026-12-24, after this reel was made): FAIL. The listener has to guess that there was a fight, solve "what you should have said", and know that passwords care about capital letters.
 - Comedy score: Su 4, P 4, F 5, R 4, S 5 = 22/25.
 
 ## Script audit

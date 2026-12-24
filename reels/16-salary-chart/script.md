@@ -11,6 +11,7 @@ Idea #81 (22/25). Joint top `new` score; the chart format Vishnu asked for, last
 - One-step: his only slice is gone, and the board shows it. PASS.
 - Victim: the husband; the end card gives his new share. PASS.
 - Not a stock joke: "salary vs her shopping" is stock, so her shopping is just one slice; the joke is the chai. PASS.
+- Simple at one listen (test added 2026-12-24, after this reel was made): FAIL, narrowly. The punch depends on "groceries", heard two lines earlier in a list.
 - Comedy score: Su 4, P 5, F 4, R 5, S 4 = 22/25.
 
 ## Script audit

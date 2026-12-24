@@ -11,6 +11,7 @@ Idea #112 (rewritten, 21/25). Picked over the 22s for the "me vs my wife" format
 - One-step: his cooking scares the fever away. PASS.
 - Victim: the husband and his cooking; the end card stays on it. PASS.
 - Not a stock joke: bad-husband-cooking is familiar, the instant recovery is the twist. PASS.
+- Simple at one listen (test added 2026-12-24, after this reel was made): FAIL on the first line only: 14 words and two situations at once (his fever, then hers). The rest is simple.
 - Comedy score: Su 4, P 5, F 4, R 4, S 4 = 21/25.
 
 ## Script audit

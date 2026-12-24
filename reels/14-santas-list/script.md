@@ -11,6 +11,7 @@ Idea #122 (22/25, new). Picked for the date: it only works on Christmas Day.
 - One-step: her list goes back further than Santa's. PASS.
 - Victim: the husband. The end card only gives the start year of her list. PASS.
 - Not a stock joke: the usual forward is the naughty list or no gift; comparing her memory with Santa's is the twist. PASS.
+- Simple at one listen (test added 2026-12-24, after this reel was made): PASS. One situation, 22 words, longest line 9 words, and the punch answers the line just before it.
 - Comedy score: Su 4, P 5, F 4, R 4, S 5 = 22/25.
 
 ## Script audit
