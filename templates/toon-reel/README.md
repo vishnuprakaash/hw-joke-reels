@@ -26,6 +26,18 @@ New reel: `cp -r templates/toon-reel reels/NN-short-name`, then write only these
   plink, thud, clink, whoosh, pop, cloth, whistle (pressure cooker). Music stops after the second-to-last line and
   a clock ticks through the silent beat; a comic button plays on the end card.
 - Caption `cards` and `ending.lines` work exactly as in reels 01 to 04 (`[lead, highlight, tail]`).
+- `board` (optional, from reel 09): a whiteboard on the wall for chart / "types of" jokes. Items (text, circle, line, arrow)
+  appear on a caption card or at a line's start/end and draw on like a marker; see the docstring at the top of
+  `animation/scene.py` and `reels/09-types-of-husbands/timeline.json`. Box [190, 480, 890, 990] fits between the captions
+  and the heads; hide the board title with `"hide": {"ending": true}` so the end card can sit over it.
+
+- `chat` (optional, from reel 10): a close-up of a phone message (picture + text + time) that pops up between the captions
+  and the heads, with a `label` (e.g. "Forwarded many times") that can land later on the punchline. See the docstring in
+  `animation/scene.py` and `reels/10-good-morning/timeline.json`.
+
+- `luggage` (optional, from reel 11): suitcases and a backpack on the floor for travel jokes, each with an optional paper
+  tag (e.g. "HIS") that pops on at the punchline. See the docstring in `animation/scene.py` and
+  `reels/11-packing-for-goa/timeline.json`.
 
 ## Local check (no Gemini quota spent)
 `python3 fake_voices.py && python3 retime.py dialogue_raw.wav && python3 animation/render.py --contact 0.5,3,6,9,12,15,18 --output /tmp/contact.jpg`

@@ -85,6 +85,8 @@ jobs:
             --form-string "chat_id=${TG_CHAT_ID}" --form-string "caption=${CAPTION}" \
             --form-string "supports_streaming=true" -F "video=@${{ inputs.reel }}.mp4" \
             || { echo "Telegram post failed:"; cat tg.json; exit 1; }
+          python3 -c "import json,sys; r=json.load(open('tg.json')); m=r.get('result',{}); ok=r.get('ok') and m.get('video'); print('Telegram ok:', bool(r.get('ok')), '| message_id:', m.get('message_id'), '| chat:', m.get('chat',{}).get('type'), '| video seconds:', (m.get('video') or {}).get('duration'), '| MB:', round((m.get('video') or {}).get('file_size',0)/1e6,1)); sys.exit(0 if ok else 1)" \
+            || { echo "Telegram did not confirm the video:"; cat tg.json; exit 1; }
           echo "Posted to Telegram"
 
       - name: Upload video

@@ -1,0 +1,282 @@
+{
+  "title": "I'm coming with you",
+  "fps": 30,
+  "room": "kitchen",
+  "cast": {
+    "husband": {
+      "spot": "left"
+    },
+    "wife": {
+      "spot": "right"
+    }
+  },
+  "opening": {
+    "husband": {
+      "face": "happy",
+      "pose": "idle",
+      "prop": "cup",
+      "look": null
+    },
+    "wife": {
+      "face": "sad",
+      "pose": "phone",
+      "prop": "phone",
+      "look": "down"
+    }
+  },
+  "lines": [
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 0.35,
+      "end": 2.93,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "The ",
+              "maid",
+              " called."
+            ]
+          ]
+        },
+        {
+          "at": 1.21,
+          "lines": [
+            [
+              "She's on ",
+              "leave",
+              ""
+            ],
+            [
+              "for four days.",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "sad",
+          "pose": "phone",
+          "prop": "phone",
+          "look": null
+        },
+        "husband": {
+          "face": "happy"
+        }
+      },
+      "beats": [
+        {
+          "card": 2,
+          "husband": {
+            "face": "shocked",
+            "marks": [
+              "exclaim"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 3.78,
+      "end": 4.8,
+      "cards": [
+        {
+          "at": 3.78,
+          "lines": [
+            [
+              "",
+              "Four days?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "shocked",
+          "pose": "hands_up",
+          "prop": null,
+          "marks": [
+            "sweat"
+          ]
+        },
+        "wife": {
+          "face": "annoyed",
+          "pose": "idle",
+          "prop": null
+        }
+      }
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 5.65,
+      "end": 9.53,
+      "cards": [
+        {
+          "at": 5.65,
+          "lines": [
+            [
+              "Actually, ",
+              "Mummy",
+              ""
+            ],
+            [
+              "was asking for me.",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 7.682,
+          "lines": [
+            [
+              "I'll stay there",
+              "",
+              ""
+            ],
+            [
+              "for a ",
+              "few days.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "nervous",
+          "pose": "scratch",
+          "look": "away",
+          "marks": [
+            "sweat"
+          ]
+        },
+        "wife": {
+          "face": "annoyed",
+          "pose": "crossed"
+        }
+      },
+      "beats": [
+        {
+          "card": 2,
+          "wife": {
+            "face": "angry",
+            "pose": "hips",
+            "marks": [
+              "vein"
+            ]
+          }
+        },
+        {
+          "at_end": 0.3,
+          "husband": {
+            "face": "guilty",
+            "look": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "speaker": "wife",
+      "start": 11.83,
+      "end": 13.63,
+      "cards": [
+        {
+          "at": 11.83,
+          "lines": [
+            [
+              "Wait. ",
+              "I'm coming",
+              " with you."
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "excited",
+          "pose": "raise",
+          "marks": [
+            "sparkle"
+          ]
+        },
+        "husband": {
+          "face": "shocked",
+          "pose": "idle",
+          "marks": [
+            "exclaim"
+          ]
+        }
+      }
+    }
+  ],
+  "ending": {
+    "at": 14.08,
+    "lines": [
+      [
+        "Maid on leave =",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Mummy on duty",
+        ""
+      ]
+    ],
+    "acting": {
+      "wife": {
+        "face": "happy",
+        "pose": "hips",
+        "marks": [
+          "sparkle"
+        ]
+      },
+      "husband": {
+        "face": "deadpan",
+        "pose": "facepalm",
+        "look": "camera",
+        "marks": []
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "w1",
+      "card": 2,
+      "kind": "sting"
+    },
+    {
+      "line": "h1",
+      "at": "start",
+      "kind": "whoosh"
+    },
+    {
+      "line": "h2",
+      "card": 2,
+      "kind": "pluck"
+    },
+    {
+      "line": "w2",
+      "at": "start",
+      "kind": "pop"
+    },
+    {
+      "line": "w2",
+      "at": "end",
+      "offset": 0.2,
+      "kind": "sting"
+    }
+  ],
+  "duration_seconds": 17.08,
+  "timing_source": "retimed from dialogue_raw.wav"
+}

@@ -1,0 +1,336 @@
+{
+  "title": "Ten thousand steps",
+  "fps": 30,
+  "room": "living",
+  "cast": {
+    "husband": {
+      "spot": "left"
+    },
+    "wife": {
+      "spot": "right"
+    }
+  },
+  "opening": {
+    "husband": {
+      "face": "excited",
+      "pose": "phone",
+      "prop": "phone",
+      "look": "down"
+    },
+    "wife": {
+      "face": "neutral",
+      "pose": "idle"
+    }
+  },
+  "lines": [
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 0.35,
+      "end": 2.346,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "Look! ",
+              "",
+              ""
+            ],
+            [
+              "",
+              "Ten thousand",
+              ""
+            ],
+            [
+              "steps today!",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "excited",
+          "pose": "raise",
+          "prop": "phone",
+          "look": null
+        },
+        "wife": {
+          "face": "neutral",
+          "look": null
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.15,
+          "husband": {
+            "face": "smug",
+            "pose": "hips",
+            "prop": null,
+            "look": "camera"
+          },
+          "wife": {
+            "face": "thinking",
+            "pose": "chin"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 3.196,
+      "end": 5.297,
+      "cards": [
+        {
+          "at": 3.196,
+          "lines": [
+            [
+              "You didn't even",
+              "",
+              ""
+            ],
+            [
+              "",
+              "leave the house.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "deadpan",
+          "pose": "crossed",
+          "look": null
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.05,
+          "husband": {
+            "face": "annoyed",
+            "pose": "point",
+            "look": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 6.147,
+      "end": 11.336,
+      "cards": [
+        {
+          "at": 6.147,
+          "lines": [
+            [
+              "Exactly! ",
+              "",
+              ""
+            ],
+            [
+              "You wanted ",
+              "water.",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 8.191,
+          "lines": [
+            [
+              "Then your ",
+              "charger.",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 9.607,
+          "lines": [
+            [
+              "Then the",
+              "",
+              ""
+            ],
+            [
+              "",
+              "OTHER charger.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "annoyed",
+          "pose": "explain",
+          "look": null
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "nervous",
+            "pose": "shrug"
+          },
+          "wife": {
+            "face": "neutral",
+            "pose": "idle"
+          }
+        },
+        {
+          "card": 2,
+          "husband": {
+            "face": "shocked",
+            "pose": "hands_up",
+            "marks": [
+              "sweat"
+            ]
+          },
+          "wife": {
+            "face": "thinking",
+            "pose": "chin",
+            "look": "up"
+          }
+        },
+        {
+          "at_end": 0.8,
+          "wife": {
+            "face": "sweet",
+            "pose": "idle",
+            "look": null
+          },
+          "husband": {
+            "face": "annoyed",
+            "pose": "hips",
+            "marks": [
+              "sweat"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "speaker": "wife",
+      "start": 13.636,
+      "end": 15.476,
+      "cards": [
+        {
+          "at": 13.636,
+          "lines": [
+            [
+              "",
+              "You're welcome.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "sweet",
+          "pose": "hips",
+          "look": "camera",
+          "marks": [
+            "sparkle"
+          ]
+        },
+        "husband": {
+          "face": "shocked",
+          "pose": "idle",
+          "look": null,
+          "marks": [
+            "exclaim"
+          ]
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.15,
+          "husband": {
+            "face": "deadpan",
+            "pose": "facepalm",
+            "look": "camera",
+            "marks": [
+              "sweat"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "ending": {
+    "at": 15.926,
+    "lines": [
+      [
+        "Step 10,001:",
+        "",
+        ""
+      ],
+      [
+        "",
+        "her TV remote",
+        ""
+      ]
+    ],
+    "acting": {
+      "wife": {
+        "face": "smug",
+        "pose": "point",
+        "look": null,
+        "marks": []
+      },
+      "husband": {
+        "face": "sad",
+        "pose": "offer",
+        "prop": "remote",
+        "look": "camera",
+        "marks": [
+          "sweat"
+        ]
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "h1",
+      "at": "start",
+      "offset": 0.6,
+      "kind": "pluck"
+    },
+    {
+      "line": "h2",
+      "card": 1,
+      "kind": "pop"
+    },
+    {
+      "line": "h2",
+      "card": 2,
+      "kind": "thud"
+    },
+    {
+      "line": "w2",
+      "at": "start",
+      "kind": "plink"
+    },
+    {
+      "line": "w2",
+      "at": "end",
+      "offset": 0.1,
+      "kind": "sting"
+    },
+    {
+      "ending": true,
+      "kind": "pop"
+    }
+  ],
+  "duration_seconds": 18.93,
+  "timing_source": "retimed from dialogue_raw.wav"
+}

@@ -1,0 +1,14 @@
+{
+  "gemini_voices": {"wife": "Kore", "husband": "Puck"},
+  "edge_voices": {"wife": "en-IN-NeerjaNeural", "husband": "en-IN-PrabhatNeural"},
+  "lines": [
+    {"speaker": "wife", "style": "Say like a confident teacher starting a lesson, a little smug, at a brisk natural pace, no long pauses, Indian English accent",
+     "text": "Types of husbands. Circle one: the ones who listen."},
+    {"speaker": "wife", "style": "Say like a confident teacher continuing the lesson, at a brisk natural pace, no long pauses, Indian English accent",
+     "text": "Circle two: the ones who remember what you said."},
+    {"speaker": "husband", "style": "Say proudly and hopefully, very pleased with himself, at a brisk natural pace, no long pauses, Indian English accent",
+     "text": "And the middle one is me, right?"},
+    {"speaker": "wife", "style": "Say flat and dry, completely deadpan, at a brisk natural pace, no long pauses, Indian English accent",
+     "text": "The middle is only when his mother says it."}
+  ]
+}

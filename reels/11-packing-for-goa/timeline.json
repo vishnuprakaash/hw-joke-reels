@@ -1,0 +1,406 @@
+{
+  "title": "Packing for Goa",
+  "fps": 30,
+  "room": "bedroom",
+  "cast": {
+    "husband": {
+      "spot": "left"
+    },
+    "wife": {
+      "spot": "right"
+    }
+  },
+  "luggage": [
+    {
+      "kind": "suitcase",
+      "x": 556,
+      "y": 1850,
+      "w": 330,
+      "h": 124,
+      "color": "#2f7f86"
+    },
+    {
+      "kind": "suitcase",
+      "x": 546,
+      "y": 1734,
+      "w": 306,
+      "h": 116,
+      "color": "#c8553d"
+    },
+    {
+      "kind": "suitcase",
+      "x": 560,
+      "y": 1626,
+      "w": 280,
+      "h": 108,
+      "color": "#d9a441",
+      "label": "HIS",
+      "label_show": {
+        "line": "w1",
+        "card": 1
+      }
+    },
+    {
+      "kind": "backpack",
+      "x": 118,
+      "y": 1850,
+      "w": 140,
+      "h": 164,
+      "color": "#4a6fb0"
+    }
+  ],
+  "opening": {
+    "husband": {
+      "face": "smug",
+      "pose": "hips",
+      "look": "camera"
+    },
+    "wife": {
+      "face": "neutral",
+      "pose": "idle"
+    }
+  },
+  "lines": [
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 0.35,
+      "end": 3.992,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "Two days in ",
+              "Goa.",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 1.82,
+          "lines": [
+            [
+              "Me: ",
+              "one small",
+              ""
+            ],
+            [
+              "",
+              "backpack.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "smug",
+          "pose": "explain",
+          "look": "camera"
+        },
+        "wife": {
+          "face": "neutral",
+          "look": null
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "happy",
+            "pose": "hips"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 4.842,
+      "end": 7.828,
+      "cards": [
+        {
+          "at": 4.842,
+          "lines": [
+            [
+              "My wife:",
+              "",
+              ""
+            ],
+            [
+              "",
+              "three suitcases!",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "excited",
+          "pose": "point",
+          "look": null
+        },
+        "wife": {
+          "face": "annoyed",
+          "pose": "crossed"
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "h3",
+      "speaker": "husband",
+      "start": 8.678,
+      "end": 10.656,
+      "cards": [
+        {
+          "at": 8.678,
+          "lines": [
+            [
+              "Who needs",
+              "",
+              ""
+            ],
+            [
+              "",
+              "three suitcases?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "smug",
+          "pose": "shrug",
+          "look": "camera"
+        },
+        "wife": {
+          "face": "deadpan",
+          "pose": "crossed"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.25,
+          "husband": {
+            "face": "thinking",
+            "pose": "chin",
+            "look": "up"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h4",
+      "speaker": "husband",
+      "start": 11.506,
+      "end": 15.023,
+      "cards": [
+        {
+          "at": 11.506,
+          "lines": [
+            [
+              "Did you pack my",
+              "",
+              ""
+            ],
+            [
+              "",
+              "toothbrush?",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 13.494,
+          "lines": [
+            [
+              "My ",
+              "charger?",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 14.335,
+          "lines": [
+            [
+              "My ",
+              "pants?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "nervous",
+          "pose": "scratch",
+          "look": null
+        },
+        "wife": {
+          "face": "deadpan"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "nervous",
+            "pose": "oops"
+          }
+        },
+        {
+          "card": 2,
+          "husband": {
+            "face": "shocked",
+            "pose": "plead",
+            "marks": [
+              "sweat"
+            ]
+          }
+        },
+        {
+          "at_end": 0.7,
+          "wife": {
+            "face": "deadpan",
+            "look": "camera"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 17.323,
+      "end": 19.16,
+      "cards": [
+        {
+          "at": 17.323,
+          "lines": [
+            [
+              "The third suitcase",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 18.548,
+          "lines": [
+            [
+              "",
+              "is yours.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "deadpan",
+          "pose": "point",
+          "look": null
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "shocked",
+            "pose": "hands_up",
+            "look": "down",
+            "marks": [
+              "exclaim"
+            ]
+          },
+          "wife": {
+            "face": "smug",
+            "pose": "hips",
+            "look": "camera"
+          }
+        },
+        {
+          "at_end": 0.15,
+          "husband": {
+            "face": "guilty",
+            "pose": "oops",
+            "look": "away",
+            "marks": [
+              "sweat"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "ending": {
+    "at": 19.61,
+    "lines": [
+      [
+        "In his backpack:",
+        "",
+        ""
+      ],
+      [
+        "",
+        "one packet of chips",
+        ""
+      ]
+    ],
+    "acting": {
+      "wife": {
+        "face": "smug",
+        "pose": "crossed",
+        "look": "camera",
+        "marks": []
+      },
+      "husband": {
+        "face": "guilty",
+        "pose": "scratch",
+        "look": "camera",
+        "marks": [
+          "sweat"
+        ]
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "h1",
+      "card": 1,
+      "kind": "pluck"
+    },
+    {
+      "line": "h2",
+      "at": "start",
+      "offset": 0.4,
+      "kind": "thud"
+    },
+    {
+      "line": "h4",
+      "at": "start",
+      "kind": "pop"
+    },
+    {
+      "line": "w1",
+      "card": 1,
+      "kind": "thud"
+    },
+    {
+      "line": "w1",
+      "at": "end",
+      "offset": 0.1,
+      "kind": "sting"
+    },
+    {
+      "ending": true,
+      "kind": "plink"
+    }
+  ],
+  "duration_seconds": 22.61,
+  "timing_source": "retimed from dialogue_raw.wav"
+}

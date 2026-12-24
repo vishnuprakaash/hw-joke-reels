@@ -1,0 +1,37 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "lines": [
+    {
+      "speaker": "wife",
+      "style": "Say in a hurt, complaining tone, building a case, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "You send good morning to the family group every single day."
+    },
+    {
+      "speaker": "wife",
+      "style": "Say hurt and a little sulky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "In six years, not one for me."
+    },
+    {
+      "speaker": "husband",
+      "style": "Say tenderly and proudly, like a romantic hero, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Check your phone. This one is only for you."
+    },
+    {
+      "speaker": "wife",
+      "style": "Say delighted and melting, very touched, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "That is so sweet!"
+    },
+    {
+      "speaker": "wife",
+      "style": "Say flat, cold and completely deadpan, reading it off a screen, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Forwarded many times."
+    }
+  ]
+}

@@ -8,12 +8,47 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 
 | # | Gate | Score | Su | P | F | R | S | Angle | Idea | Status |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 67 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Married-life truths | "Fifteen years, not one romantic word." "Close your eyes... Today I paid the last EMI of our home loan." She, in tears: "Say it again." | done |
+| 68 | pass | 22 | 4 | 4 | 5 | 5 | 4 | Home fights | "Kamala is on leave for 4 days." Silence. He: "I'll go to my mother's for a few days." She, already packing: "I'm coming with you." | done |
+| 117 | pass | 22 | 4 | 4 | 5 | 4 | 5 | Tech gap | After a fight. He: "What is the new Wi-Fi password?" She: "What you should have said last night." He types: "I am sorry?" She: "Capital S." | new |
+| 118 | pass | 21 | 4 | 5 | 4 | 4 | 4 | Sleep/bedroom | "I don't snore. Prove it!" She holds up her phone: "Two lakh views." | new |
+| 119 | fail: guessable (he once called it a waste) | 17 | 2 | 4 | 3 | 4 | 4 | Money/EMI | Gold hits a record. He: "Best investment I ever made!" She: "You mean the gold you called a waste?" | new |
+| 120 | fail: guessable (same reply at home) | 16 | 2 | 4 | 3 | 4 | 3 | Work from home | "What do you say when your boss shouts?" "Same as at home. 'Noted.'" | new |
+| 121 | fail: no punchline | 15 | 2 | 3 | 3 | 5 | 2 | New Year | Dec 31: he orders the cake, she asks for "Happy New Year" in icing, it arrives saying "Happy Birthday". | new |
+| 107 | pass | 21 | 4 | 4 | 4 | 4 | 5 | Married-life truths | "If I got lost in a mela, how would you find me?" "Simple. I'd buy something without asking you." "And?" "You'd appear in two seconds." | new |
+| 110 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Health/fitness | He, proud: "Ten thousand steps today!" She: "You didn't even leave the house." He: "You wanted water. Then your charger. Then the OTHER charger." She, sweetly: "You're welcome." (sharpened 2026-12-24: she gets the last word) | done |
+| 108 | pass | 20 | 4 | 4 | 5 | 3 | 4 | Old age (same fights at 70) | At 70. "You never listen!" "Hearing aid. Battery is dead." "You don't wear a hearing aid." | new |
+| 111 | pass | 21 | 4 | 4 | 4 | 5 | 4 | Tech gap | He, proud: "I got us a smart home. Now everything listens to me." "Lights off." Nothing. She, softly: "Lights off." Dark. "Even the house." | new |
+| 112 | pass | 20 | 4 | 4 | 4 | 4 | 4 | Me vs my wife | Sick day. She has a fever: "Don't worry, I'll cook today." He cooks. She tastes it, stands up: "I'm cured." | new |
+| 113 | fail: guessable (she already knows) | 17 | 2 | 4 | 3 | 4 | 4 | Money/EMI | "I hid 5,000 from you for a surprise." "I know. I spent it in October." | new |
+| 114 | fail: two steps (needs the tatkal rush) | 16 | 3 | 3 | 4 | 3 | 3 | Travel | Tatkal booking, 9:59:58. He is ready, fingers on keys. She: "Enter the OTP." It's on the phone she is talking on. | new |
+| 115 | fail: stock (secret Santa gift for himself) | 15 | 2 | 4 | 2 | 3 | 4 | Christmas | He gives her a big gift box. It's an air fryer: "For us." | new |
+| 116 | fail: observation, no punch | 16 | 2 | 3 | 3 | 5 | 3 | Chart / types-of | Whiteboard, "Types of 'okay'": okay, okay..., OKAY, and "k". He fears only the last one. | new |
+| 105 | fail: guessable (he forgets what she said) | 17 | 3 | 4 | 2 | 4 | 4 | New Year | "My resolution is to listen to you more." "Good. What did I just say mine was?" "...Happy New Year!" | new |
+| 106 | fail: stock (wife can't keep a secret) | 16 | 2 | 4 | 2 | 4 | 4 | Me vs my wife | A secret. Me: tell nobody. My wife: tells only one person. Everyone, one person at a time. | new |
+| 69 | pass | 20 | 4 | 4 | 3 | 5 | 4 | Then vs now | Newlyweds: "Message me when you reach, okay?" 10 years later: "Message me when you reach... the shop. I'll send the list." | new |
+| 104 | pass | 19 | 4 | 4 | 3 | 4 | 4 | Me vs my wife | Booking a holiday. Me: compare hotel prices for three weeks. My wife: books in three minutes. Me, proudly: "Found it 2,000 cheaper!" Her: "Too late. I booked last week." | new |
+| 99 | fail: guessable (selective hearing, cricket) | 17 | 2 | 4 | 2 | 5 | 4 | Chart / types-of | Bar chart "What he hears": her voice 10%, cricket commentary 100%, "Dinner's ready" 100%. | new |
+| 100 | fail: stock (salary vs online orders) | 15 | 2 | 4 | 1 | 5 | 3 | Chart / types-of | Line graph: his salary vs her online orders; the lines cross on salary day. | new |
+| 101 | fail: guessable (it was in his hand) | 16 | 2 | 4 | 2 | 5 | 3 | Me vs my wife | Lost TV remote. Me: search 2 minutes, give up. My wife: finds it in 5 seconds, in my hand. | new |
+| 102 | fail: no punchline | 14 | 2 | 3 | 3 | 4 | 2 | Winter | "Close the window, I'm cold." He closes it. "Now it's stuffy." He opens it halfway. | new |
+| 103 | fail: repeats #59 (Wrapped) | 17 | 3 | 4 | 2 | 4 | 4 | Chart / types-of | Word cloud "His vocabulary 2026": giant "Hmm", "Okay", "Where's my...?", tiny "Sorry". | new |
+| 85 | fail: same ending as #58 (guessable) | 22 | 4 | 5 | 4 | 5 | 4 | Me vs my wife | Split screen, "Getting ready for a wedding". Me: shirt, 3 minutes, done. Her: 3 hours, then she looks at him: "You are wearing THAT?" | new |
+| 86 | pass | 22 | 4 | 5 | 4 | 5 | 5 | Me vs my wife | Split screen, "Shopping for 1 item". Me: walks in, buys it, leaves, 4 minutes. Her: 6 shops, buys 5 things, none of them the item. Him: "Did you get it?" Her: "It was not in my budget." | new |
+| 87 | pass | 21 | 4 | 4 | 4 | 5 | 4 | Me vs my wife | Split screen, "Phone at 1% battery". Me: calm, puts it on charge. Her: full panic, 4 chargers, one finally works: "Why didn't you tell me it was at 1%?" | new |
+| 80 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Chart / types-of | Wife at a whiteboard, "Types of husbands": circles "Listens" and "Remembers". He: "And the middle one is me, right?" She: "The middle is only when his mother says it." (rewritten 2026-12-21: the empty-overlap punch was guessable) | done |
+| 81 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Chart / types-of | Husband's pie chart, "Where my salary goes": EMI, groceries, her shopping, and a tiny slice "Me". He points: "This slice is my chai." She: "Chai is in groceries." | new |
+| 82 | pass | 21 | 4 | 4 | 4 | 5 | 4 | Chart / types-of | Wife, flowchart "Is he listening?": Eyes on phone? yes -> Says "hmm"? yes -> Says "hmm"? Every arrow loops back to "Repeat from the top." | new |
+| 74 | pass | 21 | 4 | 5 | 3 | 5 | 4 | Winter / bedroom | December, 2 AM. She, softly: "Are you cold?" He, touched: "A little." She takes his blanket: "Me too." | new |
 | 59 | pass | 23 | 4 | 4 | 5 | 5 | 5 | Year-end | Her "2026 Wrapped" for him: top word "Hmm", minutes listening to wife: 4. His for her: "I'm not angry", said 1,248 times. | done |
 | 56 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Then vs now | Newlyweds: "You hang up first." "No, you." 10 years later the whole call is: "Milk?" "Got it." Click. | new |
 | 47 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Married-life truths | Relatives: "Good news when?" He: "Sensex is up." | new |
-| 62 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Phone/WhatsApp life | He posts "Good morning" with a sunflower in the family group. She: "You haven't said good morning to ME in six years." Ping: he forwards her the same sunflower. | new |
+| 62 | pass | 23 | 4 | 5 | 4 | 5 | 5 | Phone/WhatsApp life | "You send good morning to the family group every day. In six years, not one for me." He: "Check your phone. This one is only for you." She melts: "So sweet!" Then reads: "Forwarded many times." (punch sharpened 2026-12-22) | done |
 | 55 | pass | 22 | 5 | 4 | 4 | 4 | 5 | Phone/WhatsApp life | He laughs at his phone. "Show me." It is a meme about wives. Silence. She forwards it to his mother. | done |
 | 4 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Logical husband vs emotional wife | "Do I look fat in this?" He takes 0.5 seconds too long. Freeze frame: "0.5 seconds." | done |
+| 93 | pass | 22 | 4 | 4 | 4 | 5 | 5 | Me vs my wife | Packing for Goa. Me: one small backpack. My wife: three suitcases, he laughs. "Did you pack my toothbrush? My charger? My pants?" She: "The third suitcase is yours." (tightened 2026-12-23) | done |
+| 98 | pass | 22 | 4 | 4 | 4 | 5 | 5 | Me vs my wife | "Five minutes." Me: 5 minutes. My wife: 50 minutes, and I complain. Then: "Coming, just one over left." She: "Your one over is the whole match." (the joke turns on him) | new |
+| 96 | pass | 20 | 4 | 4 | 4 | 4 | 4 | Me vs my wife | Me driving, wife in the passenger seat: "Bike! Speed breaker! Slow! LEFT!" Wife driving, me in the passenger seat: completely silent. Because I'm on the phone to the insurance agent. (needs a new car room) | new |
 | 20 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Home fights | She sends 5 grocery items; he brings 2 of them and a power bank. | new |
 | 61 | pass | 22 | 4 | 5 | 4 | 5 | 4 | Logical husband vs emotional wife | "Let's go to Goa for New Year!" He opens the hotel prices. They watch Goa fireworks on YouTube. | new |
 | 9 | pass | 21 | 5 | 4 | 4 | 4 | 4 | Logical husband vs emotional wife | "Guess what happened today?" He guesses right first try and ruins the whole story. | new |
@@ -37,6 +72,25 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 33 | pass | 18 | 4 | 4 | 3 | 3 | 4 | Double meaning (clean reveal) | "Take out the trash." He looks at her brother on the sofa. | new |
 | 49 | pass | 18 | 4 | 4 | 3 | 3 | 4 | Misheard words | "Let's have a baby..." He freezes, eyes wide. "...corn manchurian. I'm ordering." | new |
 | 34 | pass | 17 | 4 | 4 | 3 | 3 | 3 | Double meaning (clean reveal) | "Let's do it tonight, I'm so excited!" Reveal: filing income tax at midnight. | new |
+| 70 | fail: stock (both meet at the fridge at midnight) | 16 | 2 | 4 | 2 | 5 | 3 | New Year | Jan 1 diet together. Midnight: both meet at the fridge, each holding a gulab jamun. | new |
+| 71 | fail: well-known forward | 16 | 2 | 5 | 1 | 4 | 4 | Married-life truths | "If I die, will you marry again?" "No." "Why?" "Once is enough." | new |
+| 72 | fail: repeats #54 | 17 | 3 | 4 | 2 | 5 | 3 | Then vs now | Newlyweds: "Cold? Take my jacket." 10 years later: "Cold? Blanket's on the top shelf. Goodnight." | new |
+| 73 | fail: stock (sale savings) | 15 | 2 | 4 | 1 | 5 | 3 | Shopping | Year-end sale: "I saved 4,000 today!" "How much did you spend?" | new |
+| 88 | fail: guessable (he is calm, she overreacts) | 17 | 2 | 4 | 3 | 5 | 3 | Me vs my wife | Split screen, "Cockroach in the kitchen". Me: faints. Her: slippers. | new |
+| 89 | fail: stock (road trip directions) | 16 | 2 | 4 | 2 | 5 | 3 | Me vs my wife | Split screen, "Asking for directions": he never asks, she asks everyone. | new |
+| 83 | fail: guessable (rich/handsome/loyal triangle variant) | 18 | 3 | 4 | 3 | 5 | 4 | Chart / types-of | Venn of "romantic / practical / cheap": husbands exist only in one circle. | new |
+| 84 | fail: stock (bar chart of who works more) | 16 | 2 | 4 | 2 | 5 | 3 | Chart / types-of | Bar chart: her work vs his work, his bar is tiny. | new |
+| 75 | fail: victim muddled, two steps | 15 | 3 | 3 | 3 | 3 | 3 | Festival / season | "Let's put up a Christmas tree!" "We don't even celebrate Christmas." "Neither does Amazon, but they have a sale." | new |
+| 76 | fail: guessable (then vs now New Year) | 17 | 2 | 4 | 2 | 5 | 4 | Then vs now | Newlyweds Dec 31: "Let's stay up till midnight!" 10 years later, 10 PM: "Wake me up if anything happens." | new |
+| 77 | fail: no punchline | 15 | 2 | 3 | 3 | 5 | 2 | Kitchen / winter | "Who drank my tea?" "It was cold anyway." "I left it for two minutes!" "It's December." | new |
+| 78 | fail: guessable (search-history gag is common) | 18 | 3 | 4 | 3 | 4 | 4 | Phone/WhatsApp life | She grabs his phone, he panics. His search history: "how to make wife happy without spending money". | new |
+| 79 | fail: guessable (he ignores news for cricket) | 17 | 3 | 4 | 2 | 4 | 4 | Cricket | Last over. "I have something important to tell you." "After this over." "I'm pregnant." "Wait, free hit!" | new |
+| 90 | fail: stock (man flu) | 17 | 2 | 4 | 2 | 5 | 4 | Me vs my wife | Me at 99°F: "Call my mother, write my will." My wife at 102°F: cooks, packs tiffin, "It's just a cold." | new |
+| 91 | fail: stock (phone torch) | 17 | 2 | 5 | 2 | 4 | 4 | Me vs my wife | Me: "Where's my wallet?" from the sofa; she finds it in my pocket. Her: "Where's my phone?" using its torch to search. | new |
+| 92 | fail: guessable (buys from the first shop) | 16 | 2 | 4 | 2 | 5 | 3 | Me vs my wife | Shopping: me, one shirt in 4 minutes. My wife: 14 shops, 3 hours, buys the one from the first shop. | new |
+| 94 | fail: observation, Su 3 | 18 | 3 | 4 | 3 | 4 | 4 | Me vs my wife | Me: forget our anniversary. My wife: remembers what I said on 14 Feb 2016 at 7:42 PM. "That's not memory, that's evidence." | new |
+| 95 | fail: round-two ending is guessable | 18 | 3 | 4 | 3 | 5 | 3 | Me vs my wife | After a fight, me: asleep in 2 minutes. My wife: awake till 3 AM, wakes me: "And ANOTHER thing." "Is this the same fight?" | new |
+| 97 | fail: well-known ("just something simple") | 16 | 2 | 4 | 2 | 5 | 3 | Me vs my wife | Guests coming. Me: buy chips. My wife: nine dishes, clean house, "Sorry, nothing special, just simple food." | new |
 | 58 | fail: guessable | 20 | 3 | 4 | 3 | 5 | 5 | Married-life truths | Wedding season: he is ready in 3 minutes, she takes 3 hours, then makes him change his shirt to match her saree. | new |
 | 60 | fail: guessable (she stays long) | 20 | 3 | 4 | 3 | 5 | 5 | Festival / in-laws | "Your mother is coming for Pongal, just 2 days." Day 40: she has rearranged the kitchen. | new |
 | 37 | done (pre-gate) | 19 | 3 | 5 | 3 | 4 | 4 | Double meaning (clean reveal) | "Harder! Push harder!" Reveal: he is opening a pickle jar. | done |

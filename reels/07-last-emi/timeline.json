@@ -1,0 +1,269 @@
+{
+  "title": "Say it again",
+  "fps": 30,
+  "duration_seconds": 16.82,
+  "timing_source": "retimed from dialogue_raw.wav",
+  "room": "living",
+  "cast": {
+    "husband": {
+      "spot": "seat_left"
+    },
+    "wife": {
+      "spot": "seat_right"
+    }
+  },
+  "opening": {
+    "husband": {
+      "face": "neutral",
+      "pose": "phone",
+      "prop": "phone",
+      "look": "down"
+    },
+    "wife": {
+      "face": "annoyed",
+      "pose": "crossed"
+    }
+  },
+  "lines": [
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 0.35,
+      "end": 3.45,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "Fifteen years ",
+              "married,",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 1.568,
+          "lines": [
+            [
+              "and not one ",
+              "romantic",
+              " word"
+            ],
+            [
+              "from you.",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "annoyed",
+          "pose": "point"
+        },
+        "husband": {
+          "face": "neutral"
+        }
+      },
+      "beats": [
+        {
+          "card": 2,
+          "husband": {
+            "face": "thinking",
+            "look": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 4.3,
+      "end": 5.84,
+      "cards": [
+        {
+          "at": 4.3,
+          "lines": [
+            [
+              "Okay.",
+              "",
+              ""
+            ],
+            [
+              "",
+              "Close your eyes.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "smug",
+          "pose": "explain",
+          "prop": null,
+          "look": null
+        },
+        "wife": {
+          "face": "shocked",
+          "pose": "idle"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.15,
+          "wife": {
+            "face": "sweet",
+            "pose": "idle",
+            "look": "up",
+            "marks": [
+              "blush"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 6.69,
+      "end": 9.79,
+      "cards": [
+        {
+          "at": 6.69,
+          "lines": [
+            [
+              "Today...",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 7.254,
+          "lines": [
+            [
+              "I paid the ",
+              "last EMI",
+              ""
+            ],
+            [
+              "of our home loan.",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "love",
+          "pose": "offer"
+        },
+        "wife": {
+          "face": "sweet",
+          "look": "up"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.6,
+          "wife": {
+            "face": "shocked",
+            "look": null,
+            "marks": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "speaker": "wife",
+      "start": 12.09,
+      "end": 13.37,
+      "cards": [
+        {
+          "at": 12.09,
+          "small": true,
+          "lines": [
+            [
+              "",
+              "Say it again.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "love",
+          "pose": "plead",
+          "marks": [
+            "tear"
+          ]
+        },
+        "husband": {
+          "face": "smug",
+          "pose": "idle",
+          "look": "camera"
+        }
+      }
+    }
+  ],
+  "ending": {
+    "at": 13.82,
+    "lines": [
+      [
+        "Middle-class ",
+        "love language",
+        ""
+      ]
+    ],
+    "acting": {
+      "wife": {
+        "face": "love",
+        "pose": "plead",
+        "marks": [
+          "tear",
+          "hearts"
+        ]
+      },
+      "husband": {
+        "face": "happy",
+        "pose": "shrug",
+        "look": "camera"
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "w1",
+      "card": 2,
+      "kind": "pluck"
+    },
+    {
+      "line": "h1",
+      "at": "end",
+      "offset": 0.1,
+      "kind": "pop"
+    },
+    {
+      "line": "h2",
+      "card": 2,
+      "kind": "rise"
+    },
+    {
+      "line": "h2",
+      "at": "end",
+      "offset": 0.5,
+      "kind": "plink"
+    },
+    {
+      "line": "w2",
+      "at": "end",
+      "offset": 0.2,
+      "kind": "sting"
+    }
+  ]
+}

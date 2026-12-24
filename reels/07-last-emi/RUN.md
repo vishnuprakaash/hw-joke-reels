@@ -1,0 +1,12 @@
+# Reel 07: "Say it again" (toon look, data-driven)
+Look approved by Vishnu on 2026-12-16. Lines and voices: voices.json. Acting, room, captions and sound effects: timeline.json.
+The drawing code is shared with templates/toon-reel; the room picture comes from rooms/living.png.
+
+Easiest: GitHub > Actions > "Make reel" > Run workflow.
+
+By hand (python3 with pillow numpy scipy edge-tts faster-whisper, plus ffmpeg):
+1. Voices:  `python3 make_voices.py` (Gemini, needs GEMINI_API_KEY) or `python3 make_voices.py --engine edge`
+2. Checks:  `python3 check_audio.py && python3 check_transcript.py`
+3. Fit picture timing to the voices:  `python3 retime.py dialogue_raw.wav`
+4. Music + SFX + dialogue mix:        `python3 make_audio.py`
+5. Full render:         `python3 render_parallel.py && python3 build_video.py --output 07-last-emi.mp4`

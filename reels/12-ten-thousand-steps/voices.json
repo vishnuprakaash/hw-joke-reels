@@ -1,0 +1,32 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "lines": [
+    {
+      "speaker": "husband",
+      "style": "Say bursting with pride and excitement, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Look! Ten thousand steps today!"
+    },
+    {
+      "speaker": "wife",
+      "style": "Say flat and doubtful, not impressed, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "You didn't even leave the house."
+    },
+    {
+      "speaker": "husband",
+      "style": "Say exasperated, complaining, more worn out with each item, stressing the word other, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Exactly! You wanted water. Then your charger. Then the other charger."
+    },
+    {
+      "speaker": "wife",
+      "style": "Say very sweetly and proudly, smiling, as if she did him a big favour, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "You're welcome."
+    }
+  ]
+}
