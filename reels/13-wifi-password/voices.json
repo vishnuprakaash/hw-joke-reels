@@ -10,33 +10,23 @@
   "lines": [
     {
       "speaker": "husband",
-      "style": "Say puzzled and a little annoyed, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
-      "text": "Did you change the Wi-Fi password?"
+      "style": "Say casual, mildly curious, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "What's the new Wi-Fi password?"
     },
     {
       "speaker": "wife",
       "style": "Say cool and pointed, still upset with him, at a brisk natural pace, no long pauses, Indian English accent",
-      "text": "Yes. It's what you should have said last night."
+      "text": "The password is: I am sorry."
     },
     {
       "speaker": "husband",
-      "style": "Say clueless but hopeful, as a guess, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
-      "text": "Good night?"
-    },
-    {
-      "speaker": "wife",
-      "style": "Say flat and cold, like a computer error message, at a brisk natural pace, no long pauses, Indian English accent",
-      "text": "Wrong password."
-    },
-    {
-      "speaker": "husband",
-      "style": "Say small and nervous, giving in, as a question, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "style": "Say confused, reading it back as a question, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
       "text": "I am sorry?"
     },
     {
       "speaker": "wife",
-      "style": "Say in a flat, unimpressed voice, at a brisk natural pace, no long pauses, Indian English accent",
-      "text": "Capital S."
+      "style": "Say flat and firm, like an order, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Louder."
     }
   ]
 }

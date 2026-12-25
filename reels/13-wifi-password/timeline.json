@@ -28,18 +28,18 @@
       "id": "h1",
       "speaker": "husband",
       "start": 0.35,
-      "end": 2.55,
+      "end": 2.35,
       "cards": [
         {
           "at": 0.35,
           "lines": [
             [
-              "Did you change",
+              "What's the new",
               "",
               ""
             ],
             [
-              "the ",
+              "",
               "Wi-Fi password?",
               ""
             ]
@@ -72,35 +72,20 @@
     {
       "id": "w1",
       "speaker": "wife",
-      "start": 3.4,
-      "end": 6.421,
+      "start": 3.2,
+      "end": 5.97,
       "cards": [
         {
-          "at": 3.44,
+          "at": 3.2,
           "lines": [
             [
-              "",
-              "Yes.",
-              ""
-            ]
-          ]
-        },
-        {
-          "at": 4.55,
-          "lines": [
-            [
-              "It's what you",
+              "The password is:",
               "",
               ""
             ],
             [
               "",
-              "should have said",
-              ""
-            ],
-            [
-              "last night.",
-              "",
+              "I am sorry.",
               ""
             ]
           ]
@@ -118,25 +103,13 @@
       },
       "beats": [
         {
-          "card": 1,
+          "after": 0.9,
           "wife": {
             "face": "annoyed",
             "pose": "point"
           },
           "husband": {
-            "face": "nervous"
-          }
-        },
-        {
-          "at_end": 0.05,
-          "husband": {
-            "face": "thinking",
-            "pose": "scratch",
-            "look": "up"
-          },
-          "wife": {
-            "face": "deadpan",
-            "pose": "hips"
+            "face": "thinking"
           }
         }
       ]
@@ -144,88 +117,11 @@
     {
       "id": "h2",
       "speaker": "husband",
-      "start": 7.271,
-      "end": 8.241,
+      "start": 6.82,
+      "end": 7.8,
       "cards": [
         {
-          "at": 7.271,
-          "lines": [
-            [
-              "",
-              "Good night?",
-              ""
-            ]
-          ]
-        }
-      ],
-      "acting": {
-        "husband": {
-          "face": "excited",
-          "pose": "phone",
-          "prop": "phone",
-          "look": null,
-          "marks": [
-            "question"
-          ]
-        }
-      },
-      "beats": [
-        {
-          "at_end": 0.1,
-          "wife": {
-            "face": "deadpan",
-            "pose": "crossed",
-            "look": "camera"
-          }
-        }
-      ]
-    },
-    {
-      "id": "w2",
-      "speaker": "wife",
-      "start": 9.091,
-      "end": 10.404,
-      "cards": [
-        {
-          "at": 9.091,
-          "lines": [
-            [
-              "",
-              "Wrong password.",
-              ""
-            ]
-          ]
-        }
-      ],
-      "acting": {
-        "wife": {
-          "face": "deadpan",
-          "pose": "crossed",
-          "look": null
-        },
-        "husband": {
-          "face": "shocked",
-          "marks": []
-        }
-      },
-      "beats": [
-        {
-          "at_end": 0.1,
-          "husband": {
-            "face": "guilty",
-            "look": "away"
-          }
-        }
-      ]
-    },
-    {
-      "id": "h3",
-      "speaker": "husband",
-      "start": 11.254,
-      "end": 12.234,
-      "cards": [
-        {
-          "at": 11.254,
+          "at": 6.82,
           "lines": [
             [
               "I am ",
@@ -237,38 +133,37 @@
       ],
       "acting": {
         "husband": {
-          "face": "guilty",
-          "pose": "plead",
-          "prop": null,
-          "look": null
+          "face": "thinking",
+          "pose": "phone",
+          "prop": "phone",
+          "look": null,
+          "marks": [
+            "question"
+          ]
         },
         "wife": {
-          "face": "neutral"
+          "face": "smug",
+          "pose": "crossed"
         }
       },
       "beats": [
         {
-          "at_end": 0.5,
-          "wife": {
-            "face": "sweet",
-            "pose": "idle"
+          "at_end": 0.4,
+          "husband": {
+            "face": "happy",
+            "look": "down",
+            "marks": []
           }
         },
         {
-          "at_end": 0.9,
-          "husband": {
-            "face": "happy",
-            "pose": "phone",
-            "prop": "phone",
-            "look": "down"
+          "at_end": 1.1,
+          "wife": {
+            "face": "smug",
+            "look": "camera"
           }
         },
         {
           "at_end": 1.6,
-          "wife": {
-            "face": "deadpan",
-            "pose": "crossed"
-          },
           "husband": {
             "face": "nervous",
             "look": null
@@ -277,17 +172,17 @@
       ]
     },
     {
-      "id": "w3",
+      "id": "w2",
       "speaker": "wife",
-      "start": 14.534,
-      "end": 15.829,
+      "start": 10.1,
+      "end": 11.04,
       "cards": [
         {
-          "at": 14.534,
+          "at": 10.1,
           "lines": [
             [
               "",
-              "Capital S.",
+              "Louder.",
               ""
             ]
           ]
@@ -326,7 +221,7 @@
     }
   ],
   "ending": {
-    "at": 16.279,
+    "at": 11.49,
     "lines": [
       [
         "Wi-Fi: ",
@@ -358,29 +253,19 @@
   },
   "sfx": [
     {
-      "line": "h1",
-      "at": "start",
-      "offset": 0.4,
-      "kind": "pluck"
-    },
-    {
       "line": "w1",
-      "card": 1,
+      "at": "start",
+      "offset": 0.9,
       "kind": "pop"
     },
     {
-      "line": "w2",
-      "at": "start",
-      "kind": "thud"
-    },
-    {
-      "line": "h3",
+      "line": "h2",
       "at": "end",
-      "offset": 0.5,
+      "offset": 0.4,
       "kind": "plink"
     },
     {
-      "line": "w3",
+      "line": "w2",
       "at": "end",
       "offset": 0.1,
       "kind": "sting"
@@ -390,6 +275,6 @@
       "kind": "pop"
     }
   ],
-  "duration_seconds": 19.28,
+  "duration_seconds": 14.49,
   "timing_source": "retimed from dialogue_raw.wav"
 }

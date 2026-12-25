@@ -116,8 +116,9 @@
         "maxw": 0.26,
         "color": "#2a5bd7",
         "show": {
-          "line": "w1",
-          "card": 0
+          "line": "h1",
+          "card": 0,
+          "offset": 1.3
         }
       },
       {
@@ -129,9 +130,9 @@
         "maxw": 0.26,
         "color": "#159a4c",
         "show": {
-          "line": "w1",
+          "line": "h1",
           "card": 0,
-          "offset": 0.5
+          "offset": 1.6
         }
       },
       {
@@ -143,9 +144,9 @@
         "maxw": 0.26,
         "color": "#d62f4f",
         "show": {
-          "line": "w1",
+          "line": "h1",
           "card": 0,
-          "offset": 1.0
+          "offset": 1.9
         }
       },
       {
@@ -156,7 +157,7 @@
         "size": 64,
         "show": {
           "line": "w1",
-          "card": 1,
+          "card": 0,
           "offset": 0.2
         },
         "hide": {
@@ -255,25 +256,10 @@
       "id": "w1",
       "speaker": "wife",
       "start": 3.208,
-      "end": 7.834,
+      "end": 4.998,
       "cards": [
         {
-          "at": 3.248,
-          "lines": [
-            [
-              "EMI, groceries,",
-              "",
-              ""
-            ],
-            [
-              "",
-              "my shopping...",
-              ""
-            ]
-          ]
-        },
-        {
-          "at": 6.28,
+          "at": 3.208,
           "lines": [
             [
               "What's that",
@@ -290,40 +276,29 @@
       ],
       "acting": {
         "wife": {
-          "face": "happy",
+          "face": "thinking",
           "pose": "point",
-          "look": "up"
+          "look": "up",
+          "marks": [
+            "question"
+          ]
         },
         "husband": {
-          "face": "neutral",
+          "face": "excited",
           "pose": "crossed",
           "look": null
         }
       },
-      "beats": [
-        {
-          "card": 1,
-          "wife": {
-            "face": "thinking",
-            "pose": "point",
-            "marks": [
-              "question"
-            ]
-          },
-          "husband": {
-            "face": "excited"
-          }
-        }
-      ]
+      "beats": []
     },
     {
       "id": "h2",
       "speaker": "husband",
-      "start": 8.684,
-      "end": 11.715,
+      "start": 5.848,
+      "end": 8.878,
       "cards": [
         {
-          "at": 8.724,
+          "at": 5.888,
           "lines": [
             [
               "That one is",
@@ -338,7 +313,7 @@
           ]
         },
         {
-          "at": 10.6,
+          "at": 7.76,
           "lines": [
             [
               "My evening ",
@@ -393,11 +368,11 @@
     {
       "id": "w2",
       "speaker": "wife",
-      "start": 14.015,
-      "end": 15.516,
+      "start": 11.178,
+      "end": 12.679,
       "cards": [
         {
-          "at": 14.015,
+          "at": 11.178,
           "lines": [
             [
               "Chai is in",
@@ -446,7 +421,7 @@
     }
   ],
   "ending": {
-    "at": 15.966,
+    "at": 13.129,
     "lines": [
       [
         "My share: ",
@@ -480,7 +455,7 @@
     },
     {
       "line": "w1",
-      "card": 1,
+      "card": 0,
       "kind": "pluck"
     },
     {
@@ -505,6 +480,6 @@
       "kind": "pop"
     }
   ],
-  "duration_seconds": 18.97,
+  "duration_seconds": 16.13,
   "timing_source": "retimed from dialogue_raw.wav"
 }
