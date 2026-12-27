@@ -1,0 +1,680 @@
+{
+  "title": "Did you lock the door?",
+  "fps": 30,
+  "room": "bedroom",
+  "cast": {
+    "husband": {
+      "spot": "seat_left"
+    },
+    "wife": {
+      "spot": "seat_right"
+    }
+  },
+  "opening": {
+    "husband": {
+      "face": "neutral",
+      "pose": "phone",
+      "prop": "phone",
+      "look": "down"
+    },
+    "wife": {
+      "face": "thinking",
+      "pose": "idle"
+    }
+  },
+  "lines": [
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 0.35,
+      "end": 1.763,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "Did you ",
+              "lock",
+              ""
+            ],
+            [
+              "the door?",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "neutral",
+          "pose": "phone",
+          "prop": "phone",
+          "look": "down"
+        },
+        "wife": {
+          "face": "thinking",
+          "pose": "idle",
+          "look": null
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 2.163,
+      "end": 3.671,
+      "cards": [
+        {
+          "at": 2.163,
+          "lines": [
+            [
+              "Yes, ",
+              "I did.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "deadpan"
+        },
+        "wife": {
+          "face": "neutral"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.4
+    },
+    {
+      "id": "w2",
+      "speaker": "wife",
+      "start": 4.221,
+      "end": 5.34,
+      "cards": [
+        {
+          "at": 4.221,
+          "lines": [
+            [
+              "And ",
+              "the gas?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "annoyed",
+          "look": "camera"
+        },
+        "wife": {
+          "face": "thinking",
+          "pose": "chin"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.55
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 5.74,
+      "end": 9.136,
+      "cards": [
+        {
+          "at": 5.78,
+          "lines": [
+            [
+              "",
+              "Yes!",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 6.62,
+          "lines": [
+            [
+              "Ten years, the ",
+              "same",
+              ""
+            ],
+            [
+              "questions every night!",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "annoyed",
+          "pose": "hands_up",
+          "prop": null,
+          "look": null
+        },
+        "wife": {
+          "face": "shocked",
+          "pose": "idle"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "wife": {
+            "face": "annoyed"
+          },
+          "husband": {
+            "pose": "explain"
+          }
+        },
+        {
+          "at_end": 0.1,
+          "wife": {
+            "face": "deadpan",
+            "pose": "crossed"
+          }
+        }
+      ],
+      "gap_before": 0.4
+    },
+    {
+      "id": "w3",
+      "speaker": "wife",
+      "start": 9.936,
+      "end": 12.692,
+      "cards": [
+        {
+          "at": 9.936,
+          "lines": [
+            [
+              "And when I go to",
+              "",
+              ""
+            ],
+            [
+              "my ",
+              "mother's?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "thinking",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "smug",
+          "pose": "hips"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.8
+    },
+    {
+      "id": "h3",
+      "speaker": "husband",
+      "start": 13.292,
+      "end": 16.387,
+      "cards": [
+        {
+          "at": 13.292,
+          "lines": [
+            [
+              "Then I will finally",
+              "",
+              ""
+            ],
+            [
+              "",
+              "sleep in peace!",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "excited",
+          "pose": "hands_up"
+        },
+        "wife": {
+          "face": "shocked"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.05,
+          "wife": {
+            "face": "annoyed",
+            "pose": "crossed"
+          },
+          "husband": {
+            "face": "smug",
+            "pose": "crossed"
+          }
+        }
+      ],
+      "gap_before": 0.6
+    },
+    {
+      "id": "w4",
+      "speaker": "wife",
+      "start": 19.787,
+      "end": 22.428,
+      "cards": [
+        {
+          "at": 19.827,
+          "lines": [
+            [
+              "Hello? ",
+              "It's midnight!",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 21.76,
+          "lines": [
+            [
+              "",
+              "What happened?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sad"
+        },
+        "wife": {
+          "face": "shocked",
+          "pose": "call",
+          "prop": "phone",
+          "marks": [
+            "exclaim"
+          ],
+          "no_marks": [],
+          "look": null
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "wife": {
+            "face": "nervous",
+            "marks": []
+          }
+        }
+      ],
+      "gap_before": 3.4
+    },
+    {
+      "id": "h4",
+      "speaker": "husband",
+      "start": 23.028,
+      "end": 25.077,
+      "cards": [
+        {
+          "at": 23.028,
+          "lines": [
+            [
+              "I ",
+              "can't sleep.",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 24.394,
+          "lines": [
+            [
+              "",
+              "Ask me.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sad",
+          "look": "down"
+        },
+        "wife": {
+          "face": "nervous"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "wife": {
+            "face": "thinking"
+          },
+          "husband": {
+            "face": "guilty",
+            "look": null
+          }
+        }
+      ],
+      "gap_before": 0.6
+    },
+    {
+      "id": "w5",
+      "speaker": "wife",
+      "start": 25.577,
+      "end": 26.702,
+      "cards": [
+        {
+          "at": 25.577,
+          "lines": [
+            [
+              "Ask you ",
+              "what?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "guilty"
+        },
+        "wife": {
+          "face": "thinking",
+          "marks": [
+            "question"
+          ]
+        }
+      },
+      "beats": [],
+      "gap_before": 0.5
+    },
+    {
+      "id": "h5",
+      "speaker": "husband",
+      "start": 27.302,
+      "end": 28.928,
+      "cards": [
+        {
+          "at": 27.302,
+          "lines": [
+            [
+              "What you ask me",
+              "",
+              ""
+            ],
+            [
+              "",
+              "every night.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sad",
+          "look": "away",
+          "marks": [
+            "blush"
+          ]
+        },
+        "wife": {
+          "face": "neutral",
+          "marks": []
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.05,
+          "wife": {
+            "face": "sweet",
+            "marks": [
+              "hearts"
+            ]
+          },
+          "husband": {
+            "face": "sweet",
+            "look": null
+          }
+        }
+      ],
+      "gap_before": 0.6
+    },
+    {
+      "id": "w6",
+      "speaker": "wife",
+      "start": 29.878,
+      "end": 31.774,
+      "cards": [
+        {
+          "at": 29.878,
+          "lines": [
+            [
+              "Aww! Did you ",
+              "lock",
+              ""
+            ],
+            [
+              "the door?",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sweet",
+          "marks": []
+        },
+        "wife": {
+          "face": "love",
+          "marks": [
+            "tear"
+          ]
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.1,
+          "husband": {
+            "face": "happy",
+            "marks": [
+              "blush"
+            ]
+          }
+        },
+        {
+          "at_end": 0.95,
+          "husband": {
+            "face": "deadpan",
+            "look": "camera",
+            "marks": [],
+            "no_marks": [
+              "blush"
+            ]
+          }
+        },
+        {
+          "at_end": 1.6,
+          "husband": {
+            "face": "shocked",
+            "look": null,
+            "no_marks": []
+          }
+        }
+      ],
+      "gap_before": 0.95
+    },
+    {
+      "id": "h6",
+      "speaker": "husband",
+      "start": 33.974,
+      "end": 34.749,
+      "cards": [
+        {
+          "at": 33.974,
+          "lines": [
+            [
+              "One ",
+              "minute.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "nervous",
+          "look": "away"
+        },
+        "wife": {
+          "face": "sweet",
+          "marks": []
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.05,
+          "husband": {
+            "face": "shocked",
+            "exit": true
+          }
+        },
+        {
+          "at_end": 0.3,
+          "wife": {
+            "face": "shocked"
+          }
+        }
+      ],
+      "gap_before": 2.2
+    }
+  ],
+  "split": {
+    "line": "w4",
+    "lead": 2.75,
+    "card": 1.7,
+    "text": [
+      [
+        "",
+        "3 nights later",
+        ""
+      ],
+      [
+        "She is at her mother's house",
+        "",
+        ""
+      ]
+    ],
+    "rooms": {
+      "husband": "bedroom",
+      "wife": "living"
+    },
+    "opening": {
+      "husband": {
+        "face": "sad",
+        "pose": "call",
+        "prop": "phone",
+        "look": "up"
+      },
+      "wife": {
+        "face": "sweet",
+        "pose": "idle",
+        "prop": "phone",
+        "look": "down",
+        "marks": [
+          "zzz"
+        ],
+        "no_marks": [
+          "blush"
+        ]
+      }
+    }
+  },
+  "ending": {
+    "at": 35.199,
+    "lines": [
+      [
+        "Door: ",
+        "open",
+        ""
+      ],
+      [
+        "",
+        "for 3 nights",
+        ""
+      ]
+    ],
+    "acting": {
+      "wife": {
+        "face": "deadpan",
+        "look": "camera",
+        "pose": "call",
+        "marks": []
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "w2",
+      "at": "start",
+      "kind": "plink"
+    },
+    {
+      "line": "h2",
+      "at": "start",
+      "kind": "rise"
+    },
+    {
+      "line": "h3",
+      "at": "end",
+      "kind": "pluck"
+    },
+    {
+      "line": "w4",
+      "at": "start",
+      "offset": -2.75,
+      "kind": "whoosh"
+    },
+    {
+      "line": "w4",
+      "at": "start",
+      "offset": -1.0,
+      "kind": "ring"
+    },
+    {
+      "line": "w6",
+      "at": "end",
+      "offset": 1.6,
+      "kind": "sting"
+    },
+    {
+      "line": "h6",
+      "at": "end",
+      "offset": 0.1,
+      "kind": "whoosh"
+    },
+    {
+      "line": "h6",
+      "at": "end",
+      "offset": 0.4,
+      "kind": "thud"
+    },
+    {
+      "ending": true,
+      "kind": "pop"
+    }
+  ],
+  "duration_seconds": 38.2,
+  "timing_source": "retimed from dialogue_raw.wav"
+}

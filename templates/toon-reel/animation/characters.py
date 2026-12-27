@@ -57,6 +57,7 @@ POSES = {
     'raise':    dict(near=((160, -10), (136, 110)), far=((-58, 205), (-132, 112))),
     'plead':    dict(near=((6, 96), (110, 120)),   far=((-6, 96), (-110, 120))),
     'oops':     dict(near=(('head', .1, .62), (120, 100)), far=((-62, 232), (-86, 118))),
+    'call':     dict(near=(('head', .98, .2), (150, 60)), far=((-62, 232), (-86, 118))),   # phone at the ear
     'offer':    dict(near=((150, 60), (110, 130)), far=((-62, 232), (-86, 118))),
 }
 PROPS = ('phone', 'ladle', 'cup', 'remote', 'paper', 'rose', 'spoon')
@@ -365,7 +366,7 @@ def draw(who, s):
         sw = 50
     near_sh = (x+f*sw*k, sh_y+20*k); far_sh = (x-f*sw*k, sh_y+20*k)
     pose = s.get('pose', 'idle')
-    over_head = pose in ('scratch', 'facepalm', 'chin', 'oops') or (s.get('pose_prev') in ('scratch', 'facepalm', 'chin', 'oops') and s.get('pose_q', 1) < 1)
+    over_head = pose in ('scratch', 'facepalm', 'chin', 'oops', 'call') or (s.get('pose_prev') in ('scratch', 'facepalm', 'chin', 'oops', 'call') and s.get('pose_q', 1) < 1)
     nh, nb = pose_arm(s, 'near', near_sh, head, hr)
     fh, fb = pose_arm(s, 'far', far_sh, head, hr)
     crossed = pose == 'crossed'
