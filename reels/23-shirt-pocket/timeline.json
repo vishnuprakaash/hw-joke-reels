@@ -1,0 +1,544 @@
+{
+  "title": "The shirt pocket",
+  "fps": 30,
+  "room": "kitchen",
+  "cast": {
+    "husband": {
+      "spot": "left"
+    },
+    "wife": {
+      "spot": "right"
+    }
+  },
+  "opening": {
+    "husband": {
+      "face": "sad",
+      "pose": "slump",
+      "look": "down"
+    },
+    "wife": {
+      "face": "neutral",
+      "pose": "idle"
+    }
+  },
+  "lines": [
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 0.35,
+      "end": 3.528,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "The fridge is ",
+              "dead.",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 1.788,
+          "lines": [
+            [
+              "And my account",
+              "",
+              ""
+            ],
+            [
+              "is ",
+              "empty.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sad",
+          "pose": "slump",
+          "look": "down"
+        },
+        "wife": {
+          "face": "shocked",
+          "pose": "idle"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "sad",
+            "pose": "shrug",
+            "look": null
+          },
+          "wife": {
+            "face": "sad",
+            "pose": "chin"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 4.078,
+      "end": 5.383,
+      "cards": [
+        {
+          "at": 4.078,
+          "lines": [
+            [
+              "How much",
+              "",
+              ""
+            ],
+            [
+              "do we ",
+              "need?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sad",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "neutral",
+          "pose": "idle"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.55
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 5.833,
+      "end": 6.816,
+      "cards": [
+        {
+          "at": 5.833,
+          "lines": [
+            [
+              "",
+              "Ten thousand.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sad",
+          "pose": "facepalm"
+        },
+        "wife": {
+          "face": "thinking",
+          "pose": "chin"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.2,
+          "wife": {
+            "face": "neutral",
+            "pose": "idle",
+            "walk": "out"
+          }
+        },
+        {
+          "at_end": 1.0,
+          "husband": {
+            "face": "thinking",
+            "pose": "scratch"
+          }
+        },
+        {
+          "at_end": 1.7,
+          "wife": {
+            "face": "smug",
+            "pose": "offer",
+            "prop": "cash",
+            "walk": "in"
+          }
+        },
+        {
+          "at_end": 2.2,
+          "husband": {
+            "face": "shocked",
+            "pose": "lean_back"
+          }
+        }
+      ],
+      "gap_before": 0.45
+    },
+    {
+      "id": "w2",
+      "speaker": "wife",
+      "start": 9.716,
+      "end": 11.319,
+      "cards": [
+        {
+          "at": 9.756,
+          "lines": [
+            [
+              "Here.",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 10.51,
+          "lines": [
+            [
+              "",
+              "Ten thousand.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "shocked",
+          "pose": "lean_back"
+        },
+        "wife": {
+          "face": "smug",
+          "pose": "offer",
+          "prop": "cash"
+        }
+      },
+      "beats": [],
+      "gap_before": 2.9
+    },
+    {
+      "id": "h3",
+      "speaker": "husband",
+      "start": 11.869,
+      "end": 13.114,
+      "cards": [
+        {
+          "at": 11.869,
+          "lines": [
+            [
+              "",
+              "Where",
+              " did you"
+            ],
+            [
+              "get this?",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "shocked",
+          "pose": "hands_up"
+        },
+        "wife": {
+          "face": "nervous",
+          "pose": "offer",
+          "look": "away"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.55
+    },
+    {
+      "id": "w3",
+      "speaker": "wife",
+      "start": 13.914,
+      "end": 16.813,
+      "cards": [
+        {
+          "at": 13.914,
+          "lines": [
+            [
+              "From your ",
+              "shirt pocket.",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 15.581,
+          "lines": [
+            [
+              "Little by little.",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "neutral",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "guilty",
+          "pose": "oops",
+          "prop": null,
+          "look": "down"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "deadpan",
+            "pose": "crossed"
+          },
+          "wife": {
+            "face": "guilty",
+            "pose": "plead",
+            "look": null
+          }
+        }
+      ],
+      "gap_before": 0.8
+    },
+    {
+      "id": "h4",
+      "speaker": "husband",
+      "start": 17.913,
+      "end": 18.605,
+      "cards": [
+        {
+          "at": 17.913,
+          "lines": [
+            [
+              "",
+              "I know.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "neutral",
+          "pose": "crossed",
+          "gesture": false
+        },
+        "wife": {
+          "face": "guilty",
+          "pose": "plead"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.1,
+          "wife": {
+            "face": "shocked",
+            "pose": "lean_back",
+            "move": "jump"
+          }
+        }
+      ],
+      "gap_before": 1.1
+    },
+    {
+      "id": "w4",
+      "speaker": "wife",
+      "start": 19.105,
+      "end": 20.12,
+      "cards": [
+        {
+          "at": 19.105,
+          "lines": [
+            [
+              "You ",
+              "know?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "smug",
+          "pose": "crossed"
+        },
+        "wife": {
+          "face": "shocked",
+          "pose": "hands_up"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.5
+    },
+    {
+      "id": "h5",
+      "speaker": "husband",
+      "start": 20.82,
+      "end": 22.477,
+      "cards": [
+        {
+          "at": 20.82,
+          "lines": [
+            [
+              "That is why I",
+              "",
+              ""
+            ],
+            [
+              "",
+              "keep",
+              " money there."
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sweet",
+          "pose": "heart"
+        },
+        "wife": {
+          "face": "shocked",
+          "pose": "idle"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.1,
+          "husband": {
+            "face": "sweet",
+            "pose": "idle"
+          },
+          "wife": {
+            "face": "love",
+            "pose": "heart",
+            "marks": [
+              "blush",
+              "tear"
+            ]
+          }
+        }
+      ],
+      "gap_before": 0.7
+    },
+    {
+      "id": "w5",
+      "speaker": "wife",
+      "start": 24.377,
+      "end": 25.911,
+      "cards": [
+        {
+          "at": 24.377,
+          "lines": [
+            [
+              "Then keep ",
+              "more.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sweet",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "smug",
+          "pose": "point",
+          "marks": []
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.1,
+          "husband": {
+            "face": "shocked",
+            "pose": "oops",
+            "look": "camera",
+            "move": "jump"
+          },
+          "wife": {
+            "face": "smug",
+            "pose": "hips"
+          }
+        }
+      ],
+      "gap_before": 1.9
+    }
+  ],
+  "ending": {
+    "at": 26.361,
+    "lines": [
+      [
+        "Fridge: fixed",
+        "",
+        ""
+      ],
+      [
+        "His pocket: ",
+        "empty again",
+        ""
+      ]
+    ],
+    "acting": {
+      "husband": {
+        "face": "deadpan",
+        "pose": "slump",
+        "look": "camera"
+      },
+      "wife": {
+        "face": "happy",
+        "pose": "phone",
+        "prop": "cash",
+        "look": "camera",
+        "walk": "home"
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "h2",
+      "at": "end",
+      "kind": "thud"
+    },
+    {
+      "line": "w2",
+      "at": "start",
+      "offset": -0.8,
+      "kind": "rise"
+    },
+    {
+      "line": "w3",
+      "at": "start",
+      "kind": "plink"
+    },
+    {
+      "line": "w4",
+      "at": "start",
+      "offset": -0.4,
+      "kind": "sting"
+    },
+    {
+      "line": "w5",
+      "at": "start",
+      "offset": -0.3,
+      "kind": "pluck"
+    },
+    {
+      "ending": true,
+      "kind": "pop"
+    }
+  ],
+  "duration_seconds": 29.36,
+  "timing_source": "retimed from dialogue_raw.wav"
+}

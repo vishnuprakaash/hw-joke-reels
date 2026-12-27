@@ -1,0 +1,82 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "batch_style": {
+    "wife": "Say each line like a real Indian wife talking to her husband at home, lively and expressive, at a brisk natural pace, no long pauses, Indian English accent",
+    "husband": "Say each line like a real Indian husband talking to his wife at home, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent"
+  },
+  "lines": [
+    {
+      "speaker": "wife",
+      "tag": "sweet, asking",
+      "style": "Say sweet, asking, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "What should I cook today?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "bored, not looking up",
+      "style": "Say bored, not looking up, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Anything."
+    },
+    {
+      "speaker": "wife",
+      "tag": "annoyed, firm",
+      "style": "Say annoyed, firm, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "No \"anything\"! Tell me one dish."
+    },
+    {
+      "speaker": "husband",
+      "tag": "excited",
+      "style": "Say excited, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Okay. Biryani!"
+    },
+    {
+      "speaker": "wife",
+      "tag": "dismissing",
+      "style": "Say dismissing, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Too heavy."
+    },
+    {
+      "speaker": "husband",
+      "tag": "hopeful",
+      "style": "Say hopeful, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Dosa?"
+    },
+    {
+      "speaker": "wife",
+      "tag": "dismissing",
+      "style": "Say dismissing, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "We had dosa yesterday."
+    },
+    {
+      "speaker": "husband",
+      "tag": "giving up",
+      "style": "Say giving up, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Fine! You decide."
+    },
+    {
+      "speaker": "wife",
+      "tag": "pleased, bright",
+      "style": "Say pleased, bright, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Okay! Lemon rice."
+    },
+    {
+      "speaker": "husband",
+      "tag": "hungry, polite",
+      "style": "Say hungry, polite, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Good. How long will it take?"
+    },
+    {
+      "speaker": "wife",
+      "tag": "calm, casual",
+      "style": "Say calm, casual, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "It is ready."
+    }
+  ]
+}

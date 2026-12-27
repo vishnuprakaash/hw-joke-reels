@@ -1,0 +1,76 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "batch_style": {
+    "wife": "Say each line like a real Indian wife talking to her husband at home, lively and expressive, at a brisk natural pace, no long pauses, Indian English accent",
+    "husband": "Say each line like a real Indian husband talking to his wife at home, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent"
+  },
+  "lines": [
+    {
+      "speaker": "husband",
+      "tag": "cheerful",
+      "style": "Say cheerful, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Smile!"
+    },
+    {
+      "speaker": "wife",
+      "tag": "horrified",
+      "style": "Say horrified, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "No, no! Delete it!"
+    },
+    {
+      "speaker": "husband",
+      "tag": "patient",
+      "style": "Say patient, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "One more. Smile!"
+    },
+    {
+      "speaker": "wife",
+      "tag": "upset",
+      "style": "Say upset, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "My face looks so round! Delete it!"
+    },
+    {
+      "speaker": "husband",
+      "tag": "flat, obedient",
+      "style": "Say flat, obedient, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Deleted."
+    },
+    {
+      "speaker": "wife",
+      "tag": "sad, complaining",
+      "style": "Say sad, complaining, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "You don't have one good photo of me."
+    },
+    {
+      "speaker": "husband",
+      "tag": "soft, a little shy",
+      "style": "Say soft, a little shy, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "I have four hundred."
+    },
+    {
+      "speaker": "wife",
+      "tag": "melting, delighted",
+      "style": "Say melting, delighted, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Four hundred? Of me?"
+    },
+    {
+      "speaker": "wife",
+      "tag": "confused, suspicious",
+      "style": "Say confused, suspicious, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Why am I sleeping in all of them?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "calm, honest",
+      "style": "Say calm, honest, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "That is the only time you don't say delete."
+    }
+  ]
+}
