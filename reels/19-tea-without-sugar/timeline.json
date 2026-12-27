@@ -1,0 +1,569 @@
+{
+  "title": "Tea without sugar",
+  "fps": 30,
+  "room": "kitchen",
+  "cast": {
+    "husband": {
+      "spot": "left"
+    },
+    "wife": {
+      "spot": "right"
+    }
+  },
+  "opening": {
+    "husband": {
+      "face": "guilty",
+      "pose": "idle"
+    },
+    "wife": {
+      "face": "annoyed",
+      "pose": "turn_away",
+      "look": "away"
+    }
+  },
+  "lines": [
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 0.35,
+      "end": 1.929,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "I am ",
+              "not talking",
+              ""
+            ],
+            [
+              "to you today.",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "guilty",
+          "pose": "oops"
+        },
+        "wife": {
+          "face": "angry",
+          "pose": "turn_away",
+          "look": "away"
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 2.429,
+      "end": 3.005,
+      "cards": [
+        {
+          "at": 2.429,
+          "lines": [
+            [
+              "Okay.",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sad",
+          "pose": "slump",
+          "look": "down"
+        },
+        "wife": {
+          "face": "annoyed",
+          "pose": "crossed",
+          "look": "away"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.35,
+          "wife": {
+            "face": "annoyed",
+            "pose": "offer",
+            "prop": "cup",
+            "look": "away",
+            "walk": "in"
+          }
+        },
+        {
+          "at_end": 0.9,
+          "husband": {
+            "face": "shocked",
+            "pose": "idle",
+            "look": null
+          }
+        }
+      ],
+      "gap_before": 0.5
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 4.705,
+      "end": 5.822,
+      "cards": [
+        {
+          "at": 4.705,
+          "lines": [
+            [
+              "You made ",
+              "tea",
+              ""
+            ],
+            [
+              "for me?",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "happy",
+          "pose": "talk1"
+        },
+        "wife": {
+          "face": "deadpan",
+          "pose": "offer",
+          "look": "away"
+        }
+      },
+      "beats": [],
+      "gap_before": 1.7
+    },
+    {
+      "id": "w2",
+      "speaker": "wife",
+      "start": 6.222,
+      "end": 7.21,
+      "cards": [
+        {
+          "at": 6.222,
+          "lines": [
+            [
+              "Yes.",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "wife": {
+          "face": "deadpan",
+          "pose": "offer",
+          "look": null,
+          "gesture": false
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.15,
+          "husband": {
+            "face": "happy",
+            "pose": "offer",
+            "prop": "cup"
+          },
+          "wife": {
+            "face": "annoyed",
+            "pose": "crossed",
+            "prop": null
+          }
+        }
+      ],
+      "gap_before": 0.4
+    },
+    {
+      "id": "h3",
+      "speaker": "husband",
+      "start": 7.81,
+      "end": 9.247,
+      "cards": [
+        {
+          "at": 7.81,
+          "lines": [
+            [
+              "So the ",
+              "fight",
+              ""
+            ],
+            [
+              "is over!",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "excited",
+          "pose": "offer",
+          "move": "jump"
+        },
+        "wife": {
+          "face": "annoyed",
+          "pose": "crossed"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.6
+    },
+    {
+      "id": "w3",
+      "speaker": "wife",
+      "start": 9.647,
+      "end": 11.717,
+      "cards": [
+        {
+          "at": 9.647,
+          "lines": [
+            [
+              "No. It is",
+              "",
+              ""
+            ],
+            [
+              "",
+              "not over.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "nervous",
+          "pose": "offer"
+        },
+        "wife": {
+          "face": "angry",
+          "pose": "stop",
+          "prop": null,
+          "move": "shake"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.4
+    },
+    {
+      "id": "h4",
+      "speaker": "husband",
+      "start": 12.167,
+      "end": 13.5,
+      "cards": [
+        {
+          "at": 12.167,
+          "lines": [
+            [
+              "Then ",
+              "why",
+              " did you"
+            ],
+            [
+              "make my tea?",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "thinking",
+          "pose": "offer"
+        },
+        "wife": {
+          "face": "annoyed",
+          "pose": "hips"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.45
+    },
+    {
+      "id": "w4",
+      "speaker": "wife",
+      "start": 14.0,
+      "end": 16.158,
+      "cards": [
+        {
+          "at": 14.04,
+          "lines": [
+            [
+              "Ten years.",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 15.19,
+          "lines": [
+            [
+              "It is a ",
+              "habit.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "neutral",
+          "pose": "offer"
+        },
+        "wife": {
+          "face": "deadpan",
+          "pose": "shrug",
+          "look": "away"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "love",
+            "pose": "offer"
+          },
+          "wife": {
+            "face": "neutral",
+            "pose": "crossed",
+            "look": "away"
+          }
+        }
+      ],
+      "gap_before": 0.5
+    },
+    {
+      "id": "h5",
+      "speaker": "husband",
+      "start": 16.758,
+      "end": 18.346,
+      "cards": [
+        {
+          "at": 16.758,
+          "lines": [
+            [
+              "Even when angry,",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 17.552,
+          "lines": [
+            [
+              "you ",
+              "care",
+              " for me."
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "love",
+          "pose": "offer"
+        },
+        "wife": {
+          "face": "neutral",
+          "pose": "crossed",
+          "look": "away"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.3,
+          "husband": {
+            "face": "happy",
+            "pose": "phone",
+            "prop": "cup",
+            "look": "down"
+          }
+        },
+        {
+          "at_end": 1.15,
+          "husband": {
+            "face": "shocked",
+            "pose": "lean_back",
+            "look": "down"
+          }
+        },
+        {
+          "at_end": 1.2,
+          "wife": {
+            "face": "smug",
+            "pose": "crossed",
+            "look": null
+          }
+        }
+      ],
+      "gap_before": 0.6
+    },
+    {
+      "id": "h6",
+      "speaker": "husband",
+      "start": 20.146,
+      "end": 21.968,
+      "cards": [
+        {
+          "at": 20.146,
+          "lines": [
+            [
+              "There is ",
+              "no sugar",
+              ""
+            ],
+            [
+              "in this!",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "shocked",
+          "pose": "offer",
+          "look": null
+        },
+        "wife": {
+          "face": "smug",
+          "pose": "crossed"
+        }
+      },
+      "beats": [],
+      "gap_before": 1.8
+    },
+    {
+      "id": "w5",
+      "speaker": "wife",
+      "start": 23.468,
+      "end": 24.858,
+      "cards": [
+        {
+          "at": 23.468,
+          "lines": [
+            [
+              "That is",
+              "",
+              ""
+            ],
+            [
+              "",
+              "the fight.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "shocked",
+          "pose": "lean_back"
+        },
+        "wife": {
+          "face": "smug",
+          "pose": "lean_in",
+          "gesture": false
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.1,
+          "husband": {
+            "face": "guilty",
+            "pose": "slump",
+            "look": "camera"
+          },
+          "wife": {
+            "face": "smug",
+            "pose": "hips",
+            "look": "camera"
+          }
+        }
+      ],
+      "gap_before": 1.5
+    }
+  ],
+  "ending": {
+    "at": 25.308,
+    "lines": [
+      [
+        "Sugar comes back",
+        "",
+        ""
+      ],
+      [
+        "after ",
+        "\"Sorry\"",
+        ""
+      ]
+    ],
+    "acting": {
+      "husband": {
+        "face": "nervous",
+        "pose": "plead",
+        "prop": null,
+        "look": null
+      },
+      "wife": {
+        "face": "smug",
+        "pose": "crossed",
+        "look": "away"
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "h2",
+      "at": "start",
+      "offset": -0.4,
+      "kind": "clink"
+    },
+    {
+      "line": "h3",
+      "at": "start",
+      "kind": "rise"
+    },
+    {
+      "line": "w3",
+      "at": "start",
+      "kind": "thud"
+    },
+    {
+      "line": "h6",
+      "at": "start",
+      "offset": -0.55,
+      "kind": "sting"
+    },
+    {
+      "line": "w5",
+      "at": "start",
+      "offset": -0.6,
+      "kind": "plink"
+    },
+    {
+      "ending": true,
+      "kind": "pop"
+    }
+  ],
+  "duration_seconds": 28.31,
+  "timing_source": "retimed from dialogue_raw.wav"
+}

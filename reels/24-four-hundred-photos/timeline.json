@@ -1,0 +1,572 @@
+{
+  "title": "Four hundred photos",
+  "fps": 30,
+  "room": "living",
+  "cast": {
+    "husband": {
+      "spot": "left"
+    },
+    "wife": {
+      "spot": "right"
+    }
+  },
+  "opening": {
+    "husband": {
+      "face": "happy",
+      "pose": "offer",
+      "prop": "phone"
+    },
+    "wife": {
+      "face": "happy",
+      "pose": "hips",
+      "look": "camera"
+    }
+  },
+  "lines": [
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 0.35,
+      "end": 1.024,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "",
+              "Smile!",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "happy",
+          "pose": "offer",
+          "prop": "phone"
+        },
+        "wife": {
+          "face": "excited",
+          "pose": "hips",
+          "look": "camera"
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 1.924,
+      "end": 4.055,
+      "cards": [
+        {
+          "at": 1.924,
+          "lines": [
+            [
+              "No, no!",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 2.801,
+          "lines": [
+            [
+              "",
+              "Delete it!",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "neutral",
+          "pose": "offer"
+        },
+        "wife": {
+          "face": "shocked",
+          "pose": "lean_in",
+          "look": null,
+          "walk": "in"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "nervous",
+            "pose": "phone"
+          },
+          "wife": {
+            "face": "angry",
+            "pose": "point"
+          }
+        }
+      ],
+      "gap_before": 0.9
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 4.755,
+      "end": 6.598,
+      "cards": [
+        {
+          "at": 4.755,
+          "lines": [
+            [
+              "One more.",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 5.861,
+          "lines": [
+            [
+              "",
+              "Smile!",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "happy",
+          "pose": "offer"
+        },
+        "wife": {
+          "face": "happy",
+          "pose": "heart",
+          "look": "camera",
+          "walk": "home"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.7
+    },
+    {
+      "id": "w2",
+      "speaker": "wife",
+      "start": 7.398,
+      "end": 9.754,
+      "cards": [
+        {
+          "at": 7.398,
+          "lines": [
+            [
+              "My face looks ",
+              "so round!",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 9.04,
+          "lines": [
+            [
+              "",
+              "Delete it!",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "neutral",
+          "pose": "offer"
+        },
+        "wife": {
+          "face": "shocked",
+          "pose": "oops",
+          "look": null
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "wife": {
+            "face": "angry",
+            "pose": "stop",
+            "move": "stomp"
+          }
+        }
+      ],
+      "gap_before": 0.8
+    },
+    {
+      "id": "h3",
+      "speaker": "husband",
+      "start": 10.204,
+      "end": 10.764,
+      "cards": [
+        {
+          "at": 10.204,
+          "lines": [
+            [
+              "",
+              "Deleted.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "deadpan",
+          "pose": "phone",
+          "look": "down",
+          "gesture": false
+        },
+        "wife": {
+          "face": "annoyed",
+          "pose": "crossed"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.3,
+          "wife": {
+            "face": "sad",
+            "pose": "slump",
+            "look": "away"
+          }
+        }
+      ],
+      "gap_before": 0.45
+    },
+    {
+      "id": "w3",
+      "speaker": "wife",
+      "start": 11.664,
+      "end": 14.369,
+      "cards": [
+        {
+          "at": 11.664,
+          "lines": [
+            [
+              "You don't have ",
+              "one",
+              ""
+            ],
+            [
+              "good photo of me.",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "neutral",
+          "pose": "idle",
+          "look": null
+        },
+        "wife": {
+          "face": "sad",
+          "pose": "slump",
+          "look": "down"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.9
+    },
+    {
+      "id": "h4",
+      "speaker": "husband",
+      "start": 15.069,
+      "end": 16.469,
+      "cards": [
+        {
+          "at": 15.069,
+          "lines": [
+            [
+              "I have",
+              "",
+              ""
+            ],
+            [
+              "",
+              "four hundred.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sweet",
+          "pose": "offer",
+          "prop": "phone"
+        },
+        "wife": {
+          "face": "sad",
+          "pose": "idle",
+          "look": null
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.05,
+          "wife": {
+            "face": "shocked",
+            "pose": "idle"
+          }
+        }
+      ],
+      "gap_before": 0.7
+    },
+    {
+      "id": "w4",
+      "speaker": "wife",
+      "start": 16.969,
+      "end": 19.116,
+      "cards": [
+        {
+          "at": 17.009,
+          "lines": [
+            [
+              "Four hundred?",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 18.41,
+          "lines": [
+            [
+              "Of ",
+              "me?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sweet",
+          "pose": "offer"
+        },
+        "wife": {
+          "face": "love",
+          "pose": "heart"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.1,
+          "husband": {
+            "face": "happy",
+            "pose": "idle",
+            "prop": null
+          },
+          "wife": {
+            "face": "happy",
+            "pose": "phone",
+            "prop": "phone",
+            "look": "down"
+          }
+        },
+        {
+          "at_end": 1.0,
+          "wife": {
+            "face": "thinking",
+            "pose": "phone"
+          }
+        },
+        {
+          "at_end": 1.5,
+          "wife": {
+            "face": "shocked",
+            "pose": "phone"
+          }
+        }
+      ],
+      "gap_before": 0.5
+    },
+    {
+      "id": "w5",
+      "speaker": "wife",
+      "start": 21.016,
+      "end": 22.942,
+      "cards": [
+        {
+          "at": 21.016,
+          "lines": [
+            [
+              "Why am I ",
+              "sleeping",
+              ""
+            ],
+            [
+              "in all of them?",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "nervous",
+          "pose": "scratch"
+        },
+        "wife": {
+          "face": "annoyed",
+          "pose": "offer",
+          "prop": "phone",
+          "look": null
+        }
+      },
+      "beats": [],
+      "gap_before": 1.9
+    },
+    {
+      "id": "h5",
+      "speaker": "husband",
+      "start": 24.442,
+      "end": 27.112,
+      "cards": [
+        {
+          "at": 24.482,
+          "lines": [
+            [
+              "That is the ",
+              "only time",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 25.2,
+          "lines": [
+            [
+              "you don't say",
+              "",
+              ""
+            ],
+            [
+              "",
+              "delete.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "deadpan",
+          "pose": "shrug"
+        },
+        "wife": {
+          "face": "annoyed",
+          "pose": "offer"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.1,
+          "husband": {
+            "face": "sweet",
+            "pose": "hips"
+          },
+          "wife": {
+            "face": "guilty",
+            "pose": "oops",
+            "look": "camera",
+            "marks": [
+              "blush"
+            ]
+          }
+        }
+      ],
+      "gap_before": 1.5
+    }
+  ],
+  "ending": {
+    "at": 27.562,
+    "lines": [
+      [
+        "Photo 401:",
+        "",
+        ""
+      ],
+      [
+        "",
+        "deleted",
+        ""
+      ]
+    ],
+    "acting": {
+      "husband": {
+        "face": "deadpan",
+        "pose": "slump",
+        "look": "camera"
+      },
+      "wife": {
+        "face": "angry",
+        "pose": "phone",
+        "prop": "phone",
+        "look": "down",
+        "marks": [],
+        "walk": "home"
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "h1",
+      "at": "end",
+      "offset": 0.1,
+      "kind": "plink"
+    },
+    {
+      "line": "w1",
+      "at": "start",
+      "kind": "whoosh"
+    },
+    {
+      "line": "h2",
+      "at": "end",
+      "offset": 0.1,
+      "kind": "plink"
+    },
+    {
+      "line": "w2",
+      "at": "start",
+      "card": 1,
+      "kind": "thud"
+    },
+    {
+      "line": "w4",
+      "at": "start",
+      "kind": "rise"
+    },
+    {
+      "line": "w5",
+      "at": "start",
+      "offset": -0.4,
+      "kind": "sting"
+    },
+    {
+      "line": "h5",
+      "at": "start",
+      "offset": -0.4,
+      "kind": "pluck"
+    },
+    {
+      "ending": true,
+      "kind": "pop"
+    }
+  ],
+  "duration_seconds": 30.56,
+  "timing_source": "retimed from dialogue_raw.wav"
+}

@@ -1,0 +1,593 @@
+{
+  "title": "One thing to change",
+  "fps": 30,
+  "room": "living",
+  "cast": {
+    "husband": {
+      "spot": "left"
+    },
+    "wife": {
+      "spot": "right"
+    }
+  },
+  "opening": {
+    "husband": {
+      "face": "neutral",
+      "pose": "phone",
+      "prop": "phone",
+      "look": "down"
+    },
+    "wife": {
+      "face": "excited",
+      "pose": "explain",
+      "enter": true
+    }
+  },
+  "lines": [
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 0.35,
+      "end": 4.806,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "",
+              "New Year game!",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 1.736,
+          "lines": [
+            [
+              "Write ",
+              "one thing",
+              ""
+            ],
+            [
+              "I should change.",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "neutral",
+          "pose": "phone",
+          "prop": "phone",
+          "look": "down"
+        },
+        "wife": {
+          "face": "excited",
+          "pose": "explain"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "shocked",
+            "pose": "lean_back",
+            "prop": null,
+            "look": null
+          },
+          "wife": {
+            "face": "happy",
+            "pose": "count"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 5.306,
+      "end": 6.219,
+      "cards": [
+        {
+          "at": 5.306,
+          "lines": [
+            [
+              "You won't get ",
+              "angry?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "nervous",
+          "pose": "plead"
+        },
+        "wife": {
+          "face": "happy",
+          "pose": "idle"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.5
+    },
+    {
+      "id": "w2",
+      "speaker": "wife",
+      "start": 6.619,
+      "end": 8.873,
+      "cards": [
+        {
+          "at": 6.659,
+          "lines": [
+            [
+              "I won't.",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 7.68,
+          "lines": [
+            [
+              "I will write",
+              "",
+              ""
+            ],
+            [
+              "one for ",
+              "you.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "nervous",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "sweet",
+          "pose": "heart"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "wife": {
+            "face": "smug",
+            "pose": "point"
+          }
+        },
+        {
+          "at_end": 0.2,
+          "husband": {
+            "face": "thinking",
+            "pose": "chin",
+            "prop": "blank",
+            "look": "up"
+          },
+          "wife": {
+            "face": "happy",
+            "pose": "phone",
+            "prop": "paper",
+            "look": "down"
+          }
+        },
+        {
+          "at_end": 1.2,
+          "husband": {
+            "face": "nervous",
+            "pose": "scratch",
+            "prop": "blank",
+            "look": "down"
+          }
+        }
+      ],
+      "gap_before": 0.4
+    },
+    {
+      "id": "w3",
+      "speaker": "wife",
+      "start": 11.073,
+      "end": 12.473,
+      "cards": [
+        {
+          "at": 11.073,
+          "lines": [
+            [
+              "Time is up!",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 11.884,
+          "lines": [
+            [
+              "",
+              "Show me!",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "nervous",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "excited",
+          "pose": "idle",
+          "look": null,
+          "move": "jump"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.15,
+          "husband": {
+            "face": "guilty",
+            "pose": "offer",
+            "prop": "blank",
+            "look": "away"
+          }
+        }
+      ],
+      "gap_before": 2.2
+    },
+    {
+      "id": "w4",
+      "speaker": "wife",
+      "start": 13.173,
+      "end": 14.745,
+      "cards": [
+        {
+          "at": 13.173,
+          "lines": [
+            [
+              "You wrote ",
+              "nothing?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "nervous",
+          "pose": "offer",
+          "look": null
+        },
+        "wife": {
+          "face": "shocked",
+          "pose": "lean_in"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.7
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 15.345,
+      "end": 17.424,
+      "cards": [
+        {
+          "at": 15.345,
+          "lines": [
+            [
+              "You are already",
+              "",
+              ""
+            ],
+            [
+              "",
+              "perfect.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sweet",
+          "pose": "heart",
+          "prop": null
+        },
+        "wife": {
+          "face": "shocked",
+          "pose": "idle"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.05,
+          "husband": {
+            "face": "sweet",
+            "pose": "heart"
+          },
+          "wife": {
+            "face": "love",
+            "pose": "heart",
+            "marks": [
+              "blush"
+            ]
+          }
+        }
+      ],
+      "gap_before": 0.6
+    },
+    {
+      "id": "w5",
+      "speaker": "wife",
+      "start": 18.024,
+      "end": 20.38,
+      "cards": [
+        {
+          "at": 18.064,
+          "lines": [
+            [
+              "Perfect?",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 19.3,
+          "lines": [
+            [
+              "",
+              "Nothing",
+              " to change?"
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sweet",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "love",
+          "pose": "heart"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.6
+    },
+    {
+      "id": "h3",
+      "speaker": "husband",
+      "start": 20.83,
+      "end": 23.786,
+      "cards": [
+        {
+          "at": 20.87,
+          "lines": [
+            [
+              "Nothing at all!",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 22.38,
+          "lines": [
+            [
+              "What did you write",
+              "",
+              ""
+            ],
+            [
+              "for ",
+              "me?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "smug",
+          "pose": "stop",
+          "move": "shake"
+        },
+        "wife": {
+          "face": "sweet",
+          "pose": "heart",
+          "marks": []
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "happy",
+            "pose": "offer"
+          },
+          "wife": {
+            "face": "sweet",
+            "pose": "idle"
+          }
+        }
+      ],
+      "gap_before": 0.45
+    },
+    {
+      "id": "w6",
+      "speaker": "wife",
+      "start": 24.386,
+      "end": 25.049,
+      "cards": [
+        {
+          "at": 24.386,
+          "lines": [
+            [
+              "",
+              "Read it.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "happy",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "sweet",
+          "pose": "offer",
+          "prop": "paper"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.2,
+          "husband": {
+            "face": "happy",
+            "pose": "phone",
+            "prop": "paper",
+            "look": "down"
+          },
+          "wife": {
+            "face": "smug",
+            "pose": "crossed",
+            "prop": null
+          }
+        },
+        {
+          "at_end": 1.2,
+          "husband": {
+            "face": "shocked",
+            "pose": "phone",
+            "look": "down"
+          }
+        }
+      ],
+      "gap_before": 0.6
+    },
+    {
+      "id": "h4",
+      "speaker": "husband",
+      "start": 27.049,
+      "end": 28.342,
+      "cards": [
+        {
+          "at": 27.049,
+          "lines": [
+            [
+              "",
+              "\"Stop lying.\"",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "shocked",
+          "pose": "phone",
+          "look": "down"
+        },
+        "wife": {
+          "face": "smug",
+          "pose": "crossed"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.1,
+          "husband": {
+            "face": "guilty",
+            "pose": "oops",
+            "prop": "paper",
+            "look": "camera",
+            "move": "jump"
+          },
+          "wife": {
+            "face": "smug",
+            "pose": "hips",
+            "look": "camera"
+          }
+        }
+      ],
+      "gap_before": 2.0
+    }
+  ],
+  "ending": {
+    "at": 28.792,
+    "lines": [
+      [
+        "His New Year resolution:",
+        "",
+        ""
+      ],
+      [
+        "",
+        "already broken",
+        ""
+      ]
+    ],
+    "acting": {
+      "husband": {
+        "face": "guilty",
+        "pose": "facepalm",
+        "prop": null
+      },
+      "wife": {
+        "face": "smug",
+        "pose": "crossed",
+        "look": null,
+        "move": "laugh"
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "w1",
+      "at": "start",
+      "kind": "rise"
+    },
+    {
+      "line": "w3",
+      "at": "end",
+      "offset": 0.2,
+      "kind": "cloth"
+    },
+    {
+      "line": "w4",
+      "at": "start",
+      "kind": "pluck"
+    },
+    {
+      "line": "h2",
+      "at": "start",
+      "offset": -0.3,
+      "kind": "plink"
+    },
+    {
+      "line": "h4",
+      "at": "start",
+      "offset": -0.8,
+      "kind": "sting"
+    },
+    {
+      "ending": true,
+      "kind": "pop"
+    }
+  ],
+  "duration_seconds": 31.79,
+  "timing_source": "retimed from dialogue_raw.wav"
+}

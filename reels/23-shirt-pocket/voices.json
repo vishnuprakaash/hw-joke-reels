@@ -1,0 +1,76 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "batch_style": {
+    "wife": "Say each line like a real Indian wife talking to her husband at home, lively and expressive, at a brisk natural pace, no long pauses, Indian English accent",
+    "husband": "Say each line like a real Indian husband talking to his wife at home, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent"
+  },
+  "lines": [
+    {
+      "speaker": "husband",
+      "tag": "worried, low",
+      "style": "Say worried, low, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "The fridge is dead. And my account is empty."
+    },
+    {
+      "speaker": "wife",
+      "tag": "calm, practical",
+      "style": "Say calm, practical, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "How much do we need?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "hopeless",
+      "style": "Say hopeless, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Ten thousand."
+    },
+    {
+      "speaker": "wife",
+      "tag": "casual, proud",
+      "style": "Say casual, proud, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Here. Ten thousand."
+    },
+    {
+      "speaker": "husband",
+      "tag": "amazed",
+      "style": "Say amazed, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Where did you get this?"
+    },
+    {
+      "speaker": "wife",
+      "tag": "guilty, small confession",
+      "style": "Say guilty, small confession, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "From your shirt pocket. Little by little."
+    },
+    {
+      "speaker": "husband",
+      "tag": "calm, gentle",
+      "style": "Say calm, gentle, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "I know."
+    },
+    {
+      "speaker": "wife",
+      "tag": "shocked",
+      "style": "Say shocked, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "You know?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "warm, loving",
+      "style": "Say warm, loving, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "That is why I keep money there."
+    },
+    {
+      "speaker": "wife",
+      "tag": "sweet, then businesslike",
+      "style": "Say sweet, then businesslike, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Then keep more."
+    }
+  ]
+}

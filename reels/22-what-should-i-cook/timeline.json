@@ -1,0 +1,547 @@
+{
+  "title": "What should I cook?",
+  "fps": 30,
+  "room": "kitchen",
+  "cast": {
+    "husband": {
+      "spot": "left"
+    },
+    "wife": {
+      "spot": "right"
+    }
+  },
+  "opening": {
+    "husband": {
+      "face": "neutral",
+      "pose": "phone",
+      "prop": "phone",
+      "look": "down"
+    },
+    "wife": {
+      "face": "thinking",
+      "pose": "chin"
+    }
+  },
+  "lines": [
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 0.35,
+      "end": 1.346,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "What should I",
+              "",
+              ""
+            ],
+            [
+              "",
+              "cook",
+              " today?"
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "neutral",
+          "pose": "phone",
+          "prop": "phone",
+          "look": "down"
+        },
+        "wife": {
+          "face": "sweet",
+          "pose": "explain"
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 1.796,
+      "end": 2.418,
+      "cards": [
+        {
+          "at": 1.796,
+          "lines": [
+            [
+              "",
+              "Anything.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "neutral",
+          "pose": "phone",
+          "look": "down",
+          "gesture": false
+        },
+        "wife": {
+          "face": "happy",
+          "pose": "idle"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.05,
+          "wife": {
+            "face": "angry",
+            "pose": "hips"
+          }
+        }
+      ],
+      "gap_before": 0.45
+    },
+    {
+      "id": "w2",
+      "speaker": "wife",
+      "start": 2.968,
+      "end": 5.317,
+      "cards": [
+        {
+          "at": 2.968,
+          "lines": [
+            [
+              "No \"anything\"!",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 4.028,
+          "lines": [
+            [
+              "Tell me ",
+              "one dish.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "shocked",
+          "pose": "lean_back",
+          "prop": null,
+          "look": null
+        },
+        "wife": {
+          "face": "angry",
+          "pose": "lean_in",
+          "walk": "in"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "wife": {
+            "face": "annoyed",
+            "pose": "count"
+          }
+        }
+      ],
+      "gap_before": 0.55
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 5.817,
+      "end": 7.719,
+      "cards": [
+        {
+          "at": 5.817,
+          "lines": [
+            [
+              "Okay. ",
+              "Biryani!",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "excited",
+          "pose": "raise"
+        },
+        "wife": {
+          "face": "annoyed",
+          "pose": "hips"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.5
+    },
+    {
+      "id": "w3",
+      "speaker": "wife",
+      "start": 8.119,
+      "end": 8.972,
+      "cards": [
+        {
+          "at": 8.119,
+          "lines": [
+            [
+              "",
+              "Too heavy.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sad",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "deadpan",
+          "pose": "stop",
+          "move": "shake"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.4
+    },
+    {
+      "id": "h3",
+      "speaker": "husband",
+      "start": 9.422,
+      "end": 10.042,
+      "cards": [
+        {
+          "at": 9.422,
+          "lines": [
+            [
+              "",
+              "Dosa?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "happy",
+          "pose": "explain"
+        },
+        "wife": {
+          "face": "thinking",
+          "pose": "crossed"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.45
+    },
+    {
+      "id": "w4",
+      "speaker": "wife",
+      "start": 10.442,
+      "end": 12.134,
+      "cards": [
+        {
+          "at": 10.442,
+          "lines": [
+            [
+              "We had dosa",
+              "",
+              ""
+            ],
+            [
+              "",
+              "yesterday.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sad",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "annoyed",
+          "pose": "shrug",
+          "move": "shake"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.4
+    },
+    {
+      "id": "h4",
+      "speaker": "husband",
+      "start": 12.684,
+      "end": 14.209,
+      "cards": [
+        {
+          "at": 12.684,
+          "lines": [
+            [
+              "Fine!",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 13.161,
+          "lines": [
+            [
+              "",
+              "You",
+              " decide."
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "annoyed",
+          "pose": "hands_up"
+        },
+        "wife": {
+          "face": "neutral",
+          "pose": "idle"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "annoyed",
+            "pose": "slump"
+          }
+        },
+        {
+          "at_end": 0.1,
+          "wife": {
+            "face": "happy",
+            "pose": "chin",
+            "look": "up"
+          }
+        }
+      ],
+      "gap_before": 0.55
+    },
+    {
+      "id": "w5",
+      "speaker": "wife",
+      "start": 15.109,
+      "end": 16.364,
+      "cards": [
+        {
+          "at": 15.149,
+          "lines": [
+            [
+              "Okay!",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 15.71,
+          "lines": [
+            [
+              "",
+              "Lemon rice.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "deadpan",
+          "pose": "slump"
+        },
+        "wife": {
+          "face": "excited",
+          "pose": "raise",
+          "look": null,
+          "move": "jump"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.9
+    },
+    {
+      "id": "h5",
+      "speaker": "husband",
+      "start": 16.964,
+      "end": 18.574,
+      "cards": [
+        {
+          "at": 17.004,
+          "lines": [
+            [
+              "Good.",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 17.71,
+          "lines": [
+            [
+              "How ",
+              "long",
+              " will"
+            ],
+            [
+              "it take?",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "happy",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "happy",
+          "pose": "hips"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.5,
+          "wife": {
+            "face": "smug",
+            "pose": "crossed"
+          }
+        }
+      ],
+      "gap_before": 0.6
+    },
+    {
+      "id": "w6",
+      "speaker": "wife",
+      "start": 20.074,
+      "end": 20.811,
+      "cards": [
+        {
+          "at": 20.074,
+          "lines": [
+            [
+              "It is ",
+              "ready.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "neutral",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "smug",
+          "pose": "offer",
+          "prop": "ladle",
+          "gesture": false
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.1,
+          "husband": {
+            "face": "shocked",
+            "pose": "hands_up",
+            "move": "jump"
+          }
+        },
+        {
+          "at_end": 0.9,
+          "husband": {
+            "face": "deadpan",
+            "pose": "slump",
+            "look": "camera"
+          },
+          "wife": {
+            "face": "smug",
+            "pose": "hips",
+            "look": "camera"
+          }
+        }
+      ],
+      "gap_before": 1.5
+    }
+  ],
+  "ending": {
+    "at": 21.261,
+    "lines": [
+      [
+        "Cooked: ",
+        "one hour ago",
+        ""
+      ]
+    ],
+    "acting": {
+      "husband": {
+        "face": "deadpan",
+        "pose": "facepalm"
+      },
+      "wife": {
+        "face": "happy",
+        "pose": "hips",
+        "prop": "ladle",
+        "look": "camera"
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "w2",
+      "at": "start",
+      "kind": "whoosh"
+    },
+    {
+      "line": "h2",
+      "at": "start",
+      "kind": "rise"
+    },
+    {
+      "line": "w3",
+      "at": "start",
+      "kind": "thud"
+    },
+    {
+      "line": "w4",
+      "at": "start",
+      "kind": "thud"
+    },
+    {
+      "line": "w5",
+      "at": "start",
+      "kind": "pluck"
+    },
+    {
+      "line": "w6",
+      "at": "start",
+      "offset": -1.2,
+      "kind": "whistle"
+    },
+    {
+      "ending": true,
+      "kind": "pop"
+    }
+  ],
+  "duration_seconds": 24.26,
+  "timing_source": "retimed from dialogue_raw.wav"
+}
