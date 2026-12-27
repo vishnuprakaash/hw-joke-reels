@@ -17,11 +17,24 @@ New reel: `cp -r templates/toon-reel reels/NN-short-name`, then write only these
 - Acting keys (any subset, the rest carry over):
   - `face`: neutral, happy, excited, smug, annoyed, angry, nervous, shocked, sad, deadpan, sweet, thinking, guilty, love
     (angry adds a vein, nervous/guilty add sweat, excited adds sparkles, sweet adds blush, love adds hearts)
-  - `pose`: idle, hips, point, crossed, shrug, scratch, facepalm, phone, hands_up, explain, chin, raise, plead, oops, offer
+  - `pose` (the body too, not only the arms): idle, hips, point, crossed, shrug, scratch, facepalm, phone, hands_up, explain,
+    chin, raise, plead, oops, offer, lean_in (hands on hips, into the partner's face), lean_back (recoil), turn_away (arms
+    crossed, back half turned), slump, wave, stop (palm out), count (finger up, ticking off points), heart (hands on heart),
+    victory (fist up)
+  - `move` (one short move on top of the pose, once): nod, shake, jump, laugh, stomp
+  - `walk`: "in" (up to the partner), "home" (own spot), "out" (off the screen on the own side), or an x in pixels. A walk
+    takes about 0.5 to 1.5 s, and the pose set at the same time plays while walking. People never walk through each other.
+    Standing spots only. In `opening`, `"enter": true` makes the person walk in as the reel begins.
+  - `gesture`: false keeps the hands still while speaking (for a cold, flat line)
   - `prop` (in the hand nearer the partner): phone, ladle, cup, remote, paper, rose, spoon, or null
   - `look`: down, up, away, camera, or null (looks at the partner)
   - `marks`: list of sweat, vein, blush, tear, question, exclaim, sparkle, hearts, zzz ([] clears extra marks)
 - Mouths open and close with the real voice; blinking, breathing and the camera push before the punchline are automatic.
+- An `idle` person talks with the hands during their own lines, and every pose gets small beats with the voice. The body also
+  follows the face (shocked pulls back, sad sinks) and nobody stands frozen. All automatic.
+- Give each reel 1 or 2 big body moments (a walk, a jump, a lean_in) and place the biggest on the reveal. Example beat:
+  `{"at_end": 0.1, "wife": {"walk": "in", "face": "smug", "pose": "idle"}, "husband": {"pose": "oops", "move": "jump"}}`
+- The joints, poses and motion live in `animation/skeleton.py`; a new pose is one line in `POSES` there.
 - `sfx`: `{"line": "w2", "at": "end"|"start", "card": 1, "offset": 0.1, "kind": ...}`. Kinds: pluck, sting, rise,
   plink, thud, clink, whoosh, pop, cloth, whistle (pressure cooker). Music stops after the second-to-last line and
   a clock ticks through the silent beat; a comic button plays on the end card.
