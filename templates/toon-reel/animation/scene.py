@@ -29,6 +29,12 @@ gesture (false = keep the hands still; otherwise an "idle" person talks with the
             {"kind": "suitcase" | "backpack", "x": centre, "y": bottom, "w": .., "h": .., "color": "#2f7f86",
             "label": "HIS", "label_show": {...}} in 1080x1920 pixels; label_show takes times as for board items.
             The label is a paper tag that pops onto the bag. Drawn in list order, in front of the people.
+  split     optional phone call between two places, from one line to the end (see draw_split below):
+            {"line": "w4", "lead": 2.4, "card": 1.7, "text": [[lead, highlight, tail], ...],
+            "rooms": {"husband": "bedroom", "wife": "living"}, "opening": {"husband": {...}, "wife": {...}}}.
+            `lead` seconds before that line a dark card shows `text` ("3 nights later") for `card` seconds, then the
+            screen splits, one person and room per side. Give that line a "gap_before" of lead + about 0.7 seconds.
+Extra acting key: exit (true): the person runs out of the picture, away from the partner (stays gone).
 Mouths move with the real voice (audio/dialogue_timeline.wav), and both people blink and breathe.
 """
 from functools import lru_cache
@@ -102,7 +108,12 @@ def build_events():
     return ev
 
 
+SPLIT = PLAN.get('split')
+SPLIT_T = L[SPLIT['line']]['start']-SPLIT.get('lead', 2.4) if SPLIT else None   # the dark card starts here
 EVENTS = build_events()
+if SPLIT:
+    for w, a in SPLIT.get('opening', {}).items():
+        EVENTS[w].append((SPLIT_T, a)); EVENTS[w].sort(key=lambda e: e[0])
 
 
 def speaking_spans(who):
@@ -113,7 +124,7 @@ def with_talking_hands(who, keys):
     """Complete states over time; an idle pose becomes the talking-with-the-hands loop during the person's own lines."""
     full = []; state = {}
     for at, a in keys:
-        state = {**state, **{k: v for k, v in a.items() if k not in ('move', 'walk', 'enter')}}; full.append((at, dict(state)))
+        state = {**state, **{k: v for k, v in a.items() if k not in ('move', 'walk', 'enter', 'exit')}}; full.append((at, dict(state)))
     out = list(full)
     for n, (start, end) in enumerate(speaking_spans(who)):
         def now(t): return [s for at, s in full if at <= t][-1]
@@ -133,24 +144,26 @@ MOVES = {w: [(at, a['move']) for at, a in EVENTS[w] if a.get('move')] for w in W
 EDGE = 230.          # this far outside the picture nobody is visible
 GAIT = {'husband': (150., 430.), 'wife': (112., 350.)}   # step length (character units), speed (px/s): a saree takes short steps
 
+RUN = (230., 1400.)     # running off (exit); this speed is for a character at scale 1
+
 
 def build_walks(who):
     p = PLACE[who]
-    if p['sit']: return [], p['x']
     out_x = -EDGE if p['f'] > 0 else 1080+EDGE
-    asks = [(at, a['walk']) for at, a in EVENTS[who] if a.get('walk') is not None]
+    asks = [(at, 'run') if a.get('exit') else (at, a['walk']) for at, a in EVENTS[who]
+            if a.get('exit') or (a.get('walk') is not None and not p['sit'])]     # a seated person can only run off
     x = p['x']
-    if PLAN.get('opening', {}).get(who, {}).get('enter'):
+    if PLAN.get('opening', {}).get(who, {}).get('enter') and not p['sit']:
         x = out_x; asks = [(-.55, 'home')]+asks
     first = x; walks = []
     other = PLACE['wife' if who == 'husband' else 'husband']['x']
     for at, to in asks:
-        goal = {'home': p['x'], 'out': out_x, 'in': other-p['f']*400}.get(to, to)
+        goal = {'home': p['x'], 'out': out_x, 'run': out_x, 'in': other-p['f']*400}.get(to, to)
         if isinstance(goal, str): raise ValueError(f'unknown walk {to!r}; use home, in, out or an x in pixels')
         if (other-goal)*p['f'] < 330: goal = other-p['f']*330      # never through the partner
         if walks and at < walks[-1].end: at = walks[-1].end          # finish the first walk before the next
         if abs(goal-x) < 20: continue
-        walks.append(K.Walk(at, x, goal, p['scale'], *GAIT[who])); x = goal
+        walks.append(K.Walk(at, x, goal, p['scale'], *((RUN[0], RUN[1]*p['scale']) if to == 'run' else GAIT[who]))); x = goal
     return walks, first
 
 
@@ -225,15 +238,24 @@ def blinking(who, t):
     return False
 
 
-def person_state(who, t):
-    s = dict(PLACE[who]); a, held = acting(who, t); s.update(a); s['t'] = t
-    s['x'] = x_at(who, t); s['talk'] = talk_amount(who, t); s['blink'] = blinking(who, t)
+def person_state(who, t, place=None):
+    """place: draw the person there instead (the split screen, where only running off with exit counts)."""
+    s = dict(place or PLACE[who]); a, held = acting(who, t); s.update(a); s['t'] = t
+    s['talk'] = talk_amount(who, t); s['blink'] = blinking(who, t)
+    walks = WALKS[who][0]
+    if place:
+        walks = [K.Walk(at, s['x'], s['x']-s['f']*900, s['scale'], RUN[0], RUN[1]*s['scale'])
+                 for at, a in EVENTS[who] if a.get('exit') and at >= SPLIT_T][:1]
+        if walks and t >= walks[0].at: s['x'] = walks[0].x(t)
+    else: s['x'] = x_at(who, t)
+    if s['sit'] and walks and t >= walks[0].at:    # up from the seat, feet to the floor, and off
+        s['sit'] = False; s['foot'] += (150+40*ease((t-walks[0].at)/.25))*s['scale']
     r = TRACKS[who].rig(t)
     K.alive(r, t, .4 if who == 'husband' else 2.3)
     if s.get('gesture', True): K.beat_gesture(r, t, voice_level(who, t))
     K.pose_loop(r, s.get('pose', 'idle'), s.get('face'), held, t)
     for at, move in MOVES[who]: K.one_shot(r, move, t-at)
-    for w in WALKS[who][0]: w.apply(r, t, s['f'])
+    for w in walks: w.apply(r, t, s['f'])
     s['rig'] = r
     return s
 
@@ -348,9 +370,9 @@ def top_shade(width):
     return Image.fromarray(a)
 
 
-@lru_cache(maxsize=2)
-def background(width):
-    im = Image.open(ROOM_DIR/f'{ROOM}.png').convert('RGBA')
+@lru_cache(maxsize=4)
+def background(width, room=ROOM):
+    im = Image.open(ROOM_DIR/f'{room}.png').convert('RGBA')
     return im.resize((width, round(width*16/9)), Image.Resampling.LANCZOS) if im.width != width else im
 
 
@@ -567,8 +589,55 @@ def draw_luggage(im, t):
         im.alpha_composite(tag, (round(b['x']-tag.width/2), round(b['y']-b['h']/2-tag.height/2)))
 
 
+# ---------------------------------------------------------------- phone call between two places
+@lru_cache(maxsize=2)
+def seat_in(room, spot):
+    return json.loads((ROOM_DIR/f'{room}.json').read_text())[spot]
+
+
+def split_half(who, t):
+    """One 540-wide side: that person alone in their own room, drawn at full sharpness at the zoomed size."""
+    room = SPLIT['rooms'][who]; left = PLACE[who]['f'] == 1
+    sx, sy = seat_in(room, 'seat_left' if left else 'seat_right')
+    z = 1.5
+    if who == LINES[-1]['speaker'] and len(LINES) > 1:   # slow push in during the silent beat
+        a = LINES[-2]['end']; z *= mix(1, 1.09, ease((t-a)/max(.3, LINES[-1]['start']-a)))
+    z *= 1+.006*math.sin(t*.7)
+    w, h = 540/z, 1920/z
+    x0 = clamp(sx-w/2, 0, 1080-w); y0 = clamp(sy-h*.56, 0, 1920-h)
+    im = background(1080, room).transform((540, 1920), Image.Transform.AFFINE, (1/z, 0, x0, 0, 1/z, y0),
+                                          Image.Resampling.BICUBIC)
+    k = SEAT_K*z
+    place = dict(PLACE[who], x=(sx-x0)*z, foot=(sy-y0)*z+150*k, scale=k, sit=True)
+    spr, pos = C.draw(who, person_state(who, t, place))
+    if -spr.width < pos[0] < 540:
+        im.alpha_composite(spr, (max(pos[0], 0), max(pos[1], 0)), (max(-pos[0], 0), max(-pos[1], 0)))
+    return im
+
+
+def draw_split(t):
+    if t < SPLIT_T+SPLIT.get('card', 1.7):   # the dark "3 nights later" card
+        im = Image.new('RGBA', (1080, 1920), (18, 16, 24, 255)); q = ease((t-SPLIT_T)/.2)
+        for j, (lead, emph, tail) in enumerate(SPLIT['text']):
+            spans = tuple((x, c) for x, c in [(lead, WHITE), (emph, '#f2c35e'), (tail, WHITE)] if x)
+            size = 92 if j == 0 else 58
+            while sum(font(size).getlength(x) for x, _ in spans) > 940: size -= 1
+            spr = text_sprite(spans, size, True).copy(); spr.putalpha(spr.getchannel('A').point(lambda a: round(a*q)))
+            im.alpha_composite(spr, (round(540-spr.width/2), round(860+j*120-spr.height/2)))
+        return im
+    im = Image.new('RGBA', (1080, 1920), (18, 16, 24, 255))
+    for w in WHO:
+        im.paste(split_half(w, t), (0 if PLACE[w]['f'] == 1 else 540, 0))
+    im.paste((18, 16, 24, 255), (534, 0, 546, 1920))
+    return im
+
+
 # ---------------------------------------------------------------- frame
 def frame(t, width=1080, antialias=1):
+    if SPLIT and t >= SPLIT_T:
+        im = draw_split(t); draw_chat(im, t)
+        im.alpha_composite(top_shade(1080), (0, 0)); captions(im, t)
+        return im if width == 1080 else im.resize((width, round(width*16/9)), Image.Resampling.LANCZOS)
     im = background(1080).copy()
     draw_board(im, t)
     people = sorted(WHO, key=lambda w: PLACE[w]['foot'])  # further back first

@@ -104,6 +104,10 @@ def play_sfx(fx, kind, at, pan=0.):
     elif kind == 'cloth':
         d = .45; tt = np.arange(round(d*SR))/SR
         add(fx, fade(noise(d, 250, 2600)*np.sin(np.pi*tt/d)**1.6, .03, .09), at, .03, pan)
+    elif kind == 'ring':        # phone ringing, two short trills
+        d = .32; tt = np.arange(round(d*SR))/SR
+        y = (np.sin(2*np.pi*880*tt)+np.sin(2*np.pi*1108*tt))*(.55+.45*np.sign(np.sin(2*np.pi*22*tt)))
+        for i in range(2): add(fx, fade(y, .01, .05), at+i*.42, .028, pan)
     elif kind == 'whistle':     # pressure-cooker whistle
         d = 1.1; tt = np.arange(round(d*SR))/SR
         f = 1900+120*np.sin(2*np.pi*6*tt)

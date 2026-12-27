@@ -3,7 +3,8 @@
 
 usage: retime.py RAW_DIALOGUE_AUDIO
 Finds the six spoken lines by their pauses, lays them on the film timeline with
-comedy-timed gaps (and a held silent beat before the last line), writes
+comedy-timed gaps (and a held silent beat before the last line; a line's own "gap_before" in
+timeline.json wins, e.g. room for a "3 nights later" card), writes
 audio/dialogue_timeline.wav and updates timeline.json line/card times.
 """
 import json, subprocess, sys
@@ -16,6 +17,7 @@ SR = 48000
 LEAD = .35
 BEAT_BEFORE_LAST = 2.3
 TAIL = 3.0
+TARGET, HARD_CAP = 40, 60   # seconds (Vishnu, 2026-12-27)
 
 
 def load(path):
@@ -101,6 +103,7 @@ def main():
         if i+1 < len(lines):
             natural = groups[i+1][0][0]-g[-1][1]
             gap = BEAT_BEFORE_LAST if i+1 == len(lines)-1 else min(.85, max(.45, natural))
+            gap = lines[i+1].get('gap_before', gap)
             t = start+(b-a)+gap
     plan['ending']['at'] = round(lines[-1]['end']+.45, 3)
     plan['duration_seconds'] = round(plan['ending']['at']+TAIL, 2)
@@ -119,6 +122,10 @@ def main():
     for l in lines:
         print(l['id'], l['start'], l['end'], [c['at'] for c in l['cards']])
     print('ending', plan['ending']['at'], 'duration', plan['duration_seconds'])
+    if plan['duration_seconds'] > HARD_CAP:
+        raise SystemExit(f"FAIL: {plan['duration_seconds']} s is over the {HARD_CAP} s cap; cut the script")
+    if plan['duration_seconds'] > TARGET:
+        print(f'note: over the {TARGET} s target (the cap is {HARD_CAP} s)')
 
 
 if __name__ == '__main__':

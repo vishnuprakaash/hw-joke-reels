@@ -66,6 +66,8 @@ POSES = {
                      htilt=-4, hands=('open', 'open'), on='head -'),
     'offer':    dict(near=((166, 56), (110, 130)), far=DOWN_F, lean=6, px=6, yaw=.4, htilt=4, foot_n=48,
                      hands=('fist', 'relaxed')),
+    'call':     dict(near=(('head', .92, .22), (98, 34)), far=DOWN_F, bent='near', px=-6, htilt=5, hands=('fist', 'relaxed'),
+                     on='head -'),   # phone at the ear
     # new with the skeleton
     'lean_in':  dict(near=HIP_N, far=HIP_F, lean=17, px=-10, hx=10, hy=4, htilt=5, yaw=.6, foot_n=58, foot_f=-44, py=5,
                      on='hip hip'),

@@ -18,7 +18,7 @@ New reel: `cp -r templates/toon-reel reels/NN-short-name`, then write only these
   - `face`: neutral, happy, excited, smug, annoyed, angry, nervous, shocked, sad, deadpan, sweet, thinking, guilty, love
     (angry adds a vein, nervous/guilty add sweat, excited adds sparkles, sweet adds blush, love adds hearts)
   - `pose` (the body too, not only the arms): idle, hips, point, crossed, shrug, scratch, facepalm, phone, hands_up, explain,
-    chin, raise, plead, oops, offer, lean_in (hands on hips, into the partner's face), lean_back (recoil), turn_away (arms
+    chin, raise, plead, oops, offer, call (phone at the ear), lean_in (hands on hips, into the partner's face), lean_back (recoil), turn_away (arms
     crossed, back half turned), slump, wave, stop (palm out), count (finger up, ticking off points), heart (hands on heart),
     victory (fist up)
   - `move` (one short move on top of the pose, once): nod, shake, jump, laugh, stomp
@@ -29,6 +29,7 @@ New reel: `cp -r templates/toon-reel reels/NN-short-name`, then write only these
   - `prop` (in the hand nearer the partner): phone, ladle, cup, remote, paper, rose, spoon, or null
   - `look`: down, up, away, camera, or null (looks at the partner)
   - `marks`: list of sweat, vein, blush, tear, question, exclaim, sparkle, hearts, zzz ([] clears extra marks)
+  - `exit`: true makes the person run out of the picture and stay gone (e.g. to check the door); `walk: "out"` is the calm version
 - Mouths open and close with the real voice; blinking, breathing and the camera push before the punchline are automatic.
 - An `idle` person talks with the hands during their own lines, and every pose gets small beats with the voice. The body also
   follows the face (shocked pulls back, sad sinks) and nobody stands frozen. All automatic.
@@ -36,7 +37,7 @@ New reel: `cp -r templates/toon-reel reels/NN-short-name`, then write only these
   `{"at_end": 0.1, "wife": {"walk": "in", "face": "smug", "pose": "idle"}, "husband": {"pose": "oops", "move": "jump"}}`
 - The joints, poses and motion live in `animation/skeleton.py`; a new pose is one line in `POSES` there.
 - `sfx`: `{"line": "w2", "at": "end"|"start", "card": 1, "offset": 0.1, "kind": ...}`. Kinds: pluck, sting, rise,
-  plink, thud, clink, whoosh, pop, cloth, whistle (pressure cooker). Music stops after the second-to-last line and
+  plink, thud, clink, whoosh, pop, cloth, whistle (pressure cooker), ring (phone). Music stops after the second-to-last line and
   a clock ticks through the silent beat; a comic button plays on the end card.
 - Caption `cards` and `ending.lines` work exactly as in reels 01 to 04 (`[lead, highlight, tail]`).
 - `board` (optional, from reel 09): a whiteboard on the wall for chart / "types of" jokes. Items (text, circle, line, arrow)
@@ -51,6 +52,15 @@ New reel: `cp -r templates/toon-reel reels/NN-short-name`, then write only these
 - `luggage` (optional, from reel 11): suitcases and a backpack on the floor for travel jokes, each with an optional paper
   tag (e.g. "HIS") that pops on at the punchline. See the docstring in `animation/scene.py` and
   `reels/11-packing-for-goa/timeline.json`.
+
+- `split` (optional, from reel 17): a phone call. A dark card ("3 nights later"), then the screen splits with each person
+  alone in their own room. Needs a room with seats (`living`, `bedroom`) on both sides. See the docstring in
+  `animation/scene.py` and `reels/17-did-you-lock-the-door/timeline.json`.
+- `gap_before` on a line sets the silence before it in seconds (otherwise retime.py decides).
+
+## Voices for longer reels
+More than 7 lines: give each line a short `tag` in voices.json and add `batch_style` (see reel 17). make_voices.py then
+records all of one person's lines in one Gemini request (2 requests a reel) and cuts them apart at the pauses.
 
 ## Local check (no Gemini quota spent)
 `python3 fake_voices.py && python3 retime.py dialogue_raw.wav && python3 animation/render.py --contact 0.5,3,6,9,12,15,18 --output /tmp/contact.jpg`
