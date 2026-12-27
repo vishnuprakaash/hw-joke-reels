@@ -9,8 +9,12 @@ Everything is driven by ../timeline.json, so a new joke needs NO code changes:
   lines[i].beats    extra changes inside a line: {"card": 1, "wife": {...}} (at that caption card) or
                     {"after": 0.6, ...} (seconds after the line starts) or {"at_end": 0.2, ...}
   ending.acting     acting when the end card appears
-Acting keys: face (characters.FACES), pose (characters.POSES), prop (characters.PROPS or null),
-look (down/up/away/camera), marks (list: sweat, vein, blush, tear, question, exclaim, sparkle, hearts, zzz).
+Acting keys: face (characters.FACES), pose (skeleton.POSES), prop (characters.PROPS or null),
+look (down/up/away/camera), marks (list: sweat, vein, blush, tear, question, exclaim, sparkle, hearts, zzz),
+move (one short move on top of the pose: nod, shake, jump, laugh, stomp),
+walk ("home" = own spot, "in" = up to the partner, "out" = off the screen on the own side, or an x in pixels),
+enter (true, in "opening" only: starts off the screen and walks in as the reel begins),
+gesture (false = keep the hands still; otherwise an "idle" person talks with the hands while speaking).
   board     optional whiteboard on the wall for chart / "types of" jokes (see draw_board below):
             {"box": [x0, y0, x1, y1] in 1080x1920 pixels, "items": [...]}. Item kinds: "text" (text, x, y, size,
             color, maxw), "circle" (x, y, r, color), "line" (x0, y0, x1, y1, color), "arrow" (same). x, y, r, maxw are
@@ -39,6 +43,7 @@ import json, math, random
 import numpy as np
 from PIL import Image
 import characters as C
+import skeleton as K
 from drawing import ease, clamp, mix, font, text_sprite, WHITE
 
 HERE = Path(__file__).resolve().parent
@@ -111,20 +116,75 @@ if SPLIT:
         EVENTS[w].append((SPLIT_T, a)); EVENTS[w].sort(key=lambda e: e[0])
 
 
+def speaking_spans(who):
+    return [(l['start'], l['end']) for l in LINES if l['speaker'] == who]
+
+
+def with_talking_hands(who, keys):
+    """Complete states over time; an idle pose becomes the talking-with-the-hands loop during the person's own lines."""
+    full = []; state = {}
+    for at, a in keys:
+        state = {**state, **{k: v for k, v in a.items() if k not in ('move', 'walk', 'enter', 'exit')}}; full.append((at, dict(state)))
+    out = list(full)
+    for n, (start, end) in enumerate(speaking_spans(who)):
+        def now(t): return [s for at, s in full if at <= t][-1]
+        free = lambda s: s.get('pose', 'idle') == 'idle' and s.get('gesture', True) and not PLACE[who]['sit']
+        out += [(t, {**now(t), 'pose': p}) for t, p in K.talk_steps(start, end, n) if free(now(t))]
+        for i, (at, s) in enumerate(out):     # a face change mid-line must not drop the hands
+            if start < at < end and s.get('pose', 'idle') == 'idle' and free(s):
+                p = [p for t, p in K.talk_steps(start, end, n) if t <= at]
+                if p: out[i] = (at, {**s, 'pose': p[-1]})
+        if free(now(end)): out.append((end+.12, now(end+.12)))
+    return sorted(out, key=lambda e: e[0])
+
+
+STATES = {w: with_talking_hands(w, EVENTS[w]) for w in WHO}
+TRACKS = {w: K.Track(STATES[w]) for w in WHO}
+MOVES = {w: [(at, a['move']) for at, a in EVENTS[w] if a.get('move')] for w in WHO}
+EDGE = 230.          # this far outside the picture nobody is visible
+GAIT = {'husband': (150., 430.), 'wife': (112., 350.)}   # step length (character units), speed (px/s): a saree takes short steps
+
+RUN = (230., 1400.)     # running off (exit); this speed is for a character at scale 1
+
+
+def build_walks(who):
+    p = PLACE[who]
+    out_x = -EDGE if p['f'] > 0 else 1080+EDGE
+    asks = [(at, 'run') if a.get('exit') else (at, a['walk']) for at, a in EVENTS[who]
+            if a.get('exit') or (a.get('walk') is not None and not p['sit'])]     # a seated person can only run off
+    x = p['x']
+    if PLAN.get('opening', {}).get(who, {}).get('enter') and not p['sit']:
+        x = out_x; asks = [(-.55, 'home')]+asks
+    first = x; walks = []
+    other = PLACE['wife' if who == 'husband' else 'husband']['x']
+    for at, to in asks:
+        goal = {'home': p['x'], 'out': out_x, 'run': out_x, 'in': other-p['f']*400}.get(to, to)
+        if isinstance(goal, str): raise ValueError(f'unknown walk {to!r}; use home, in, out or an x in pixels')
+        if (other-goal)*p['f'] < 330: goal = other-p['f']*330      # never through the partner
+        if walks and at < walks[-1].end: at = walks[-1].end          # finish the first walk before the next
+        if abs(goal-x) < 20: continue
+        walks.append(K.Walk(at, x, goal, p['scale'], *((RUN[0], RUN[1]*p['scale']) if to == 'run' else GAIT[who]))); x = goal
+    return walks, first
+
+
+WALKS = {w: build_walks(w) for w in WHO}
+
+
+def x_at(who, t):
+    walks, x = WALKS[who]
+    for w in walks:
+        if t >= w.at: x = w.x(t)
+    return x
+
+
 def acting(who, t):
-    """Current acting state plus the previous pose for blending."""
-    state = {}; prev_pose = None; t_change = -9.
-    for at, a in EVENTS[who]:
+    """Current acting state, and how long the current pose has been held."""
+    state, since = STATES[who][0][1], -9.
+    for at, s in STATES[who]:
         if at > t: break
-        if 'pose' in a and a['pose'] != state.get('pose'):
-            prev_pose = state.get('pose'); t_change = at
-        state.update(a)
-        if a.get('exit'): state['exit_at'] = at
-    state = dict(state)
-    q = ease((t-t_change)/.22)
-    if prev_pose and q < 1:
-        state['pose_prev'] = prev_pose; state['pose_q'] = q
-    return state
+        if s.get('pose') != state.get('pose'): since = at
+        state = s
+    return dict(state), t-since
 
 
 # ---------------------------------------------------------------- mouths from the real voice
@@ -164,6 +224,11 @@ def talk_amount(who, t):
     return 0.
 
 
+def voice_level(who, t):
+    """Loudness smoothed over about a quarter of a second, for gestures (the raw level is only for the mouth)."""
+    return sum(min(1., talk_amount(who, t+d*.04)) for d in range(-3, 4))/7
+
+
 def blinking(who, t):
     rnd = random.Random(7 if who == 'husband' else 11)
     at = rnd.uniform(.5, 2.)
@@ -174,12 +239,24 @@ def blinking(who, t):
 
 
 def person_state(who, t, place=None):
-    s = dict(place or PLACE[who]); s.update(acting(who, t)); s['t'] = t
-    talk = talk_amount(who, t)
-    if s.get('exit') and t >= s['exit_at']:   # turn round and run off
-        u = t-s['exit_at']; s['f'] = -s['f']
-        s['x'] += s['f']*(max(0., u-.12)*1500)*s['scale']; s['foot'] -= abs(math.sin(u*16))*22*s['scale']
-    s['talk'] = talk; s['bob'] = 6*talk*s['scale']; s['blink'] = blinking(who, t)
+    """place: draw the person there instead (the split screen, where only running off with exit counts)."""
+    s = dict(place or PLACE[who]); a, held = acting(who, t); s.update(a); s['t'] = t
+    s['talk'] = talk_amount(who, t); s['blink'] = blinking(who, t)
+    walks = WALKS[who][0]
+    if place:
+        walks = [K.Walk(at, s['x'], s['x']-s['f']*900, s['scale'], RUN[0], RUN[1]*s['scale'])
+                 for at, a in EVENTS[who] if a.get('exit') and at >= SPLIT_T][:1]
+        if walks and t >= walks[0].at: s['x'] = walks[0].x(t)
+    else: s['x'] = x_at(who, t)
+    if s['sit'] and walks and t >= walks[0].at:    # up from the seat, feet to the floor, and off
+        s['sit'] = False; s['foot'] += (150+40*ease((t-walks[0].at)/.25))*s['scale']
+    r = TRACKS[who].rig(t)
+    K.alive(r, t, .4 if who == 'husband' else 2.3)
+    if s.get('gesture', True): K.beat_gesture(r, t, voice_level(who, t))
+    K.pose_loop(r, s.get('pose', 'idle'), s.get('face'), held, t)
+    for at, move in MOVES[who]: K.one_shot(r, move, t-at)
+    for w in walks: w.apply(r, t, s['f'])
+    s['rig'] = r
     return s
 
 
@@ -203,7 +280,7 @@ def camera_params(t):
         q = ease((t-prev_end)/max(.3, last['start']-prev_end))
         z = mix(z, base_z*1.08, q)
         who = last['speaker']
-        fx = mix(fx, mix(mid, PLACE[who]['x'], .5), q)
+        fx = mix(fx, mix(mid, x_at(who, t), .5), q)
     end_at = PLAN.get('ending', {}).get('at', DURATION)
     q = ease((t-end_at+.3)/.5)
     z = mix(z, base_z, q); fx = mix(fx, mid, q)

@@ -7,14 +7,19 @@ Wife: red saree with gold border, black hair with middle parting and a bun, bind
 draw(who, state) returns (sprite RGBA, (x, y) paste position) for one frame.
 `state` keys: x, foot (screen px), scale, f (+1 faces right, -1 faces left), face, pose,
 prop, look, marks (list), talk (0..1 mouth opening), blink (bool), t, sit (bool),
-pose_prev/pose_q (blend from previous pose), bob (head offset px).
+rig (joint values for this moment from skeleton.py; without it the pose is drawn at rest).
+The poses themselves live in skeleton.py.
 """
 import math
 from functools import lru_cache
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw
+import skeleton as K
+from skeleton import POSES
 
 SS = 2                     # supersampling inside the sprite
 INK = (20, 18, 22, 255)
+RIM = (226, 220, 208, 255)   # thin light edge behind arms and legs, so black limbs read on dark furniture
+EDGE = 2.5
 SKIN = (250, 250, 247, 255)
 SHIRT, SHIRT_D = (120, 165, 210, 255), (88, 132, 182, 255)
 TROUSER = (38, 40, 52, 255)
@@ -40,26 +45,6 @@ FACES = {
 }
 HAPPY_MOUTHS = {'smile', 'open_smile', 'small_smile', 'smirk'}
 
-# hand targets: (dx, dy) from the shoulder, elbow bend control (dx, dy); x is multiplied by f
-# ('head', fx, fy) = relative to the head centre in head radii.  'near' = arm on the partner's side.
-POSES = {
-    'idle':     dict(near=((62, 232), (86, 118)),  far=((-62, 232), (-86, 118))),
-    'hips':     dict(near=((58, 205), (132, 112)), far=((-58, 205), (-132, 112))),
-    'point':    dict(near=((205, 30), (112, 40)),  far=((-58, 205), (-132, 112))),
-    'crossed':  dict(near=((-30, 118), (70, 150)), far=((30, 108), (-70, 150))),
-    'shrug':    dict(near=((128, 70), (122, 160)), far=((-128, 70), (-122, 160))),
-    'scratch':  dict(near=((62, 232), (86, 118)),  far=(('head', -1.05, -.42), (-160, -10))),
-    'facepalm': dict(near=(('head', .15, .12), (130, 90)), far=((-62, 232), (-86, 118))),
-    'phone':    dict(near=((40, 132), (96, 128)),  far=((8, 142), (-64, 116))),
-    'hands_up': dict(near=((112, -150), (126, -20)), far=((-112, -150), (-126, -20))),
-    'explain':  dict(near=((138, 84), (120, 150)), far=((-96, 112), (-110, 150))),
-    'chin':     dict(near=(('head', .3, .95), (96, 130)), far=((4, 150), (-72, 130))),
-    'raise':    dict(near=((160, -10), (136, 110)), far=((-58, 205), (-132, 112))),
-    'plead':    dict(near=((6, 96), (110, 120)),   far=((-6, 96), (-110, 120))),
-    'oops':     dict(near=(('head', .1, .62), (120, 100)), far=((-62, 232), (-86, 118))),
-    'call':     dict(near=(('head', .98, .2), (150, 60)), far=((-62, 232), (-86, 118))),   # phone at the ear
-    'offer':    dict(near=((150, 60), (110, 130)), far=((-62, 232), (-86, 118))),
-}
 PROPS = ('phone', 'ladle', 'cup', 'remote', 'paper', 'rose', 'spoon')
 
 
@@ -129,11 +114,14 @@ def draw_face(pen, who, cx, cy, r, s):
     if eyes == 'up' or look == 'up': lx, ly = 3*f, -6
     if eyes == 'away' or look == 'away': lx, ly = -6*f, 1
     if look == 'camera': lx, ly = 0, 0
-    ex = .38*r; ey = cy+(.04 if who == 'husband' else .08)*r
+    turn = s.get('turn', 0.)*f            # head turn in radians, + = to the right of the screen
+    side = lambda sx: cx+1.06*r*math.sin(turn+sx*.367)   # features sit on a round head
+    mid = cx+1.06*r*math.sin(turn)
+    ey = cy+(.04 if who == 'husband' else .08)*r
     er = 15*k
     blink = s.get('blink') and eyes not in ('happy',)
     for sx in (-1, 1):
-        x = cx+sx*ex
+        x = side(sx)
         if blink:
             pen.line(bez((x-er, ey), (x, ey+er*.6), (x+er, ey)), width=5)
         elif eyes == 'happy':
@@ -154,7 +142,7 @@ def draw_face(pen, who, cx, cy, r, s):
     # brows
     by = ey-34*k
     for sx in (-1, 1):
-        x = cx+sx*ex
+        x = side(sx)
         if brows == 'one_up':
             up = -16*k if sx == f else 2*k
             a, b = (x-sx*16*k, by+up+4*k), (x+sx*24*k, by+up-2*k)
@@ -163,6 +151,7 @@ def draw_face(pen, who, cx, cy, r, s):
             a, b = (x-sx*18*k, by+inner*k), (x+sx*26*k, by+outer*k)
         pen.line([a, b], width=8)
     # mouth
+    cx = mid
     my = cy+(.6 if who == 'husband' else .52)*r
     talk = s.get('talk', 0.)
     if who == 'husband':  # moustache
@@ -204,6 +193,7 @@ def draw_marks(pen, cx, cy, r, s):
     marks = set(s.get('marks') or [])
     marks |= set(FACES.get(s.get('face', 'neutral'), FACES['neutral'])[3])
     marks -= set(s.get('no_marks') or [])
+    turn = s.get('turn', 0.)*f
     if 'sweat' in marks:
         sx, sy = cx-f*r*.98, cy-r*.35+(t*28 % 34)*k
         pen.poly([(sx, sy-22*k), (sx-11*k, sy+4*k), (sx+11*k, sy+4*k)], (150, 210, 255, 255), None)
@@ -219,10 +209,10 @@ def draw_marks(pen, cx, cy, r, s):
                      fill=(220, 30, 40, 255), width=6)
     if 'blush' in marks:
         for sx in (-1, 1):
-            pen.ell(cx+sx*r*.55, cy+r*.32, 20*k, 9*k, fill=(255, 140, 150, 150))
+            pen.ell(cx+1.06*r*math.sin(turn+sx*.55), cy+r*.32, 20*k, 9*k, fill=(255, 140, 150, 150))
     if 'tear' in marks:
         ty = cy+.2*r+(t*40 % 50)*k
-        pen.ell(cx-f*.38*r, ty, 7*k, 10*k, fill=(150, 210, 255, 255), outline=INK, width=2)
+        pen.ell(cx+1.06*r*math.sin(turn-f*.367), ty, 7*k, 10*k, fill=(150, 210, 255, 255), outline=INK, width=2)
     if 'question' in marks:
         pen.text(cx+f*r*.9, cy-r*1.25+3*math.sin(t*5)*k, '?', 64*k, (255, 255, 255, 255))
     if 'exclaim' in marks:
@@ -276,130 +266,193 @@ def draw_prop(pen, prop, hand, s, angle=0.):
 
 
 # ------------------------------------------------------------------ body
-def arm_points(name, side, s, sh, head, r):
-    f = s['f']; k = s['scale']
-    spec = POSES.get(name, POSES['idle'])[side]
-    hspec, (bx, by) = spec
-    if hspec[0] == 'head':
-        hand = (head[0]+f*hspec[1]*r, head[1]+hspec[2]*r)
+def hand_shape(pen, p, elbow, shape, k, f, ink=INK, grow=0):
+    """Small ink hand at the end of the forearm: relaxed, open, point or fist."""
+    dx, dy = p[0]-elbow[0], p[1]-elbow[1]; n = math.hypot(dx, dy) or 1.
+    a = math.atan2(dy, dx); at = lambda ang, d: (p[0]+math.cos(a+ang)*d*k, p[1]+math.sin(a+ang)*d*k)
+    if shape == 'open':
+        for ang, d in ((-.75, 27), (-.27, 33), (.2, 33), (.68, 28)):
+            pen.line([p, at(ang, d)], fill=ink, width=7+2*grow)
+        pen.line([p, at(-1.55 if dx*f > 0 else 1.55, 23)], fill=ink, width=7+2*grow)
+        pen.ell(p[0], p[1], (14+grow)*k, (13+grow)*k, fill=ink)
+    elif shape == 'point':
+        pen.line([p, at(0, 42)], fill=ink, width=8+2*grow)
+        pen.line([p, at(-1.3 if dx*f > 0 else 1.3, 20)], fill=ink, width=7+2*grow)
+        pen.ell(p[0], p[1], (14+grow)*k, (13+grow)*k, fill=ink)
+    elif shape == 'fist':
+        pen.ell(p[0], p[1], (15+grow)*k, (14+grow)*k, fill=ink)
     else:
-        hand = (sh[0]+f*hspec[0]*k, sh[1]+hspec[1]*k)
-    bend = (sh[0]+f*bx*k, sh[1]+by*k)
-    return hand, bend
+        pen.line([p, at(.12, 17)], fill=ink, width=14+2*grow); pen.ell(p[0], p[1], (12+grow)*k, (12+grow)*k, fill=ink)
 
 
-def pose_arm(s, side, sh, head, r):
-    hand, bend = arm_points(s.get('pose', 'idle'), side, s, sh, head, r)
-    q = s.get('pose_q', 1.)
-    if q < 1 and s.get('pose_prev'):
-        h0, b0 = arm_points(s['pose_prev'], side, s, sh, head, r)
-        hand = (lerp(h0[0], hand[0], q), lerp(h0[1], hand[1], q)); bend = (lerp(b0[0], bend[0], q), lerp(b0[1], bend[1], q))
-    t = s.get('t', 0.); k = s['scale']
-    if s.get('pose') == 'explain' and side == 'near':
-        hand = (hand[0]+8*k*math.sin(t*7), hand[1]+14*k*math.sin(t*5))
-    if s.get('pose') == 'point' and side == 'near':
-        hand = (hand[0]+s['f']*6*k*s.get('talk', 0), hand[1])
-    if s.get('pose') == 'raise' and side == 'near' and s.get('face') == 'angry':
-        hand = (hand[0]+10*k*math.sin(t*16), hand[1])
-    return hand, bend
+def soft_joint(a, j, b, cut=.22):
+    """Bone chain a-j-b with the joint slightly rounded."""
+    p = (lerp(j[0], a[0], cut), lerp(j[1], a[1], cut)); q = (lerp(j[0], b[0], cut), lerp(j[1], b[1], cut))
+    return [a]+bez(p, j, q, 8)+[b]
 
 
-def limb(pen, a, ctrl, b, width=11):
-    pen.line(bez(a, ctrl, b), width=width)
-
-
-def hand_blob(pen, p, k, r=14):
-    pen.ell(p[0], p[1], r*k, r*.85*k, fill=INK)
+def shoe(pen, ankle, k, toe, heel, ink=INK, grow=0):
+    """toe: -1..1 direction the foot points; heel: 0 flat .. 1 on the toes."""
+    x, y = ankle; tx = x+toe*24*k; hx = x-toe*7*k
+    pen.line([(hx, y-heel*13*k), (tx, y+heel*5*k)], fill=ink, width=19+2*grow)
 
 
 def draw(who, s):
     k = s['scale']; f = s['f']; x = s['x']; foot = s['foot']; t = s.get('t', 0.)
-    sit = s.get('sit', False)
-    W, H = int(560*k), int(1400*k)
-    origin = (x-W/2, foot-H+60*k)
+    sit = s.get('sit', False); man = who == 'husband'
+    r = s.get('rig') or K.Track([(0., s)]).rig(9.)
+    W, H = int(900*k), int(1400*k)
+    origin = (round(x-W/2), round(foot-H+60*k))
     pen = Pen((W, H), origin, k)
-    breathe = 2.5*k*math.sin(t*2.2+(0 if who == 'husband' else 1.3))
-    if who == 'husband':
-        hip_y = foot-(300 if not sit else 150)*k; sh_y = hip_y-230*k+breathe; hr = 118*k
-    else:
-        hip_y = foot-(300 if not sit else 150)*k; sh_y = hip_y-215*k+breathe; hr = 112*k
-    sh = (x, sh_y)
-    bob = s.get('bob', 0.)
-    head = (x+f*4*k+bob*.3*f, sh_y-hr+6*k-bob)
-    # shadow
-    pen.ell(x, foot+4*k, 100*k, 13*k, fill=(0, 0, 0, 70))
-    # legs / skirt
-    if who == 'husband':
-        for dx in (-30, 30):
-            if sit:
-                pen.line([(x+dx*.6*k, hip_y), (x+dx*1.3*k, hip_y+20*k), (x+dx*1.3*k, foot-6*k)], fill=TROUSER, width=26)
-                fx = x+dx*1.3*k
-            else:
-                pen.line([(x+dx*.6*k, hip_y), (x+dx*k, foot-6*k)], fill=TROUSER, width=26)
-                fx = x+dx*k
-            pen.ell(fx+(8 if dx > 0 else -8)*k, foot-4*k, 22*k, 10*k, fill=INK)
-    else:
-        if sit:
-            pen.poly([(x-62*k, hip_y-20*k), (x+62*k, hip_y-20*k), (x+110*k, hip_y+30*k), (x+96*k, foot-8*k),
-                      (x-96*k, foot-8*k), (x-110*k, hip_y+30*k)], RED)
-        else:
-            pen.poly([(x-62*k, hip_y-20*k), (x+62*k, hip_y-20*k), (x+96*k, foot-8*k), (x-96*k, foot-8*k)], RED)
-        for i in range(-2, 3):
-            pen.line([(x+i*10*k, hip_y+30*k), (x+i*22*k, foot-14*k)], fill=DRED, width=4, round_caps=False)
-        pen.line([(x-93*k, foot-26*k), (x+93*k, foot-26*k)], fill=GOLD, width=10, round_caps=False)
-        for dx in (-30, 30):
-            pen.ell(x+dx*k, foot-3*k, 18*k, 9*k, fill=INK)
-    # torso
-    if who == 'husband':
-        pen.poly([(x-62*k, sh_y+8*k), (x+62*k, sh_y+8*k), (x+74*k, hip_y+18*k), (x-74*k, hip_y+18*k)], SHIRT)
-        pen.poly([(x-46*k, sh_y+60*k), (x-18*k, sh_y+60*k), (x-18*k, sh_y+92*k), (x-46*k, sh_y+92*k)], SHIRT, SHIRT_D, 4)
-        for j in range(4):
-            pen.ell(x, sh_y+(60+50*j)*k, 4*k, 4*k, fill=(240, 240, 236, 255))
-        pen.poly([(x-30*k, sh_y+6*k), (x, sh_y+40*k), (x-6*k, sh_y+6*k)], (240, 240, 236, 255), INK, 4)
-        pen.poly([(x+30*k, sh_y+6*k), (x, sh_y+40*k), (x+6*k, sh_y+6*k)], (240, 240, 236, 255), INK, 4)
-        sw = 58
-    else:
-        pen.poly([(x-52*k, sh_y+6*k), (x+52*k, sh_y+6*k), (x+60*k, hip_y-12*k), (x-60*k, hip_y-12*k)], RED)
-        # pallu over the shoulder away from the partner
-        pen.poly([(x+f*58*k, hip_y-14*k), (x+f*20*k, hip_y-14*k), (x-f*50*k, sh_y+4*k), (x-f*20*k, sh_y+2*k)], DRED, INK, 4)
-        pen.line([(x+f*58*k, hip_y-14*k), (x-f*20*k, sh_y+2*k)], fill=GOLD, width=8)
-        sw = 50
-    near_sh = (x+f*sw*k, sh_y+20*k); far_sh = (x-f*sw*k, sh_y+20*k)
-    pose = s.get('pose', 'idle')
-    over_head = pose in ('scratch', 'facepalm', 'chin', 'oops', 'call') or (s.get('pose_prev') in ('scratch', 'facepalm', 'chin', 'oops', 'call') and s.get('pose_q', 1) < 1)
-    nh, nb = pose_arm(s, 'near', near_sh, head, hr)
-    fh, fb = pose_arm(s, 'far', far_sh, head, hr)
-    crossed = pose == 'crossed'
+    breathe = 2.5*k*math.sin(t*2.2+(0 if man else 1.3))
+    hr = (118 if man else 112)*k; spine = (230 if man else 215)*k
+    air = r.get('air', 0.)*k; walk = r.get('walk', 0.); wdir = r.get('walk_dir', 1)*f
+    ground = foot; foot -= air
+    # pelvis, then the spine leaning from it
+    hip = (x+f*r['px']*k*(0 if sit else 1), foot-(150 if sit else 300)*k+r['py']*k*(.3 if sit else 1))
+    lean = math.radians(r['lean'])
+    chest = (hip[0]+f*math.sin(lean)*spine, hip[1]-math.cos(lean)*spine-r['rise']*k*.35+breathe)
+    bend = (hip[0]+f*math.sin(lean*.45)*spine*.5, hip[1]-spine*.5)     # belly stays behind: a curved back
+    tilt = math.radians(r['tilt'])*f; yaw = r['yaw']; narrow = 1-.2*abs(max(-1., min(1., yaw)))
+    side_shift = f*yaw*16*k
 
-    def arms():
-        limb(pen, far_sh, fb, fh); hand_blob(pen, fh, k)
-        limb(pen, near_sh, nb, nh)
-        if s.get('prop'):
-            draw_prop(pen, s['prop'], nh, s, 25*math.sin(t*16) if pose == 'raise' and s.get('face') == 'angry' else 0)
-        hand_blob(pen, nh, k)
-        if who == 'wife':
-            for i, (hx, hy) in enumerate((nh, fh)):
-                pen.ell(hx-f*4*k, hy+18*k, 13*k, 5*k, outline=GOLD, width=4)
-    if not over_head:
-        arms()
-    # head
-    if who == 'wife':
-        pen.ell(head[0]-f*80*k, head[1]-hr+8*k, 40*k, 38*k, fill=INK)          # bun at the back
-        pen.ell(head[0]-f*78*k, head[1]-hr-16*k, 8*k, 8*k, fill=(255, 140, 160, 255))
+    def body(u, v):
+        """Torso point: u = units sideways, v = 0 at the shoulders .. 1 at the hips."""
+        q = 1-v; cx = (1-q)**2*hip[0]+2*q*(1-q)*bend[0]+q*q*chest[0]; cy = (1-q)**2*hip[1]+2*q*(1-q)*bend[1]+q*q*chest[1]
+        ang = tilt*q+f*lean*(.4+.6*q)
+        return (cx+u*k*narrow*math.cos(ang), cy+u*k*narrow*math.sin(ang))
+
+    neck = body(0, 0)
+    rest_head = (chest[0]+f*4*k, chest[1]-hr+6*k)
+    # the head leads the lean a little and hangs forward/down with hx, hy
+    head = (neck[0]+f*(4+r['hx'])*k+f*math.sin(lean*.8+math.radians(r['htilt'])*.55)*hr*.9,
+            neck[1]-hr*(.9*math.cos(lean*.8)+.1)+(6+r['hy']+r['rise']*.25)*k)
+    # shadow stays on the floor
+    sq = 1-.35*min(1., air/(60*k) if air else 0.)
+    pen.ell(hip[0]*.6+x*.4, ground+4*k, 100*k*sq, 13*k*sq, fill=(0, 0, 0, 70))
+    # arms: angles from the rig, then hands pinned to the head / hips are corrected and the elbow re-solved
+    arms = []; sw = 58 if man else 50
+    for side, a, b, m, shape in (('far', r['f1'], r['f2'], -1, r['hands'][1]), ('near', r['n1'], r['n2'], 1, r['hands'][0])):
+        sh = body(m*f*sw, .09); sh = (sh[0], sh[1]-r['rise']*k*.65)
+        up, fore = r[side[0]+'_up'], r[side[0]+'_fore']; e, h = K.arm_joints(a, b, up, fore, side)
+        hw, pw = r[side[0]+'_head'], r[side[0]+'_hip']
+        rest_sh = (chest[0]+m*f*sw*k, chest[1]+20*k)
+        dx, dy = pw*((hip[0]-sh[0])+m*f*sw*k), pw*((hip[1]-sh[1])-(spine-20*k))
+        if abs(dx)+abs(dy) > .5: e, h = K.solve(h[0]+f*dx/k, h[1]+dy/k, up, fore, e)
+        dx = f*hw*((head[0]-sh[0])-(rest_head[0]-rest_sh[0]))/k; dy = hw*((head[1]-sh[1])-(rest_head[1]-rest_sh[1]))/k
+        e = (e[0]+dx*.4, e[1]+dy*.4); h = (h[0]+dx, h[1]+dy)
+        E = (sh[0]+f*e[0]*k, sh[1]+e[1]*k); P = (sh[0]+f*h[0]*k, sh[1]+h[1]*k)
+        arms.append((side, sh, E, P, shape, hw))
+
+    for side, sh, e, h, shape, _ in arms:
+        pen.line(soft_joint(sh, e, h), fill=RIM, width=11+2*EDGE)
+        hand_shape(pen, h, e, 'fist' if side == 'near' and s.get('prop') else shape, k, f, RIM, EDGE)
+    # feet: near = partner side
+    feet = [(x+f*r[c]*k, foot-6*k-r[c+'_up']*k, r.get(c+'_heel', 0.), 1 if c == 'foot_n' else -1) for c in ('foot_f', 'foot_n')]
+    if man:
+        legs = []
+        for fx, fy, heel, side in feet:
+            sx = side*f; h0 = (hip[0]+sx*18*k, hip[1])
+            if sit:
+                fx = x+sx*39*k; fy = foot-6*k; path = [h0, (fx, hip[1]+20*k), (fx, fy)]
+            else:
+                ankle = (fx, fy-heel*10*k); dx, dy = ankle[0]-h0[0], ankle[1]-h0[1]; d = math.hypot(dx, dy) or 1.
+                L = (K.THIGH+K.SHIN)*k; out = math.sqrt(max(0., (L/2)**2-(d/2)**2))
+                way = lerp(sx*.4, wdir, walk)       # knees go outwards standing, forwards walking
+                knee = (h0[0]+dx/2+out*way*dy/d, h0[1]+dy/2-out*way*dx/d); path = soft_joint(h0, knee, ankle, .3)
+            legs.append((path, ((fx, fy+(2-8*heel)*k), k, lerp(sx*.55, wdir, walk), heel)))
+        for path, sh in legs:
+            pen.line(path, fill=RIM, width=26+2*EDGE); shoe(pen, *sh, ink=RIM, grow=EDGE)
+        for path, sh in legs:
+            pen.line(path, fill=TROUSER, width=26); shoe(pen, *sh)
+    else:
+        xs = sorted(q[0] for q in feet); spread = 66*k
+        lag = -wdir*walk*10*k                          # the hem trails behind
+        flare = 6*k*walk*math.sin(t*9)
+        hl, hrx = min(xs[0]-spread*.8, x-84*k)-12*k*(1-walk)+lag+flare, max(xs[1]+spread*.8, x+84*k)+12*k*(1-walk)+lag+flare
+        hem = foot-8*k; top = hip[1]-20*k
+        for fx, fy, heel, side in feet:
+            shoe(pen, (fx, fy+3*k), k*.8, lerp(side*f*.4, wdir, walk), heel)
+        front = max(q[0]*wdir for q in feet)*wdir if walk else x
+        knee = walk*.5*(front-x)                       # the forward knee pushes the cloth
+        l, rr = hip[0]-62*k*narrow, hip[0]+62*k*narrow
+        kl, kr = lerp(l, hl, .5)+min(0., knee), lerp(rr, hrx, .5)+max(0., knee)
+        if sit:
+            pen.poly([(l, top), (rr, top), (x+110*k, hip[1]+30*k), (x+96*k, hem), (x-96*k, hem), (x-110*k, hip[1]+30*k)], RED)
+            hl, hrx = x-96*k, x+96*k
+        else:
+            pen.poly([(l, top)]+[(rr, top)]+bez((rr, top), (kr, (top+hem)/2), (hrx, hem), 10)[1:]
+                     + bez((hl, hem), (kl, (top+hem)/2), (l, top), 10)[:-1], RED)
+        c0, c1 = hip[0], (hl+hrx)/2
+        for i in range(-2, 3):
+            pen.line(bez((c0+i*10*k, hip[1]+30*k), ((c0+c1)/2+i*16*k+knee*.5, (hip[1]+hem)/2), (c1+i*22*k*(hrx-hl)/(192*k), hem-6*k), 8),
+                     fill=DRED, width=4, round_caps=False)
+        pen.line([(hl+3*k, hem-18*k), (hrx-3*k, hem-18*k)], fill=GOLD, width=10, round_caps=False)
+    # torso
+    down = [i/6 for i in range(7)]
+    if man:
+        edge = lambda sgn: [body(sgn*lerp(62, 74, v)/(narrow if v > .9 else 1), v+(.078 if v == 1 else 0)) for v in down]
+        pen.poly(edge(-1)+edge(1)[::-1], SHIRT)
+        u0 = side_shift/k
+        pen.poly([body(u0*.7+u, v) for u, v in ((-46, .26), (-18, .26), (-18, .4), (-46, .4))], SHIRT, SHIRT_D, 4)
+        for j in range(4):
+            c = body(u0, .26+.217*j); pen.ell(c[0], c[1], 4*k, 4*k, fill=(240, 240, 236, 255))
+        for sgn in (-1, 1):
+            pen.poly([body(u0*.5+sgn*30, .026), body(u0, .174), body(u0*.5+sgn*6, .026)], (240, 240, 236, 255), INK, 4)
+    else:
+        edge = lambda sgn: [body(sgn*lerp(52, 60, v), .03+v*.915) for v in down]
+        pen.poly(edge(-1)+edge(1)[::-1], RED)
+        # pallu over the shoulder away from the partner
+        pen.poly([body(f*58, .935), body(f*20, .935), body(-f*50, .02), body(-f*20, .01)], DRED, INK, 4)
+        pen.line([body(f*58, .935), body(-f*20, .01)], fill=GOLD, width=8)
+    def draw_arm(arm):
+        side, sh, e, h, shape, _ = arm
+        pen.line(soft_joint(sh, e, h), width=11)
+        if side == 'near' and s.get('prop'):
+            draw_prop(pen, s['prop'], h, s, 25*math.sin(t*16) if s.get('pose') == 'raise' and s.get('face') == 'angry' else 0)
+            shape = 'fist'
+        hand_shape(pen, h, e, shape, k, f)
+        if not man:
+            c = (lerp(h[0], e[0], .16), lerp(h[1], e[1], .16)); d = math.hypot(h[0]-e[0], h[1]-e[1]) or 1.
+            nx, ny = -(h[1]-e[1])/d*11*k, (h[0]-e[0])/d*11*k
+            pen.line([(c[0]-nx, c[1]-ny), (c[0]+nx, c[1]+ny)], fill=GOLD, width=6)      # bangle
+    for arm in arms:
+        if arm[5] < .35: draw_arm(arm)
+    # head on its own layer so it can tilt
+    R = 2.1*hr; hp = Pen((int(2*R), int(2*R)), (head[0]-R, head[1]-R), k); s = dict(s, turn=max(-1., min(1., yaw))*.62)
+    draw_head(hp, who, head, hr, s, yaw)
+    ang = f*(r['htilt']+r['lean']*.35)
+    him = hp.im.rotate(-ang, Image.Resampling.BICUBIC) if abs(ang) > .15 else hp.im
+    paste_over(pen.im, him, (round((head[0]-R-origin[0])*SS), round((head[1]-R-origin[1])*SS)))
+    for arm in arms:
+        if arm[5] >= .35: draw_arm(arm)
+    im = pen.im.resize((W, H), Image.Resampling.LANCZOS)
+    return im, origin
+
+
+def paste_over(im, top, at):
+    x, y = at; cx, cy = max(0, -x), max(0, -y)
+    im.alpha_composite(top, (max(0, x), max(0, y)), (cx, cy, min(top.width, im.width-x), min(top.height, im.height-y)))
+
+
+def draw_head(pen, who, head, hr, s, yaw):
+    k = s['scale']; f = s['f']; turn = s['turn']*f; shift = 1.0*hr*math.sin(turn)
+    if who == 'wife':   # bun at the back: it swings round when she turns away
+        b = -f*max(-1., min(1., (yaw+.1)/.15))
+        pen.ell(head[0]+b*80*k, head[1]-hr+8*k, 40*k, 38*k, fill=INK)
+        pen.ell(head[0]+b*78*k, head[1]-hr-16*k, 8*k, 8*k, fill=(255, 140, 160, 255))
     pen.ell(head[0], head[1], hr*1.06, hr, fill=SKIN, outline=INK, width=7)
     if who == 'husband':
         pen.chord(head[0], head[1]-hr*.41, hr*.95, hr*.61, 200, 340, INK)
     else:
         pen.chord(head[0], head[1]-hr*.335, hr*1.07, hr*.685, 185, 355, INK)
-        pen.line([(head[0], head[1]-hr*1.0), (head[0], head[1]-hr*.62)], fill=SKIN, width=4, round_caps=False)
-        pen.line([(head[0], head[1]-hr*.98), (head[0], head[1]-hr*.66)], fill=SINDOOR, width=3, round_caps=False)
+        part = [(head[0]+shift*.55, head[1]-hr*.985), (head[0]+shift*.9, head[1]-hr*.63)]
+        pen.line(part, fill=SKIN, width=4, round_caps=False); pen.line(part, fill=SINDOOR, width=3, round_caps=False)
         ey = head[1]+.08*hr
-        pen.ell(head[0], ey-41*k, 7*k, 7*k, fill=SINDOOR)
+        pen.ell(head[0]+1.06*hr*math.sin(turn), ey-41*k, 7*k, 7*k, fill=SINDOOR)
         for sx in (-1, 1):
-            pen.ell(head[0]+sx*hr*1.02, head[1]+.25*hr+7*k, 7*k, 7*k, fill=GOLD, outline=INK, width=2)
+            if sx*turn < .32:      # the ear on the far side goes out of view
+                pen.ell(head[0]+sx*hr*1.02+(shift*.35 if sx*turn < 0 else 0), head[1]+.25*hr+7*k, 7*k, 7*k, fill=GOLD,
+                        outline=INK, width=2)
     draw_face(pen, who, head[0], head[1], hr, s)
     draw_marks(pen, head[0], head[1], hr, s)
-    if over_head:
-        arms()
-    im = pen.im.resize((W, H), Image.Resampling.LANCZOS)
-    return im, (int(round(origin[0])), int(round(origin[1])))
