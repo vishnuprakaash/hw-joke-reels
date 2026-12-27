@@ -16,6 +16,7 @@ For 2026-12-29. Idea #107 (27/30, Depth 4): the highest-scoring unbuilt idea.
 - Simple at one listen: 60 words, longest line 10 words, everyday words, one place, no time jump. PASS.
 - Depth: the last line reveals that his silly answer was true: he really does know how to find her. Without it there is
   still a small story (she denies it, then does it). PASS.
+- Relatable: bargaining over every price is in most homes. Tag the one who always asks "How much did you pay for this?" PASS.
 - Comedy score: Su 4, P 5, F 4, R 4, S 5, D 4 = 26/30 (idea bank said 27: the six scores add up to 26).
 
 ## Script

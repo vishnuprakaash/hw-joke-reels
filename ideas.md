@@ -3,7 +3,7 @@
 The daily run builds only ideas that pass the **comedy gate** in `SCORING.md` (Vishnu's rule, 2026-12-15: audit before you build).
 Every day it also adds at least 5 fresh ideas and runs each through the gate. Add your own ideas with status `new`; a `!` in front of the score forces it next.
 
-Score = Surprise + One-step punch + Fresh detail + Relatable + Share/tag + Depth (each 1 to 5, max 30). Build only `pass` ideas with Su 4+, P 4+ and D 4+.
+Score = Surprise + One-step punch + Fresh detail + Relatable + Share/tag + Depth (each 1 to 5, max 30). Build only `pass` ideas with Su 4+, P 4+, R 4+ (relatable, Vishnu 2026-12-27) and D 4+.
 `thin` = funny enough but too shallow (Depth 3 or less): deepen it before building. All unbuilt passing ideas were scored for depth on 2026-12-27;
 older done and failed ideas keep their score out of 25 and show "-" for depth.
 Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rewarded familiar situations, not jokes).
