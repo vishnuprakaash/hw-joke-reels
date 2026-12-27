@@ -6,12 +6,17 @@ usage: make_voices.py [--engine gemini|edge]
   edge:             free Microsoft edge-tts voices, no key needed (pip install edge-tts).
 The lines, voices and acting notes live in voices.json next to this file. Each line
 is made separately so the joke timing is fully controlled afterwards by retime.py.
+Reels with more than BATCH_OVER lines are made in 2 Gemini requests instead (all of one person's lines in one go, cut
+apart at the long pauses), because the free quota is 10 requests a day per model. For those, each line can have a short
+"tag" in voices.json (e.g. "sleepy") and "batch_style" gives each person's overall acting note.
 """
 import argparse, base64, json, os, re, subprocess, sys, time, urllib.error, urllib.request
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 # 3.1 first: gemini-3.8-flash-tts reads the 'Say ...:' acting note aloud
 MODELS = ['gemini-3.1-flash-tts-preview', 'gemini-3.8-flash-tts', 'gemini-2.5-flash-preview-tts']
+BATCH_OVER = 7
+BATCH_MODELS = [MODELS[0], MODELS[2]]   # never 3.8 here, for the same reason
 CFG = json.loads((ROOT/'voices.json').read_text())
 
 
@@ -73,6 +78,37 @@ def edge(line, raw):
                     '--write-media', str(raw)], check=True)
 
 
+def pcm_silences(data, sr=24000, hop=.02, floor_db=-38):
+    """(start, end) of every quiet stretch in raw 16-bit PCM, in seconds, plus the speech start and end."""
+    import numpy as np
+    x = np.frombuffer(data[:len(data)//2*2], dtype='<i2').astype(np.float64); h = round(hop*sr); n = len(x)//h
+    rms = np.sqrt((x[:n*h].reshape(n, h)**2).mean(1)+1e-9)
+    on = np.flatnonzero(20*np.log10(rms/rms.max()) > floor_db)
+    gaps = [((a+1)*hop, b*hop) for a, b in zip(on[:-1], on[1:]) if b-a > 1]
+    return gaps, on[0]*hop, (on[-1]+1)*hop
+
+
+def gemini_batch(lines, who, models):
+    """One request with all of one person's lines; returns raw PCM per line, cut in the middle of the longest pauses."""
+    body = ' [long pause] [long pause] '.join(
+        (f"[{l['tag']}] " if l.get('tag') else '')+speakable(l['text']) for l in lines)
+    text = f"{CFG['batch_style'][who]}: {body}"
+    for m in models:
+        try:
+            data = gemini_retry(m, CFG['gemini_voices'][who], text)
+        except Exception as e:
+            print('model', m, 'failed:', e, file=sys.stderr); continue
+        gaps, first, last = pcm_silences(data)
+        cuts = sorted(sorted(gaps, key=lambda g: g[0]-g[1])[:len(lines)-1])
+        inner = [g[1]-g[0] for g in gaps if g not in cuts]
+        if len(cuts) < len(lines)-1 or (cuts and min(b-a for a, b in cuts) < max([.35]+inner)*1.15):
+            print(f'model {m}: the pauses between {who} lines are not clear, trying the next model', file=sys.stderr); continue
+        edges = [max(0, first-.1)]+[(a+b)/2 for a, b in cuts]+[last+.1]
+        print(who, len(lines), 'lines in one request via', m)
+        return [data[round(a*24000)*2:round(b*24000)*2] for a, b in zip(edges, edges[1:])]
+    raise SystemExit(f'no Gemini TTS model gave clean {who} lines')
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--engine', choices=['gemini', 'edge'], default='gemini')
@@ -93,12 +129,21 @@ def make(a):
     out = ROOT/'audio'/'voice_lines'; out.mkdir(parents=True, exist_ok=True)
     model = None
     files = []
+    every = CFG['lines']+([CFG['ending']] if CFG.get('ending') else [])
+    batched = {}
+    if a.engine == 'gemini' and len(every) > BATCH_OVER and CFG.get('batch_style'):
+        for who in dict.fromkeys(l['speaker'] for l in every):
+            idx = [i for i, l in enumerate(every) if l['speaker'] == who]
+            batched.update(zip(idx, gemini_batch([every[i] for i in idx], who, BATCH_MODELS)))
+        model = 'gemini batch'
     # the end card can be voiced too (voices.json "ending"); it is made last and placed by retime.py
-    for i, line in enumerate(CFG['lines']+([CFG['ending']] if CFG.get('ending') else [])):
+    for i, line in enumerate(every):
         who = line['speaker']
         raw = out/f'{i+1}_{who}.bin'
         if a.engine == 'edge':
             edge(line, raw); data = raw.read_bytes(); model = 'edge-tts'
+        elif i in batched:
+            data = batched[i]; raw.write_bytes(data)
         else:
             for m in ([model] if model else MODELS):
                 try:

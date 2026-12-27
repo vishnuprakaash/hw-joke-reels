@@ -1,0 +1,88 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "batch_style": {
+    "wife": "Say each line like a real Indian wife talking to her husband at bedtime, at a brisk natural pace, no long pauses, Indian English accent",
+    "husband": "Say each line like a real Indian husband talking to his wife at bedtime, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent"
+  },
+  "lines": [
+    {
+      "speaker": "wife",
+      "tag": "sleepy",
+      "style": "Say sleepy, routine question, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Did you lock the door?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "bored",
+      "style": "Say bored, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Yes, I did."
+    },
+    {
+      "speaker": "wife",
+      "tag": "sleepy",
+      "style": "Say sleepy, checking, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "And the gas?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "irritated",
+      "style": "Say irritated, complaining, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Yes! Ten years, the same questions every night!"
+    },
+    {
+      "speaker": "wife",
+      "tag": "teasing",
+      "style": "Say teasing, a little hurt, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "And when I go to my mother's?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "smug",
+      "style": "Say smug and satisfied, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Then I will finally sleep in peace!"
+    },
+    {
+      "speaker": "wife",
+      "tag": "worried",
+      "style": "Say worried, on the phone, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Hello? It's midnight! What happened?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "tired",
+      "style": "Say tired and sheepish, on the phone, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "I can't sleep. Ask me."
+    },
+    {
+      "speaker": "wife",
+      "tag": "confused",
+      "style": "Say confused, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Ask you what?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "shy",
+      "style": "Say soft and shy, a little embarrassed, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "What you ask me every night."
+    },
+    {
+      "speaker": "wife",
+      "tag": "touched, tender",
+      "style": "Say melting, very tender, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Aww! Did you lock the door?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "flat, realizing",
+      "style": "Say flat, suddenly realizing something, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "One minute."
+    }
+  ]
+}

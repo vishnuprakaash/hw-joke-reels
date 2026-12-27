@@ -25,6 +25,12 @@ look (down/up/away/camera), marks (list: sweat, vein, blush, tear, question, exc
             {"kind": "suitcase" | "backpack", "x": centre, "y": bottom, "w": .., "h": .., "color": "#2f7f86",
             "label": "HIS", "label_show": {...}} in 1080x1920 pixels; label_show takes times as for board items.
             The label is a paper tag that pops onto the bag. Drawn in list order, in front of the people.
+  split     optional phone call between two places, from one line to the end (see draw_split below):
+            {"line": "w4", "lead": 2.4, "card": 1.7, "text": [[lead, highlight, tail], ...],
+            "rooms": {"husband": "bedroom", "wife": "living"}, "opening": {"husband": {...}, "wife": {...}}}.
+            `lead` seconds before that line a dark card shows `text` ("3 nights later") for `card` seconds, then the
+            screen splits, one person and room per side. Give that line a "gap_before" of lead + about 0.7 seconds.
+Extra acting key: exit (true): the person runs out of the picture, away from the partner (stays gone).
 Mouths move with the real voice (audio/dialogue_timeline.wav), and both people blink and breathe.
 """
 from functools import lru_cache
@@ -97,7 +103,12 @@ def build_events():
     return ev
 
 
+SPLIT = PLAN.get('split')
+SPLIT_T = L[SPLIT['line']]['start']-SPLIT.get('lead', 2.4) if SPLIT else None   # the dark card starts here
 EVENTS = build_events()
+if SPLIT:
+    for w, a in SPLIT.get('opening', {}).items():
+        EVENTS[w].append((SPLIT_T, a)); EVENTS[w].sort(key=lambda e: e[0])
 
 
 def acting(who, t):
@@ -108,6 +119,7 @@ def acting(who, t):
         if 'pose' in a and a['pose'] != state.get('pose'):
             prev_pose = state.get('pose'); t_change = at
         state.update(a)
+        if a.get('exit'): state['exit_at'] = at
     state = dict(state)
     q = ease((t-t_change)/.22)
     if prev_pose and q < 1:
@@ -161,9 +173,12 @@ def blinking(who, t):
     return False
 
 
-def person_state(who, t):
-    s = dict(PLACE[who]); s.update(acting(who, t)); s['t'] = t
+def person_state(who, t, place=None):
+    s = dict(place or PLACE[who]); s.update(acting(who, t)); s['t'] = t
     talk = talk_amount(who, t)
+    if s.get('exit') and t >= s['exit_at']:   # turn round and run off
+        u = t-s['exit_at']; s['f'] = -s['f']
+        s['x'] += s['f']*(max(0., u-.12)*1500)*s['scale']; s['foot'] -= abs(math.sin(u*16))*22*s['scale']
     s['talk'] = talk; s['bob'] = 6*talk*s['scale']; s['blink'] = blinking(who, t)
     return s
 
@@ -278,9 +293,9 @@ def top_shade(width):
     return Image.fromarray(a)
 
 
-@lru_cache(maxsize=2)
-def background(width):
-    im = Image.open(ROOM_DIR/f'{ROOM}.png').convert('RGBA')
+@lru_cache(maxsize=4)
+def background(width, room=ROOM):
+    im = Image.open(ROOM_DIR/f'{room}.png').convert('RGBA')
     return im.resize((width, round(width*16/9)), Image.Resampling.LANCZOS) if im.width != width else im
 
 
@@ -497,8 +512,55 @@ def draw_luggage(im, t):
         im.alpha_composite(tag, (round(b['x']-tag.width/2), round(b['y']-b['h']/2-tag.height/2)))
 
 
+# ---------------------------------------------------------------- phone call between two places
+@lru_cache(maxsize=2)
+def seat_in(room, spot):
+    return json.loads((ROOM_DIR/f'{room}.json').read_text())[spot]
+
+
+def split_half(who, t):
+    """One 540-wide side: that person alone in their own room, drawn at full sharpness at the zoomed size."""
+    room = SPLIT['rooms'][who]; left = PLACE[who]['f'] == 1
+    sx, sy = seat_in(room, 'seat_left' if left else 'seat_right')
+    z = 1.5
+    if who == LINES[-1]['speaker'] and len(LINES) > 1:   # slow push in during the silent beat
+        a = LINES[-2]['end']; z *= mix(1, 1.09, ease((t-a)/max(.3, LINES[-1]['start']-a)))
+    z *= 1+.006*math.sin(t*.7)
+    w, h = 540/z, 1920/z
+    x0 = clamp(sx-w/2, 0, 1080-w); y0 = clamp(sy-h*.56, 0, 1920-h)
+    im = background(1080, room).transform((540, 1920), Image.Transform.AFFINE, (1/z, 0, x0, 0, 1/z, y0),
+                                          Image.Resampling.BICUBIC)
+    k = SEAT_K*z
+    place = dict(PLACE[who], x=(sx-x0)*z, foot=(sy-y0)*z+150*k, scale=k, sit=True)
+    spr, pos = C.draw(who, person_state(who, t, place))
+    if -spr.width < pos[0] < 540:
+        im.alpha_composite(spr, (max(pos[0], 0), max(pos[1], 0)), (max(-pos[0], 0), max(-pos[1], 0)))
+    return im
+
+
+def draw_split(t):
+    if t < SPLIT_T+SPLIT.get('card', 1.7):   # the dark "3 nights later" card
+        im = Image.new('RGBA', (1080, 1920), (18, 16, 24, 255)); q = ease((t-SPLIT_T)/.2)
+        for j, (lead, emph, tail) in enumerate(SPLIT['text']):
+            spans = tuple((x, c) for x, c in [(lead, WHITE), (emph, '#f2c35e'), (tail, WHITE)] if x)
+            size = 92 if j == 0 else 58
+            while sum(font(size).getlength(x) for x, _ in spans) > 940: size -= 1
+            spr = text_sprite(spans, size, True).copy(); spr.putalpha(spr.getchannel('A').point(lambda a: round(a*q)))
+            im.alpha_composite(spr, (round(540-spr.width/2), round(860+j*120-spr.height/2)))
+        return im
+    im = Image.new('RGBA', (1080, 1920), (18, 16, 24, 255))
+    for w in WHO:
+        im.paste(split_half(w, t), (0 if PLACE[w]['f'] == 1 else 540, 0))
+    im.paste((18, 16, 24, 255), (534, 0, 546, 1920))
+    return im
+
+
 # ---------------------------------------------------------------- frame
 def frame(t, width=1080, antialias=1):
+    if SPLIT and t >= SPLIT_T:
+        im = draw_split(t); draw_chat(im, t)
+        im.alpha_composite(top_shade(1080), (0, 0)); captions(im, t)
+        return im if width == 1080 else im.resize((width, round(width*16/9)), Image.Resampling.LANCZOS)
     im = background(1080).copy()
     draw_board(im, t)
     people = sorted(WHO, key=lambda w: PLACE[w]['foot'])  # further back first

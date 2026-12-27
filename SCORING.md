@@ -21,15 +21,31 @@ Write these down for the idea (in the done-log row's "Gate" notes for the one yo
 
 6. **Simple at one listen** (Vishnu, 2026-12-24: "Listener should understand without much complexity"): a first-time
    listener, hearing it once and not reading captions, gets both the setup and the punchline. It FAILS if any of these is not true:
-   - One situation, said plainly in the first line. No layered setup, no riddle to solve, no back story to guess.
-   - At most 10 words per spoken line and about 35 words in the whole reel; 4 lines is ideal, 20 seconds is the limit.
+   - One situation, said plainly in the first line. No riddle to solve, no back story to guess. The story may move once
+     in time or place ("3 nights later"), with a card on screen that says so.
+   - At most 10 words per spoken line. The whole reel is at most about 75 words, in up to 12 short lines.
    - Everyday words only: no jargon, and no technical rule the listener must know for the punchline to work.
-   - The punchline needs only the line just before it, not a word remembered from earlier.
-   - You can retell the whole joke in one short sentence.
+   - The punchline lands from the line just before it. A callback to an earlier line may make it richer, but nobody
+     should need to remember it to laugh.
+   - You can retell the whole joke in one or two short sentences.
+
+7. **Depth** (Vishnu, 2026-12-27: "Being easy to understand does not mean shallow"): simple words, but something true
+   underneath. It FAILS if any of these is missing:
+   - **A specific truth:** one precise thing couples do or feel, written as one sentence that starts "In a marriage, ...".
+     "Wives shop a lot" is a cliche; "the question that irritates you every night is the one you miss when she's away" is a truth.
+   - **A build-up of 2 or 3 beats:** each beat changes something (a position taken, then tested, then turned around).
+     Setup plus one comeback is a one-line gag, not a reel.
+   - **A layered or revealing punchline:** the laugh is instant, and it also shows something about them (who really needs
+     whom, what they were hiding, that the other one was right all along).
+   - **The next-day test:** take the last line away. Is there still a small story worth telling? If nothing is left, it is a gag.
+   Depth comes from the situation, never from harder words, extra facts or a longer explanation (test 6 still applies).
+
+**Length:** aim for 30 to 40 seconds, never over 60 (Vishnu, 2026-12-27). Longer only to give the build-up its beats, never
+to pad: a 25-second reel that passes test 7 is fine. `retime.py` stops the build above 60 seconds.
 
 An idea that ends on "silence", "wrong answer" or "she glares" is a situation, not a joke: it fails test 2.
 
-## Step 2. Comedy score (only for ideas that pass), each 1 to 5, total out of 25
+## Step 2. Comedy score (only for ideas that pass), each 1 to 5, total out of 30
 
 | Code | Factor | 5 means |
 | --- | --- | --- |
@@ -38,8 +54,11 @@ An idea that ends on "silence", "wrong answer" or "she glares" is a situation, n
 | F | Fresh detail | A specific detail viewers haven't seen in a hundred couple reels (a number, a brand, a very Indian specific) |
 | R | Relatable | Almost every Indian married couple has lived it |
 | S | Share/tag | Viewers will send it: "this is literally us", "tag your husband" |
+| D | Depth | A precise truth about marriage, built over 2 or 3 beats, and the punchline reveals something about them |
 
-An idea needs **Su 4+ and P 4+** to be built. Ties: higher Su, then F.
+An idea needs **Su 4+, P 4+ and D 4+** to be built. Ties: higher D, then Su, then F.
+An idea that passes tests 1 to 6 but has D 3 or less is marked `thin`: keep it, and deepen it before it can be built
+(what is the truth under it? what is the beat before, and the beat after?). Then score it again.
 Score honestly and coldly: when in doubt, round down. Most ideas should fail; that is the point.
 
 ## Step 3. Script audit (after writing script.md, before voices or rendering)
@@ -47,7 +66,8 @@ Score honestly and coldly: when in doubt, round down. Most ideas should fail; th
 Re-run the gate on the written script, reading it as a stranger who sees only the lines before the punchline:
 - Is the punchline still a surprise, still the very last words, still one step?
 - Is it simple at one listen (gate test 6)? Count the words per line and check every point again on the final lines.
-- Can every line be cut shorter? Cut any line the punchline doesn't need (aim for 4 to 6 lines).
+- Is it deep enough (gate test 7)? Name the truth, the beats and what the punchline reveals. A one-line gag FAILS here.
+- Can every line be cut shorter? Cut any line the punchline doesn't need (8 to 12 short lines for a 30 to 40 second reel).
 - Is there a second ending after the punchline (an end card that restates or contradicts it)? The end card
   may only add a short tag that makes it funnier; otherwise make it text only or drop it.
 If the script fails, rewrite it once. If it still fails, drop the idea (status `cut`) and take the next one.
