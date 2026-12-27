@@ -8,10 +8,10 @@
 1. Explore: add at least 5 fresh ideas to `ideas.md` (status `new`). Use the idea sources in `SCORING.md`,
    check that none repeat anything in `done-log.md` or `ideas.md`.
    **Comedy gate (Vishnu's rule: audit before you build):** run every new idea through the gate in `SCORING.md`
-   (punchline, guess test, one-step test, victim test, not a stock joke, simple at one listen, depth). Mark it `pass`, `thin` (passes, but Depth 3 or less) or `fail` with a short reason,
+   (punchline, guess test, one-step test, victim test, not a stock joke, simple at one listen, depth, relatable). Mark it `pass`, `thin` (passes, but Depth 3 or less) or `fail` with a short reason,
    and give passing ideas the comedy score (Su, P, F, R, S, D, out of 30). Re-sort the table: passing ideas first, by score.
-   Pick: a `!` idea first, otherwise the highest-scoring `pass` idea with status `new` (Su 4+, P 4+ and D 4+) whose angle
-   differs from yesterday's reel in `done-log.md`. Never build a `fail` or `thin` idea, however relatable. If no idea has D 4+, deepen a `thin` one first.
+   Pick: a `!` idea first, otherwise the highest-scoring `pass` idea with status `new` (Su 4+, P 4+, R 4+ and D 4+) whose angle
+   differs from yesterday's reel in `done-log.md`. Never build a `fail` or `thin` idea, however relatable. If no idea has D 4+ and R 4+, deepen a `thin` one first.
    Double meaning is rare (Vishnu, 2026-12-15): pick a "Double meaning" idea only if none of the last 7 reels in
    `done-log.md` was one. When exploring, at most 1 of the day's new ideas may be a double meaning.
 2. New look (Vishnu, 2026-12-16; every reel from now on): `cp -r templates/toon-reel reels/NN-short-name` (NN = next number).
