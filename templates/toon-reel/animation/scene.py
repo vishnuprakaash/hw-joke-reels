@@ -284,7 +284,7 @@ def camera_params(t):
     end_at = PLAN.get('ending', {}).get('at', DURATION)
     q = ease((t-end_at+.3)/.5)
     z = mix(z, base_z, q); fx = mix(fx, mid, q)
-    z *= 1+.006*math.sin(t*.7)   # breathing camera
+    z *= 1+.006*(1+math.sin(t*.7))   # breathing camera, never below 1 (that shows a dark edge)
     return z, fx, fy
 
 

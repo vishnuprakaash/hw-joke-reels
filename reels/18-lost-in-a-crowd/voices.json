@@ -1,0 +1,76 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "batch_style": {
+    "wife": "Say each line like a real Indian wife talking to her husband at home, lively and expressive, at a brisk natural pace, no long pauses, Indian English accent",
+    "husband": "Say each line like a real Indian husband talking to his wife at home, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent"
+  },
+  "lines": [
+    {
+      "speaker": "wife",
+      "tag": "romantic, dreamy",
+      "style": "Say romantic, dreamy, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "If I get lost in a crowd, will you search?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "calm, matter of fact",
+      "style": "Say calm, matter of fact, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "No. I will go shopping."
+    },
+    {
+      "speaker": "wife",
+      "tag": "shocked, hurt",
+      "style": "Say shocked, hurt, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Shopping? I am lost, and you are shopping?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "explaining patiently",
+      "style": "Say explaining patiently, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "I will buy one shirt. Full price. No bargaining."
+    },
+    {
+      "speaker": "wife",
+      "tag": "cold, suspicious",
+      "style": "Say cold, suspicious, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "And how will that find me?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "confident",
+      "style": "Say confident, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "You will come running to bargain."
+    },
+    {
+      "speaker": "wife",
+      "tag": "offended",
+      "style": "Say offended, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Nonsense! I am not like that!"
+    },
+    {
+      "speaker": "husband",
+      "tag": "casual, a little louder",
+      "style": "Say casual, a little louder, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "By the way, this shirt was three thousand."
+    },
+    {
+      "speaker": "wife",
+      "tag": "outraged, loud",
+      "style": "Say outraged, loud, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Three thousand? For this? Which shop?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "soft, smug",
+      "style": "Say soft, smug, in a low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Found you."
+    }
+  ]
+}

@@ -10,9 +10,10 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 
 | # | Gate | Score | Su | P | F | R | S | D | Angle | Idea | Status |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 107 | pass | 27 | 4 | 5 | 4 | 4 | 5 | 4 | Married-life truths | "If I get lost in a crowd, how will you find me?" "I won't search. I'll buy a shirt at full price, no bargaining." "And?" "You'll come running." "That's not true!" "This shirt was two thousand." "Two thousand?! Which shop?!" "Found you." (deepened 2026-12-27: she proves him right) | new |
 | 98 | pass | 26 | 4 | 4 | 4 | 5 | 5 | 4 | Me vs my wife | "Five minutes." Me: 5 minutes. My wife: 50 minutes, and I complain. Then: "Coming, just one over left." She: "Your one over is the whole match." (the joke turns on him) | new |
 | 129 | pass | 26 | 4 | 4 | 4 | 5 | 4 | 5 | Home fights | Not speaking since the morning. She still puts down two cups of tea. He, hopeful: "So we are friends again?" "No." "Then why did you make mine?" "Habit." He sips: "There is no sugar." "That is the fight." | new |
+| 133 | pass | 26 | 4 | 4 | 4 | 5 | 4 | 5 | Married-life truths | She is out with friends for the evening. He, thrilled: "Whole house to myself!" He plans a movie, pizza, full volume. She comes home at 10: he is on the sofa, TV off. "Why didn't you watch it?" "I was waiting for you to talk in between." | new |
+| 134 | pass | 25 | 4 | 4 | 4 | 5 | 4 | 4 | Food | "Is there salt in the dal?" "It is perfect." "Tell me the truth!" "A little less." She tastes it: "It is perfect." "Then why did you ask?" "To check you." | new |
 | 130 | pass | 25 | 4 | 4 | 4 | 4 | 5 | 4 | Phone/WhatsApp life | "You take photos of food, sunsets, even parked cars. Never me!" He shows a folder: 400 photos of her. She melts, then scrolls: "Why am I asleep in all of them?" "It is the only time you let me finish." | new |
 | 56 | thin | 26 | 4 | 5 | 4 | 5 | 5 | 3 | Then vs now | Newlyweds: "You hang up first." "No, you." 10 years later the whole call is: "Milk?" "Got it." Click. | new |
 | 86 | thin | 25 | 4 | 5 | 4 | 5 | 5 | 3 | Me vs my wife | Split screen, "Shopping for 1 item". Me: walks in, buys it, leaves, 4 minutes. Her: 6 shops, buys 5 things, none of them the item. Him: "Did you get it?" Her: "It was not in my budget." | new |
@@ -25,6 +26,7 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 46 | thin | 24 | 4 | 4 | 4 | 5 | 4 | 3 | Married-life truths | EMI SMS arrives; both pretend to be asleep. | new |
 | 44 | thin | 24 | 4 | 5 | 3 | 5 | 4 | 3 | Married-life truths | Wedding album: "Who is that thin man?" "You." | new |
 | 50 | thin | 24 | 4 | 5 | 3 | 5 | 4 | 3 | Married-life truths | New Year resolution: "No fighting this year." 12:01 AM: fight over whose idea it was. | new |
+| 135 | thin | 23 | 4 | 4 | 4 | 4 | 4 | 3 | New Year | "What was your best moment of 2026?" He thinks: "When you said I was right." "When did I say that?" "I was dreaming." | new |
 | 124 | thin | 23 | 4 | 4 | 5 | 4 | 4 | 2 | New Year | Jan 1. "My resolution is no online shopping." Doorbell. "What's that?" "Last year's order." | new |
 | 118 | thin | 23 | 4 | 5 | 4 | 4 | 4 | 2 | Sleep/bedroom | "I don't snore. Prove it!" She holds up her phone: "Two lakh views." | new |
 | 108 | thin | 23 | 4 | 4 | 5 | 3 | 4 | 3 | Old age (same fights at 70) | At 70. "You never listen!" "Hearing aid. Battery is dead." "You don't wear a hearing aid." | new |
@@ -52,6 +54,7 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 49 | thin | 19 | 4 | 4 | 3 | 3 | 4 | 1 | Misheard words | "Let's have a baby..." He freezes, eyes wide. "...corn manchurian. I'm ordering." | new |
 | 34 | thin | 18 | 4 | 4 | 3 | 3 | 3 | 1 | Double meaning (clean reveal) | "Let's do it tonight, I'm so excited!" Reveal: filing income tax at midnight. | new |
 | 128 | pass | 28 | 4 | 5 | 4 | 5 | 5 | 5 | Wholesome middle-class love | Every night: "Did you lock the door? And the gas?" He: "Ten years, the same questions! When you go to your mother's I will finally sleep in peace!" 3 nights later, midnight, he calls: "I can't sleep. Ask me what you ask every night." She melts: "Did you lock the door?" He: "One minute." | done |
+| 107 | pass | 26 | 4 | 5 | 4 | 4 | 5 | 4 | Married-life truths | "If I get lost in a crowd, how will you find me?" "I won't search. I'll buy a shirt at full price, no bargaining." "And?" "You'll come running." "That's not true!" "This shirt was two thousand." "Two thousand?! Which shop?!" "Found you." (deepened 2026-12-27: she proves him right) | done |
 | 67 | pass | 23 | 4 | 5 | 4 | 5 | 5 | - | Married-life truths | "Fifteen years, not one romantic word." "Close your eyes... Today I paid the last EMI of our home loan." She, in tears: "Say it again." | done |
 | 80 | pass | 23 | 4 | 5 | 4 | 5 | 5 | - | Chart / types-of | Wife at a whiteboard, "Types of husbands": circles "Listens" and "Remembers". He: "And the middle one is me, right?" She: "The middle is only when his mother says it." (rewritten 2026-12-21: the empty-overlap punch was guessable) | done |
 | 59 | pass | 23 | 4 | 4 | 5 | 5 | 5 | - | Year-end | Her "2026 Wrapped" for him: top word "Hmm", minutes listening to wife: 4. His for her: "I'm not angry", said 1,248 times. | done |
@@ -141,3 +144,5 @@ Re-scored on 2026-12-15 with the comedy gate (old viral scores dropped: they rew
 | 31 | fail: weak | 13 | 2 | 4 | 2 | 3 | 2 | - | Double meaning (clean reveal) | "Let's take a break." He makes chai and biscuits. | new |
 | 23 | fail: stock | 13 | 1 | 4 | 1 | 4 | 3 | - | Home fights | "Just looking" turns into 6 bags; he carries all of them. | new |
 | 27 | fail: stock | 11 | 1 | 4 | 1 | 3 | 2 | - | Home fights | Gym from Monday. Monday never comes. | new |
+| 136 | fail: guessable (she finds it at once) | 16 | 2 | 4 | 2 | 5 | 3 | - | Home fights | "The ketchup is not in the fridge." She walks over and picks it up from the front shelf. | new |
+| 137 | fail: observation, no punch | 15 | 2 | 3 | 3 | 5 | 2 | - | Winter | He sets one alarm for the geyser; she sets one to remind him to switch it off. | new |
