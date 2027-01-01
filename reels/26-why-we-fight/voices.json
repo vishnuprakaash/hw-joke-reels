@@ -1,0 +1,76 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "batch_style": {
+    "wife": "Say each line like a real Indian wife talking to her husband at home, lively and expressive, at a brisk natural pace, no long pauses, Indian English accent",
+    "husband": "Say each line like a real Indian husband talking to his wife at home, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent"
+  },
+  "lines": [
+    {
+      "speaker": "wife",
+      "tag": "bright, like a teacher",
+      "style": "Say bright, like a teacher, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Look, I made a chart. Why we fight."
+    },
+    {
+      "speaker": "husband",
+      "tag": "surprised, pleased",
+      "style": "Say surprised, pleased, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Money is only five percent?"
+    },
+    {
+      "speaker": "wife",
+      "tag": "calm, agreeing",
+      "style": "Say calm, agreeing, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Yes."
+    },
+    {
+      "speaker": "husband",
+      "tag": "careful, nervous",
+      "style": "Say careful, nervous, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "And my mother?"
+    },
+    {
+      "speaker": "wife",
+      "tag": "calm, honest",
+      "style": "Say calm, honest, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Also five percent."
+    },
+    {
+      "speaker": "husband",
+      "tag": "proud, winning",
+      "style": "Say proud, winning, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "See? My mother is not the problem!"
+    },
+    {
+      "speaker": "husband",
+      "tag": "curious, cheerful",
+      "style": "Say curious, cheerful, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Then what is this big one?"
+    },
+    {
+      "speaker": "wife",
+      "tag": "flat, calm",
+      "style": "Say flat, calm, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Your tone."
+    },
+    {
+      "speaker": "husband",
+      "tag": "irritated, arguing loudly",
+      "style": "Say irritated, arguing loudly, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "My tone? What tone?!"
+    },
+    {
+      "speaker": "wife",
+      "tag": "calm, quiet, satisfied",
+      "style": "Say calm, quiet, satisfied, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "That one."
+    }
+  ]
+}

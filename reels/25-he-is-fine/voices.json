@@ -1,0 +1,76 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "batch_style": {
+    "wife": "Say each line like a real Indian wife talking to her husband at home, lively and expressive, at a brisk natural pace, no long pauses, Indian English accent",
+    "husband": "Say each line like a real Indian husband talking to his wife at home, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent"
+  },
+  "lines": [
+    {
+      "speaker": "wife",
+      "tag": "curious, excited",
+      "style": "Say curious, excited, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "You met Ramesh for three hours! How is he?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "casual, content",
+      "style": "Say casual, content, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "He is fine."
+    },
+    {
+      "speaker": "wife",
+      "tag": "curious",
+      "style": "Say curious, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "And his wife?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "casual, flat",
+      "style": "Say casual, flat, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Also fine."
+    },
+    {
+      "speaker": "wife",
+      "tag": "impatient",
+      "style": "Say impatient, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Three hours! No news?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "relaxed, happy",
+      "style": "Say relaxed, happy, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "No news. We talked about cricket."
+    },
+    {
+      "speaker": "wife",
+      "tag": "calm, proud",
+      "style": "Say calm, proud, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "I met his wife for two minutes."
+    },
+    {
+      "speaker": "wife",
+      "tag": "dramatic, sharing big news",
+      "style": "Say dramatic, sharing big news, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "They are moving to Canada. Tonight!"
+    },
+    {
+      "speaker": "husband",
+      "tag": "shocked, low voice",
+      "style": "Say shocked, low voice, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Canada? Tonight?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "slowly realising, a little sad",
+      "style": "Say slowly realising, a little sad, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "So that is why he hugged me."
+    }
+  ]
+}

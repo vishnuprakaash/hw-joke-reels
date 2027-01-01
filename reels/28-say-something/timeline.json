@@ -1,0 +1,458 @@
+{
+  "title": "Say something",
+  "fps": 30,
+  "room": "kitchen",
+  "cast": {
+    "husband": {
+      "spot": "left"
+    },
+    "wife": {
+      "spot": "right"
+    }
+  },
+  "opening": {
+    "husband": {
+      "face": "happy",
+      "pose": "idle",
+      "enter": true
+    },
+    "wife": {
+      "face": "neutral",
+      "pose": "crossed",
+      "look": "away"
+    }
+  },
+  "lines": [
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 0.35,
+      "end": 2.591,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "Why are you",
+              "",
+              ""
+            ],
+            [
+              "",
+              "so quiet?",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 1.86,
+          "lines": [
+            [
+              "Are you ",
+              "angry?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "thinking",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "deadpan",
+          "pose": "crossed",
+          "look": "away"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "nervous",
+            "pose": "scratch"
+          }
+        },
+        {
+          "at_end": 0.5,
+          "husband": {
+            "face": "nervous",
+            "pose": "idle"
+          },
+          "wife": {
+            "face": "deadpan",
+            "pose": "stop",
+            "look": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 4.491,
+      "end": 6.968,
+      "cards": [
+        {
+          "at": 4.491,
+          "lines": [
+            [
+              "Okay, sorry!",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 5.481,
+          "lines": [
+            [
+              "I forgot ",
+              "the milk.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "guilty",
+          "pose": "oops"
+        },
+        "wife": {
+          "face": "deadpan",
+          "pose": "stop"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "guilty",
+            "pose": "plead"
+          }
+        },
+        {
+          "at_end": 0.5,
+          "husband": {
+            "face": "nervous",
+            "pose": "idle"
+          },
+          "wife": {
+            "face": "deadpan",
+            "pose": "count"
+          }
+        },
+        {
+          "at_end": 1.1,
+          "husband": {
+            "face": "nervous",
+            "pose": "lean_back"
+          }
+        }
+      ],
+      "gap_before": 1.9
+    },
+    {
+      "id": "h3",
+      "speaker": "husband",
+      "start": 9.068,
+      "end": 10.32,
+      "cards": [
+        {
+          "at": 9.068,
+          "lines": [
+            [
+              "And I broke",
+              "",
+              ""
+            ],
+            [
+              "your ",
+              "favourite cup.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "guilty",
+          "pose": "facepalm"
+        },
+        "wife": {
+          "face": "deadpan",
+          "pose": "count"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.3,
+          "husband": {
+            "face": "guilty",
+            "pose": "idle"
+          },
+          "wife": {
+            "face": "shocked",
+            "pose": "hips"
+          }
+        },
+        {
+          "at_end": 1.0,
+          "husband": {
+            "face": "nervous",
+            "pose": "lean_back"
+          },
+          "wife": {
+            "face": "angry",
+            "pose": "lean_in",
+            "walk": "in"
+          }
+        }
+      ],
+      "gap_before": 2.1
+    },
+    {
+      "id": "h4",
+      "speaker": "husband",
+      "start": 12.42,
+      "end": 14.999,
+      "cards": [
+        {
+          "at": 12.42,
+          "lines": [
+            [
+              "Fine!",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 12.759,
+          "lines": [
+            [
+              "I gave my brother",
+              "",
+              ""
+            ],
+            [
+              "",
+              "twenty thousand!",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "nervous",
+          "pose": "hands_up"
+        },
+        "wife": {
+          "face": "angry",
+          "pose": "lean_in"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "guilty",
+            "pose": "plead",
+            "move": "jump"
+          },
+          "wife": {
+            "face": "shocked",
+            "pose": "hands_up"
+          }
+        },
+        {
+          "at_end": 0.8,
+          "husband": {
+            "face": "guilty",
+            "pose": "plead"
+          },
+          "wife": {
+            "face": "angry",
+            "pose": "hips"
+          }
+        }
+      ],
+      "gap_before": 2.1
+    },
+    {
+      "id": "h5",
+      "speaker": "husband",
+      "start": 16.899,
+      "end": 18.803,
+      "cards": [
+        {
+          "at": 16.899,
+          "lines": [
+            [
+              "Please!",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 17.534,
+          "lines": [
+            [
+              "",
+              "Say something!",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sad",
+          "pose": "plead"
+        },
+        "wife": {
+          "face": "angry",
+          "pose": "hips"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.3,
+          "wife": {
+            "face": "deadpan",
+            "pose": "idle",
+            "walk": "home"
+          }
+        }
+      ],
+      "gap_before": 1.9
+    },
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 21.103,
+      "end": 22.606,
+      "cards": [
+        {
+          "at": 21.103,
+          "lines": [
+            [
+              "I was eating",
+              "",
+              ""
+            ],
+            [
+              "a ",
+              "laddu.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "nervous",
+          "pose": "plead"
+        },
+        "wife": {
+          "face": "deadpan",
+          "pose": "offer",
+          "prop": "laddu",
+          "gesture": false
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.15,
+          "husband": {
+            "face": "shocked",
+            "pose": "oops",
+            "look": "camera",
+            "move": "jump"
+          },
+          "wife": {
+            "face": "angry",
+            "pose": "hips",
+            "prop": "laddu"
+          }
+        }
+      ],
+      "gap_before": 2.3
+    }
+  ],
+  "ending": {
+    "at": 23.056,
+    "lines": [
+      [
+        "She knew: nothing",
+        "",
+        ""
+      ],
+      [
+        "Now she knows: ",
+        "everything",
+        ""
+      ]
+    ],
+    "acting": {
+      "husband": {
+        "face": "guilty",
+        "pose": "slump",
+        "look": "camera"
+      },
+      "wife": {
+        "face": "angry",
+        "pose": "crossed",
+        "prop": null
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "h1",
+      "at": "end",
+      "offset": 0.6,
+      "kind": "pluck"
+    },
+    {
+      "line": "h2",
+      "at": "end",
+      "offset": 0.6,
+      "kind": "plink"
+    },
+    {
+      "line": "h3",
+      "at": "end",
+      "offset": 1.0,
+      "kind": "thud"
+    },
+    {
+      "line": "h4",
+      "at": "end",
+      "offset": 0.1,
+      "kind": "sting"
+    },
+    {
+      "line": "w1",
+      "at": "start",
+      "offset": -0.1,
+      "kind": "pluck"
+    },
+    {
+      "line": "w1",
+      "at": "end",
+      "offset": 0.05,
+      "kind": "sting"
+    },
+    {
+      "ending": true,
+      "kind": "pop"
+    }
+  ],
+  "duration_seconds": 26.06,
+  "timing_source": "retimed from dialogue_raw.wav"
+}

@@ -45,7 +45,7 @@ FACES = {
 }
 HAPPY_MOUTHS = {'smile', 'open_smile', 'small_smile', 'smirk'}
 
-PROPS = ('phone', 'ladle', 'cup', 'remote', 'paper', 'blank', 'cash', 'rose', 'spoon')
+PROPS = ('phone', 'ladle', 'cup', 'remote', 'paper', 'blank', 'cash', 'rose', 'spoon', 'laddu')
 
 
 def ease(x):
@@ -268,6 +268,10 @@ def draw_prop(pen, prop, hand, s, angle=0.):
             q = lambda u, v: (x+(ux*u+vx*v)*k, y+(uy*u+vy*v)*k)
             pen.poly([q(0, -19), q(92, -19), q(92, 19), q(0, 19)], (150, 190, 140, 255), INK, 4)
             c = q(58, 0); pen.ell(c[0], c[1], 10*k, 10*k, fill=(214, 232, 200, 255), outline=(70, 110, 70, 255), width=3)
+    elif prop == 'laddu':      # round orange sweet
+        pen.ell(x, y-34*k, 36*k, 36*k, fill=(240, 160, 40, 255), outline=INK, width=5)
+        for a, b in ((-14, -44), (4, -54), (-20, -24), (2, -30), (12, -14), (-6, -12)):
+            pen.ell(x+a*k, y+b*k, 5*k, 5*k, fill=(200, 105, 20, 255), outline=(200, 105, 20, 255), width=1)
     elif prop == 'rose':
         pen.line([(x, y+30*k), (x+f*10*k, y-80*k)], fill=(40, 120, 40, 255), width=6)
         pen.ell(x+f*12*k, y-92*k, 16*k, 16*k, fill=(210, 30, 50, 255), outline=INK, width=4)

@@ -1,0 +1,487 @@
+{
+  "title": "He is fine",
+  "fps": 30,
+  "room": "living",
+  "cast": {
+    "husband": {
+      "spot": "left"
+    },
+    "wife": {
+      "spot": "right"
+    }
+  },
+  "opening": {
+    "husband": {
+      "face": "happy",
+      "pose": "idle",
+      "enter": true
+    },
+    "wife": {
+      "face": "excited",
+      "pose": "hips"
+    }
+  },
+  "lines": [
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 0.35,
+      "end": 3.741,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "You met Ramesh",
+              "",
+              ""
+            ],
+            [
+              "for ",
+              "three hours!",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 3.09,
+          "lines": [
+            [
+              "How is he?",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "happy",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "excited",
+          "pose": "explain"
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 4.591,
+      "end": 5.46,
+      "cards": [
+        {
+          "at": 4.591,
+          "lines": [
+            [
+              "He is ",
+              "fine.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "happy",
+          "pose": "shrug"
+        },
+        "wife": {
+          "face": "thinking",
+          "pose": "idle"
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "w2",
+      "speaker": "wife",
+      "start": 6.31,
+      "end": 7.095,
+      "cards": [
+        {
+          "at": 6.31,
+          "lines": [
+            [
+              "And ",
+              "his wife?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "neutral",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "thinking",
+          "pose": "lean_in"
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 7.945,
+      "end": 8.708,
+      "cards": [
+        {
+          "at": 7.945,
+          "lines": [
+            [
+              "Also ",
+              "fine.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "neutral",
+          "pose": "shrug"
+        },
+        "wife": {
+          "face": "annoyed",
+          "pose": "hips"
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "w3",
+      "speaker": "wife",
+      "start": 9.558,
+      "end": 11.627,
+      "cards": [
+        {
+          "at": 9.558,
+          "lines": [
+            [
+              "Three hours!",
+              "",
+              ""
+            ],
+            [
+              "",
+              "No news?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "thinking",
+          "pose": "scratch"
+        },
+        "wife": {
+          "face": "annoyed",
+          "pose": "hands_up"
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "h3",
+      "speaker": "husband",
+      "start": 12.477,
+      "end": 14.729,
+      "cards": [
+        {
+          "at": 12.517,
+          "lines": [
+            [
+              "No news.",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 13.55,
+          "lines": [
+            [
+              "We talked",
+              "",
+              ""
+            ],
+            [
+              "about ",
+              "cricket.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "neutral",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "deadpan",
+          "pose": "crossed"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "excited",
+            "pose": "victory"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "speaker": "wife",
+      "start": 15.629,
+      "end": 17.556,
+      "cards": [
+        {
+          "at": 15.629,
+          "lines": [
+            [
+              "I met his wife",
+              "",
+              ""
+            ],
+            [
+              "for ",
+              "two minutes.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "neutral",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "smug",
+          "pose": "count"
+        }
+      },
+      "beats": [],
+      "gap_before": 0.9
+    },
+    {
+      "id": "w5",
+      "speaker": "wife",
+      "start": 18.406,
+      "end": 21.354,
+      "cards": [
+        {
+          "at": 18.446,
+          "lines": [
+            [
+              "They are moving",
+              "",
+              ""
+            ],
+            [
+              "to ",
+              "Canada.",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 20.55,
+          "lines": [
+            [
+              "",
+              "Tonight!",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "shocked",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "excited",
+          "pose": "explain"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "shocked",
+            "pose": "lean_back",
+            "move": "jump"
+          },
+          "wife": {
+            "face": "smug",
+            "pose": "hips"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h4",
+      "speaker": "husband",
+      "start": 22.204,
+      "end": 23.445,
+      "cards": [
+        {
+          "at": 22.204,
+          "lines": [
+            [
+              "Canada?",
+              "",
+              ""
+            ],
+            [
+              "",
+              "Tonight?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "shocked",
+          "pose": "hands_up"
+        },
+        "wife": {
+          "face": "smug",
+          "pose": "crossed"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.5,
+          "husband": {
+            "face": "thinking",
+            "pose": "chin",
+            "look": "up"
+          },
+          "wife": {
+            "face": "neutral",
+            "pose": "crossed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h5",
+      "speaker": "husband",
+      "start": 25.545,
+      "end": 27.539,
+      "cards": [
+        {
+          "at": 25.545,
+          "lines": [
+            [
+              "So that is why",
+              "",
+              ""
+            ],
+            [
+              "he ",
+              "hugged me.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sad",
+          "pose": "heart",
+          "look": "away"
+        },
+        "wife": {
+          "face": "neutral",
+          "pose": "idle"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.15,
+          "husband": {
+            "face": "sad",
+            "pose": "slump",
+            "look": "camera"
+          },
+          "wife": {
+            "face": "deadpan",
+            "pose": "facepalm"
+          }
+        }
+      ],
+      "gap_before": 2.1
+    }
+  ],
+  "ending": {
+    "at": 27.989,
+    "lines": [
+      [
+        "His 3 hours: cricket",
+        "",
+        ""
+      ],
+      [
+        "Her 2 minutes: ",
+        "everything",
+        ""
+      ]
+    ],
+    "acting": {
+      "husband": {
+        "face": "sad",
+        "pose": "wave",
+        "look": "camera"
+      },
+      "wife": {
+        "face": "smug",
+        "pose": "hips",
+        "look": "camera"
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "h2",
+      "at": "end",
+      "kind": "thud"
+    },
+    {
+      "line": "w4",
+      "at": "start",
+      "kind": "plink"
+    },
+    {
+      "line": "w5",
+      "card": 1,
+      "kind": "sting"
+    },
+    {
+      "line": "h5",
+      "at": "end",
+      "offset": 0.05,
+      "kind": "pluck"
+    },
+    {
+      "ending": true,
+      "kind": "pop"
+    }
+  ],
+  "duration_seconds": 30.99,
+  "timing_source": "retimed from dialogue_raw.wav"
+}
