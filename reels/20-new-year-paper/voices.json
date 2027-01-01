@@ -1,0 +1,76 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "batch_style": {
+    "wife": "Say each line like a real Indian wife talking to her husband at home, lively and expressive, at a brisk natural pace, no long pauses, Indian English accent",
+    "husband": "Say each line like a real Indian husband talking to his wife at home, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent"
+  },
+  "lines": [
+    {
+      "speaker": "wife",
+      "tag": "excited, playful",
+      "style": "Say excited, playful, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "New Year game! Write one thing I should change."
+    },
+    {
+      "speaker": "husband",
+      "tag": "careful, unsure",
+      "style": "Say careful, unsure, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "You won't get angry?"
+    },
+    {
+      "speaker": "wife",
+      "tag": "sweet, promising",
+      "style": "Say sweet, promising, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "I won't. I will write one for you."
+    },
+    {
+      "speaker": "wife",
+      "tag": "excited",
+      "style": "Say excited, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Time is up! Show me!"
+    },
+    {
+      "speaker": "wife",
+      "tag": "surprised",
+      "style": "Say surprised, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "You wrote nothing?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "sweet, romantic",
+      "style": "Say sweet, romantic, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "You are already perfect."
+    },
+    {
+      "speaker": "wife",
+      "tag": "melting, touched",
+      "style": "Say melting, touched, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Perfect? Nothing to change?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "confident, proud",
+      "style": "Say confident, proud, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Nothing at all! What did you write for me?"
+    },
+    {
+      "speaker": "wife",
+      "tag": "very sweet, innocent",
+      "style": "Say very sweet, innocent, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Read it."
+    },
+    {
+      "speaker": "husband",
+      "tag": "slowly realising, caught",
+      "style": "Say slowly realising, caught, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "\"Stop lying.\""
+    }
+  ]
+}

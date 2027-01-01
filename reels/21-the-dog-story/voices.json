@@ -1,0 +1,76 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "batch_style": {
+    "wife": "Say each line like a real Indian wife talking to her husband at home, lively and expressive, at a brisk natural pace, no long pauses, Indian English accent",
+    "husband": "Say each line like a real Indian husband talking to his wife at home, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent"
+  },
+  "lines": [
+    {
+      "speaker": "husband",
+      "tag": "proud, telling a story on the phone",
+      "style": "Say proud, telling a story on the phone, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "In Ooty, a huge dog chased me!"
+    },
+    {
+      "speaker": "wife",
+      "tag": "flat, correcting",
+      "style": "Say flat, correcting, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "It was a small dog."
+    },
+    {
+      "speaker": "husband",
+      "tag": "dramatic, telling a story on the phone",
+      "style": "Say dramatic, telling a story on the phone, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "It ran behind me for two kilometres!"
+    },
+    {
+      "speaker": "wife",
+      "tag": "flat, correcting",
+      "style": "Say flat, correcting, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Two minutes."
+    },
+    {
+      "speaker": "husband",
+      "tag": "annoyed",
+      "style": "Say annoyed, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Do you want to tell the story?"
+    },
+    {
+      "speaker": "wife",
+      "tag": "sweet, polite",
+      "style": "Say sweet, polite, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "No, no. You tell it very well."
+    },
+    {
+      "speaker": "husband",
+      "tag": "irritated",
+      "style": "Say irritated, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "You have heard it a hundred times!"
+    },
+    {
+      "speaker": "wife",
+      "tag": "warm, soft",
+      "style": "Say warm, soft, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "And I still listen. Every time."
+    },
+    {
+      "speaker": "husband",
+      "tag": "touched, soft",
+      "style": "Say touched, soft, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Really? You like my story that much?"
+    },
+    {
+      "speaker": "wife",
+      "tag": "honest, amused",
+      "style": "Say honest, amused, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "I want to see how big the dog gets."
+    }
+  ]
+}

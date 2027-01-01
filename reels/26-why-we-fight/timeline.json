@@ -1,0 +1,617 @@
+{
+  "title": "Why we fight",
+  "fps": 30,
+  "room": "living",
+  "cast": {
+    "husband": {
+      "spot": "left"
+    },
+    "wife": {
+      "spot": "right"
+    }
+  },
+  "opening": {
+    "husband": {
+      "face": "neutral",
+      "pose": "idle"
+    },
+    "wife": {
+      "face": "smug",
+      "pose": "hips"
+    }
+  },
+  "lines": [
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 0.35,
+      "end": 3.66,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "Look, I made",
+              "",
+              ""
+            ],
+            [
+              "a ",
+              "chart.",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 2.22,
+          "lines": [
+            [
+              "",
+              "Why we fight.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "thinking",
+          "pose": "chin"
+        },
+        "wife": {
+          "face": "excited",
+          "pose": "raise"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "nervous",
+            "pose": "scratch"
+          },
+          "wife": {
+            "face": "smug",
+            "pose": "point"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 5.16,
+      "end": 7.15,
+      "cards": [
+        {
+          "at": 5.16,
+          "lines": [
+            [
+              "Money is only",
+              "",
+              ""
+            ],
+            [
+              "",
+              "five percent?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "happy",
+          "pose": "explain",
+          "look": "up"
+        },
+        "wife": {
+          "face": "neutral",
+          "pose": "hips"
+        }
+      },
+      "beats": [],
+      "gap_before": 1.5
+    },
+    {
+      "id": "w2",
+      "speaker": "wife",
+      "start": 8.0,
+      "end": 9.333,
+      "cards": [
+        {
+          "at": 8.0,
+          "lines": [
+            [
+              "",
+              "Yes.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "happy",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "neutral",
+          "pose": "idle",
+          "move": "nod"
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 10.183,
+      "end": 11.107,
+      "cards": [
+        {
+          "at": 10.183,
+          "lines": [
+            [
+              "And ",
+              "my mother?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "nervous",
+          "pose": "lean_back"
+        },
+        "wife": {
+          "face": "neutral",
+          "pose": "hips"
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "w3",
+      "speaker": "wife",
+      "start": 11.957,
+      "end": 13.858,
+      "cards": [
+        {
+          "at": 11.957,
+          "lines": [
+            [
+              "Also ",
+              "five percent.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "shocked",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "neutral",
+          "pose": "shrug"
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "h3",
+      "speaker": "husband",
+      "start": 14.708,
+      "end": 16.996,
+      "cards": [
+        {
+          "at": 14.708,
+          "lines": [
+            [
+              "See? My mother",
+              "",
+              ""
+            ],
+            [
+              "is ",
+              "not the problem!",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "excited",
+          "pose": "victory",
+          "move": "jump"
+        },
+        "wife": {
+          "face": "deadpan",
+          "pose": "crossed"
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "h4",
+      "speaker": "husband",
+      "start": 17.846,
+      "end": 19.514,
+      "cards": [
+        {
+          "at": 17.846,
+          "lines": [
+            [
+              "Then what is",
+              "",
+              ""
+            ],
+            [
+              "this ",
+              "big one?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "thinking",
+          "pose": "point",
+          "look": "up"
+        },
+        "wife": {
+          "face": "deadpan",
+          "pose": "crossed"
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "w4",
+      "speaker": "wife",
+      "start": 20.314,
+      "end": 21.406,
+      "cards": [
+        {
+          "at": 20.314,
+          "lines": [
+            [
+              "",
+              "Your tone.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "shocked",
+          "pose": "lean_back"
+        },
+        "wife": {
+          "face": "deadpan",
+          "pose": "crossed",
+          "gesture": false
+        }
+      },
+      "beats": [],
+      "gap_before": 0.8
+    },
+    {
+      "id": "h5",
+      "speaker": "husband",
+      "start": 22.256,
+      "end": 24.817,
+      "cards": [
+        {
+          "at": 22.296,
+          "lines": [
+            [
+              "My tone?",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 23.85,
+          "lines": [
+            [
+              "",
+              "What tone?!",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "annoyed",
+          "pose": "hips"
+        },
+        "wife": {
+          "face": "deadpan",
+          "pose": "crossed"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "angry",
+            "pose": "lean_in",
+            "walk": 330,
+            "move": "stomp"
+          },
+          "wife": {
+            "face": "neutral",
+            "pose": "lean_back"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "speaker": "wife",
+      "start": 26.517,
+      "end": 27.299,
+      "cards": [
+        {
+          "at": 26.517,
+          "lines": [
+            [
+              "",
+              "That one.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "angry",
+          "pose": "lean_in"
+        },
+        "wife": {
+          "face": "smug",
+          "pose": "point",
+          "gesture": false
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.15,
+          "husband": {
+            "face": "shocked",
+            "pose": "oops",
+            "look": "camera",
+            "walk": "home"
+          },
+          "wife": {
+            "face": "smug",
+            "pose": "hips"
+          }
+        }
+      ],
+      "gap_before": 1.7
+    }
+  ],
+  "ending": {
+    "at": 27.749,
+    "lines": [
+      [
+        "Chart updated: ",
+        "95%",
+        ""
+      ]
+    ],
+    "acting": {
+      "husband": {
+        "face": "guilty",
+        "pose": "slump",
+        "look": "camera"
+      },
+      "wife": {
+        "face": "smug",
+        "pose": "crossed",
+        "look": "camera"
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "w1",
+      "card": 1,
+      "offset": 0.3,
+      "kind": "whoosh"
+    },
+    {
+      "line": "h1",
+      "at": "start",
+      "kind": "plink"
+    },
+    {
+      "line": "w3",
+      "at": "start",
+      "kind": "plink"
+    },
+    {
+      "line": "w4",
+      "at": "start",
+      "kind": "thud"
+    },
+    {
+      "line": "w5",
+      "at": "end",
+      "offset": 0.05,
+      "kind": "sting"
+    },
+    {
+      "ending": true,
+      "kind": "pop"
+    }
+  ],
+  "board": {
+    "box": [
+      190,
+      486,
+      890,
+      986
+    ],
+    "items": [
+      {
+        "kind": "text",
+        "text": "WHY WE FIGHT",
+        "x": 0.5,
+        "y": 0.1,
+        "size": 46,
+        "show": {
+          "line": "w1",
+          "card": 1,
+          "offset": 0.1
+        },
+        "hide": {
+          "ending": true,
+          "offset": -0.05
+        }
+      },
+      {
+        "kind": "circle",
+        "x": 0.4,
+        "y": 0.56,
+        "r": 0.26,
+        "color": "#26262e",
+        "show": {
+          "line": "w1",
+          "card": 1,
+          "offset": 0.4
+        }
+      },
+      {
+        "kind": "line",
+        "x0": 0.4,
+        "y0": 0.56,
+        "x1": 0.5992,
+        "y1": 0.326,
+        "color": "#26262e",
+        "width": 6,
+        "show": {
+          "line": "w1",
+          "card": 1,
+          "offset": 0.8
+        }
+      },
+      {
+        "kind": "line",
+        "x0": 0.4,
+        "y0": 0.56,
+        "x1": 0.6473,
+        "y1": 0.4475,
+        "color": "#26262e",
+        "width": 6,
+        "show": {
+          "line": "w1",
+          "card": 1,
+          "offset": 0.95
+        }
+      },
+      {
+        "kind": "line",
+        "x0": 0.4,
+        "y0": 0.56,
+        "x1": 0.6594,
+        "y1": 0.5854,
+        "color": "#26262e",
+        "width": 6,
+        "show": {
+          "line": "w1",
+          "card": 1,
+          "offset": 1.1
+        }
+      },
+      {
+        "kind": "text",
+        "text": "MONEY 5%",
+        "x": 0.8,
+        "y": 0.33,
+        "size": 36,
+        "maxw": 0.3,
+        "color": "#159a4c",
+        "show": {
+          "line": "h1",
+          "card": 0,
+          "offset": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "text": "MOTHER 5%",
+        "x": 0.83,
+        "y": 0.55,
+        "size": 36,
+        "maxw": 0.3,
+        "color": "#2a5bd7",
+        "show": {
+          "line": "h2",
+          "card": 0,
+          "offset": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "text": "?",
+        "x": 0.28,
+        "y": 0.6,
+        "size": 110,
+        "show": {
+          "line": "h4",
+          "card": 0,
+          "offset": 0.1
+        },
+        "hide": {
+          "line": "w4",
+          "card": 0,
+          "offset": 0
+        }
+      },
+      {
+        "kind": "text",
+        "text": "TONE\n90%",
+        "x": 0.28,
+        "y": 0.6,
+        "size": 54,
+        "maxw": 0.4,
+        "color": "#d62f4f",
+        "show": {
+          "line": "w4",
+          "card": 0,
+          "offset": 0.05
+        },
+        "hide": {
+          "ending": true,
+          "offset": 0.9
+        }
+      },
+      {
+        "kind": "text",
+        "text": "TONE\n95%",
+        "x": 0.28,
+        "y": 0.6,
+        "size": 54,
+        "maxw": 0.4,
+        "color": "#d62f4f",
+        "show": {
+          "ending": true,
+          "offset": 0.9
+        }
+      }
+    ]
+  },
+  "duration_seconds": 30.75,
+  "timing_source": "retimed from dialogue_raw.wav"
+}

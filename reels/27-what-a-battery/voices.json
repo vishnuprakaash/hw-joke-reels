@@ -1,0 +1,76 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "batch_style": {
+    "wife": "Say each line like a real Indian wife talking to her husband at home, lively and expressive, at a brisk natural pace, no long pauses, Indian English accent",
+    "husband": "Say each line like a real Indian husband talking to his wife at home, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent"
+  },
+  "lines": [
+    {
+      "speaker": "wife",
+      "tag": "complaining, a little sad",
+      "style": "Say complaining, a little sad, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "You never do anything romantic for me."
+    },
+    {
+      "speaker": "husband",
+      "tag": "calm, gentle",
+      "style": "Say calm, gentle, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "I do. You just don't notice."
+    },
+    {
+      "speaker": "wife",
+      "tag": "doubtful, challenging",
+      "style": "Say doubtful, challenging, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Really? Tell me one thing."
+    },
+    {
+      "speaker": "husband",
+      "tag": "soft, calm",
+      "style": "Say soft, calm, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "You fall asleep with your phone in your hand."
+    },
+    {
+      "speaker": "wife",
+      "tag": "dismissive",
+      "style": "Say dismissive, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "So?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "gentle, smiling",
+      "style": "Say gentle, smiling, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Who puts it on charge?"
+    },
+    {
+      "speaker": "wife",
+      "tag": "amazed, touched",
+      "style": "Say amazed, touched, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "That was you? Every night?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "warm, humble",
+      "style": "Say warm, humble, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "For ten years."
+    },
+    {
+      "speaker": "wife",
+      "tag": "emotional, almost crying",
+      "style": "Say emotional, almost crying, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "And I was telling everyone..."
+    },
+    {
+      "speaker": "wife",
+      "tag": "amazed, loud and proud",
+      "style": "Say amazed, loud and proud, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "This phone has a great battery!"
+    }
+  ]
+}

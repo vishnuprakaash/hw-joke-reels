@@ -26,7 +26,7 @@ New reel: `cp -r templates/toon-reel reels/NN-short-name`, then write only these
     takes about 0.5 to 1.5 s, and the pose set at the same time plays while walking. People never walk through each other.
     Standing spots only. In `opening`, `"enter": true` makes the person walk in as the reel begins.
   - `gesture`: false keeps the hands still while speaking (for a cold, flat line)
-  - `prop` (in the hand nearer the partner): phone, ladle, cup, remote, paper, rose, spoon, or null
+  - `prop` (in the hand nearer the partner): phone, ladle, cup, remote, paper, blank (empty sheet), cash, rose, spoon, laddu, or null
   - `look`: down, up, away, camera, or null (looks at the partner)
   - `marks`: list of sweat, vein, blush, tear, question, exclaim, sparkle, hearts, zzz ([] clears extra marks)
   - `exit`: true makes the person run out of the picture and stay gone (e.g. to check the door); `walk: "out"` is the calm version

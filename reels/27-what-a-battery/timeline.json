@@ -1,0 +1,518 @@
+{
+  "title": "What a battery",
+  "fps": 30,
+  "room": "bedroom",
+  "cast": {
+    "husband": {
+      "spot": "left"
+    },
+    "wife": {
+      "spot": "right"
+    }
+  },
+  "opening": {
+    "husband": {
+      "face": "neutral",
+      "pose": "idle"
+    },
+    "wife": {
+      "face": "annoyed",
+      "pose": "phone",
+      "prop": "phone",
+      "look": "down"
+    }
+  },
+  "lines": [
+    {
+      "id": "w1",
+      "speaker": "wife",
+      "start": 0.35,
+      "end": 3.012,
+      "cards": [
+        {
+          "at": 0.35,
+          "lines": [
+            [
+              "You never do",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 1.237,
+          "lines": [
+            [
+              "anything ",
+              "romantic",
+              ""
+            ],
+            [
+              "for me.",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "neutral",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "sad",
+          "pose": "phone",
+          "prop": "phone"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "husband": {
+            "face": "shocked",
+            "pose": "idle"
+          },
+          "wife": {
+            "face": "annoyed",
+            "pose": "hips"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h1",
+      "speaker": "husband",
+      "start": 3.862,
+      "end": 6.082,
+      "cards": [
+        {
+          "at": 3.902,
+          "lines": [
+            [
+              "I do.",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 4.98,
+          "lines": [
+            [
+              "You just don't",
+              "",
+              ""
+            ],
+            [
+              "",
+              "notice.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "neutral",
+          "pose": "idle",
+          "move": "nod"
+        },
+        "wife": {
+          "face": "annoyed",
+          "pose": "crossed"
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "w2",
+      "speaker": "wife",
+      "start": 6.932,
+      "end": 8.754,
+      "cards": [
+        {
+          "at": 6.972,
+          "lines": [
+            [
+              "Really?",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 7.93,
+          "lines": [
+            [
+              "Tell me ",
+              "one thing.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "neutral",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "annoyed",
+          "pose": "lean_in"
+        }
+      },
+      "beats": [
+        {
+          "card": 1,
+          "wife": {
+            "face": "annoyed",
+            "pose": "count"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "speaker": "husband",
+      "start": 9.604,
+      "end": 11.758,
+      "cards": [
+        {
+          "at": 9.604,
+          "lines": [
+            [
+              "You fall asleep",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 10.355,
+          "lines": [
+            [
+              "with ",
+              "your phone",
+              ""
+            ],
+            [
+              "in your hand.",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sweet",
+          "pose": "explain"
+        },
+        "wife": {
+          "face": "thinking",
+          "pose": "idle",
+          "prop": "phone"
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "w3",
+      "speaker": "wife",
+      "start": 12.608,
+      "end": 13.057,
+      "cards": [
+        {
+          "at": 12.608,
+          "lines": [
+            [
+              "",
+              "So?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sweet",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "annoyed",
+          "pose": "shrug"
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "h3",
+      "speaker": "husband",
+      "start": 13.907,
+      "end": 15.197,
+      "cards": [
+        {
+          "at": 13.907,
+          "lines": [
+            [
+              "Who puts it",
+              "",
+              ""
+            ],
+            [
+              "",
+              "on charge?",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sweet",
+          "pose": "point"
+        },
+        "wife": {
+          "face": "thinking",
+          "pose": "phone",
+          "prop": "phone",
+          "look": "down"
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.3,
+          "wife": {
+            "face": "shocked",
+            "pose": "idle",
+            "look": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "speaker": "wife",
+      "start": 16.397,
+      "end": 18.963,
+      "cards": [
+        {
+          "at": 16.437,
+          "lines": [
+            [
+              "That was ",
+              "you?",
+              ""
+            ]
+          ]
+        },
+        {
+          "at": 17.91,
+          "lines": [
+            [
+              "Every night?",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sweet",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "shocked",
+          "pose": "hands_up",
+          "prop": null
+        }
+      },
+      "beats": [],
+      "gap_before": 1.2
+    },
+    {
+      "id": "h4",
+      "speaker": "husband",
+      "start": 19.813,
+      "end": 21.342,
+      "cards": [
+        {
+          "at": 19.813,
+          "lines": [
+            [
+              "For ",
+              "ten years.",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "sweet",
+          "pose": "heart"
+        },
+        "wife": {
+          "face": "love",
+          "pose": "heart",
+          "marks": [
+            "blush",
+            "tear"
+          ]
+        }
+      },
+      "beats": []
+    },
+    {
+      "id": "w5",
+      "speaker": "wife",
+      "start": 22.242,
+      "end": 24.1,
+      "cards": [
+        {
+          "at": 22.242,
+          "lines": [
+            [
+              "And I was telling",
+              "",
+              ""
+            ],
+            [
+              "",
+              "everyone...",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "love",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "sad",
+          "pose": "plead",
+          "walk": "in",
+          "marks": [
+            "tear"
+          ]
+        }
+      },
+      "beats": [],
+      "gap_before": 0.9
+    },
+    {
+      "id": "w6",
+      "speaker": "wife",
+      "start": 25.2,
+      "end": 27.519,
+      "cards": [
+        {
+          "at": 25.2,
+          "lines": [
+            [
+              "This phone has",
+              "",
+              ""
+            ],
+            [
+              "a ",
+              "great battery!",
+              ""
+            ]
+          ]
+        }
+      ],
+      "acting": {
+        "husband": {
+          "face": "love",
+          "pose": "idle"
+        },
+        "wife": {
+          "face": "excited",
+          "pose": "raise",
+          "prop": "phone",
+          "marks": []
+        }
+      },
+      "beats": [
+        {
+          "at_end": 0.15,
+          "husband": {
+            "face": "deadpan",
+            "pose": "slump",
+            "look": "camera"
+          },
+          "wife": {
+            "face": "happy",
+            "pose": "raise",
+            "prop": "phone"
+          }
+        }
+      ],
+      "gap_before": 1.1
+    }
+  ],
+  "ending": {
+    "at": 27.969,
+    "lines": [
+      [
+        "Phone: 100%",
+        "",
+        ""
+      ],
+      [
+        "His credit: ",
+        "0%",
+        ""
+      ]
+    ],
+    "acting": {
+      "husband": {
+        "face": "deadpan",
+        "pose": "facepalm",
+        "look": "camera"
+      },
+      "wife": {
+        "face": "love",
+        "pose": "phone",
+        "prop": "phone",
+        "look": "down",
+        "walk": "home"
+      }
+    }
+  },
+  "sfx": [
+    {
+      "line": "h1",
+      "at": "start",
+      "kind": "plink"
+    },
+    {
+      "line": "h3",
+      "at": "start",
+      "kind": "pluck"
+    },
+    {
+      "line": "w4",
+      "at": "start",
+      "offset": -0.4,
+      "kind": "rise"
+    },
+    {
+      "line": "w6",
+      "at": "end",
+      "offset": 0.05,
+      "kind": "sting"
+    },
+    {
+      "ending": true,
+      "kind": "pop"
+    }
+  ],
+  "duration_seconds": 30.97,
+  "timing_source": "retimed from dialogue_raw.wav"
+}

@@ -1,0 +1,82 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "batch_style": {
+    "wife": "Say each line like a real Indian wife talking to her husband at home, lively and expressive, at a brisk natural pace, no long pauses, Indian English accent",
+    "husband": "Say each line like a real Indian husband talking to his wife at home, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent"
+  },
+  "lines": [
+    {
+      "speaker": "wife",
+      "tag": "cold, angry",
+      "style": "Say cold, angry, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "I am not talking to you today."
+    },
+    {
+      "speaker": "husband",
+      "tag": "quiet, giving up",
+      "style": "Say quiet, giving up, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Okay."
+    },
+    {
+      "speaker": "husband",
+      "tag": "surprised, hopeful",
+      "style": "Say surprised, hopeful, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "You made tea for me?"
+    },
+    {
+      "speaker": "wife",
+      "tag": "flat, cold",
+      "style": "Say flat, cold, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Yes."
+    },
+    {
+      "speaker": "husband",
+      "tag": "happy, relieved",
+      "style": "Say happy, relieved, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "So the fight is over!"
+    },
+    {
+      "speaker": "wife",
+      "tag": "firm, angry",
+      "style": "Say firm, angry, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "No. It is not over."
+    },
+    {
+      "speaker": "husband",
+      "tag": "confused",
+      "style": "Say confused, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Then why did you make my tea?"
+    },
+    {
+      "speaker": "wife",
+      "tag": "matter of fact, a little softer",
+      "style": "Say matter of fact, a little softer, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Ten years. It is a habit."
+    },
+    {
+      "speaker": "husband",
+      "tag": "touched, loving",
+      "style": "Say touched, loving, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Even when angry, you care for me."
+    },
+    {
+      "speaker": "husband",
+      "tag": "shocked, tasting something bad",
+      "style": "Say shocked, tasting something bad, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "There is no sugar in this!"
+    },
+    {
+      "speaker": "wife",
+      "tag": "cold, calm, satisfied",
+      "style": "Say cold, calm, satisfied, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "That is the fight."
+    }
+  ]
+}

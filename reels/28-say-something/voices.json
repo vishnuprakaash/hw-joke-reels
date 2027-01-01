@@ -1,0 +1,52 @@
+{
+  "gemini_voices": {
+    "wife": "Kore",
+    "husband": "Puck"
+  },
+  "edge_voices": {
+    "wife": "en-IN-NeerjaNeural",
+    "husband": "en-IN-PrabhatNeural"
+  },
+  "batch_style": {
+    "wife": "Say each line like a real Indian wife talking to her husband at home, lively and expressive, at a brisk natural pace, no long pauses, Indian English accent",
+    "husband": "Say each line like a real Indian husband talking to his wife at home, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent"
+  },
+  "lines": [
+    {
+      "speaker": "husband",
+      "tag": "careful, worried",
+      "style": "Say careful, worried, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Why are you so quiet? Are you angry?"
+    },
+    {
+      "speaker": "husband",
+      "tag": "guilty, giving in",
+      "style": "Say guilty, giving in, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Okay, sorry! I forgot the milk."
+    },
+    {
+      "speaker": "husband",
+      "tag": "guilty, confessing",
+      "style": "Say guilty, confessing, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "And I broke your favourite cup."
+    },
+    {
+      "speaker": "husband",
+      "tag": "panicking, confessing everything",
+      "style": "Say panicking, confessing everything, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Fine! I gave my brother twenty thousand!"
+    },
+    {
+      "speaker": "husband",
+      "tag": "begging",
+      "style": "Say begging, in a deep, low, relaxed male voice, never high or squeaky, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "Please! Say something!"
+    },
+    {
+      "speaker": "wife",
+      "tag": "calm, flat, matter of fact",
+      "style": "Say calm, flat, matter of fact, at a brisk natural pace, no long pauses, Indian English accent",
+      "text": "I was eating a laddu."
+    }
+  ]
+}
